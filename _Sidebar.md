@@ -2,7 +2,7 @@
 * [[Exercícios |Exercicios]]
 
 **JAVA**
-* [[OO e Estrutura de Dados|java_OO]]
+* [[POO |java_OO]]
 * [Conhecendo a API] (https://docs.oracle.com/javase/8/docs/api)
 * [[Servlets/JSP  |java_Servlet_JSP]]
 * [[Servidor de Aplicação  |java_Application_server]]
