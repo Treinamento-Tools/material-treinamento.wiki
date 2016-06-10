@@ -4,8 +4,8 @@
 * [[Servlets/JSP  |java_Servlet_JSP]]
 * [[Servidor de Aplicação  |java_Application_server]]
 * [[Frameworks Tools  |java_framework_tools]]
-* [[IDE's  |java_ide]]
-* [[Gerencimento de dependências, builds e plugins  |java_maven]]
+* [[Eclipse IDE  |java_ide]]
+* [[Maven |java_maven]]
 * [[EJB |java_ejb]]
 * [[JPA |java_jpa]]
 * WSSOAP
