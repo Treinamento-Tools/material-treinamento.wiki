@@ -7,7 +7,7 @@
 
 **JAVA**
 * [[OO e Estrutura de Dados|java_OO]]
-* [[Conhecendo a API|java_API]]
+* [Conhecendo a API] (https://docs.oracle.com/javase/8/docs/api)
 * [[Servlets/JSP  |java_Servlet_JSP]]
 * [[Servidor de Aplicação  |java_Application_server]]
 * [[Frameworks Tools  |java_framework_tools]]
