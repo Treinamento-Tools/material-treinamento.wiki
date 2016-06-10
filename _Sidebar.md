@@ -1,4 +1,4 @@
-**Exercicios**
+**Exercícios**
 * [[Exercícios |Exercicios]]
 
 **JAVA**
