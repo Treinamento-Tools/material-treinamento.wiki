@@ -13,7 +13,7 @@
 
 **WEB**
 
-* Introdução à HTML 5, CSS3 e o Framework Bootstrap
+* HTML5, CSS3 e o Bootstrap
 
 **AngularJS**
 
