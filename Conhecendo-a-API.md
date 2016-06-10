@@ -1,5 +1,3 @@
-# Conhecendo a API
-
 Sobre objetos...
 * Evite a criação de objetos desnecessários
 * Elimine referências obsoletas
