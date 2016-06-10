@@ -8,7 +8,7 @@
 * [[Servlets/JSP  |java_Servlet_JSP]]
 * [[Servidor de Aplicação  |java_Application_server]]
 * [[Frameworks Tools  |java_framework_tools]]
-* [[Eclipse IDE  |java_ide]]
+* [[Eclipse IDE  |Eclipse-IDE]]
 * [[Maven |java_maven]]
 * [[EJB |java_ejb]]
 * [[JPA |java_jpa]]
