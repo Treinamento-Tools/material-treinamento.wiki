@@ -12,7 +12,7 @@
 * [[Servidor de Aplicação  |java_Application_server]]
 * [[Frameworks Tools  |java_framework_tools]]
 * [[Eclipse IDE  |Eclipse-IDE]]
-* [[Maven |java_maven]]
+* [[Maven |Maven]]
 * [[EJB |java_ejb]]
 * [[JPA |java_jpa]]
 * [[SOAP|java_soap]]
