@@ -2,6 +2,9 @@
 
 ### Aqui você encontrará informações sobre os seguintes tópicos:
 
+**Treinamento**
+*[[Exercícios | Exercicios]] 
+
 **JAVA**
 * [[OO e Estrutura de Dados|java_OO]]
 * [[Conhecendo a API|java_API]]
