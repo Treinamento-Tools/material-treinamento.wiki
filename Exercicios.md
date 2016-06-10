@@ -2,6 +2,9 @@
 
 Acesse o [HackerRank](https://www.hackerrank.com/domains/java).
 
+Após submeter o exercício acesse "Submissions" > "View Results" - Copie a URL do browser e envie o link para o instrutor.
+
+
 **Aula I:**
 
 Resolva:
