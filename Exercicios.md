@@ -2,7 +2,7 @@
 
 Acesse o [HackerRank](https://www.hackerrank.com/domains/java).
 
-Aula I:
+**Aula I:**
 
 Resolva:
 * [Java Stdin e Stout](https://www.hackerrank.com/challenges/java-stdin-and-stdout-1)
