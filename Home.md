@@ -3,7 +3,7 @@
 ### Aqui você encontrará informações sobre os seguintes tópicos:
 
 **Treinamento**
-*[[Exercícios | Exercicios]] 
+* [[Exercícios | Exercicios]] 
 
 **JAVA**
 * [[OO e Estrutura de Dados|java_OO]]
