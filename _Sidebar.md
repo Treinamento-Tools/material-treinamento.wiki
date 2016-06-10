@@ -10,9 +10,13 @@
 * [[JPA |java_jpa]]
 * WSSOAP
 * WSREST/JSON
+
 **WEB**
+
 * Introdução à HTML 5, CSS3 e o Framework Bootstrap
+
 **AngularJS**
+
 * Introdução
 * Controllers
 * Módulos
