@@ -7,7 +7,7 @@
 
 **JAVA**
 * [[Programação Orientada à Objetos |Programação-Orientada-à-Objetos]]
-* [Conhecendo a API] (https://docs.oracle.com/javase/8/docs/api)
+* [[Conhecendo a API | Conhecendo-a-API]]
 * [[Servlets/JSP  |java_Servlet_JSP]]
 * [[Servidor de Aplicação  |java_Application_server]]
 * [[Frameworks Tools  |java_framework_tools]]
