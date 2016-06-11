@@ -96,9 +96,11 @@
 
 
 * Coesão
+
 > Coesão é um conceito que está relacionado à correta divisão de responsabilidades entre os componentes de um sistema.
 
     public class Programa implements BaixaCoesao {
+
         public void salvaEmBanco() {}
 
         public void mostraFormulario() {}
@@ -106,8 +108,8 @@
         public void geraSaldo() {}
     }
 
-    
     public class Programa implements AltaCoesao {
+
         private BancoDadosOracle dbOracle;
         
         public void mostraFormulario() {}
