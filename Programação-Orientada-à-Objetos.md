@@ -135,7 +135,7 @@
     }
 
     public class Programa implements AltaCoesao, BaixoAcoplamento {
-        // Utiliza injeção de dependência para injetar uma instâncio de banco de dados
+        // Utiliza injeção de dependência para injetar uma instância de banco de dados
         // Se mudar de postgresql para oracle terá menor impacto no sistema.
         @Inject @BancoDados
         private IBancoDados db;
