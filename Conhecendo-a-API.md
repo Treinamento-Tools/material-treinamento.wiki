@@ -1,3 +1,7 @@
+Convenções de nomenclatura
+* [Google Java Style](https://google.github.io/styleguide/javaguide.html)
+* [Oracle (Archive)] (http://www.oracle.com/technetwork/java/javase/documentation/codeconventions-135099.html)
+
 Sobre objetos...
 * Evite a criação de objetos desnecessários
 * Elimine referências obsoletas
