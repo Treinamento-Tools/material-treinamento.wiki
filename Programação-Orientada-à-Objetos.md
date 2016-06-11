@@ -1,5 +1,3 @@
-# Programação Orientada à Objetos
-
 * Classes e Objetos
 
 Classe é um artefato de código-fonte onde são definidas características e comportamentos.
