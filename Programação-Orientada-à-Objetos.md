@@ -93,3 +93,54 @@
             return true;
         }
     }
+
+
+* Coesão
+> Coesão é um conceito que está relacionado à correta divisão de responsabilidades entre os componentes de um sistema.
+
+    public class Programa implements BaixaCoesao {
+        public void salvaEmBanco() {}
+
+        public void mostraFormulario() {}
+
+        public void geraSaldo() {}
+    }
+
+    
+    public class Programa implements AltaCoesao {
+        private BancoDadosOracle dbOracle;
+        
+        public void mostraFormulario() {}
+
+        public void submeteFormulario() {
+            dbOracle.salvaEmBanco();
+        }
+    }
+
+* Acoplamento
+
+> Acoplamento é o nível de dependência entre componentes de software, no caso de sistemas orientados à objetos. Quanto maior for a dependência entre as classes, mais difícil se torna a manutenção entre elas sem quebrar seu funcionamento. 
+> Como forma de evitar o alto acoplamento é foi criado o conceito de inversão de controle.
+
+    public class Programa implements AltaCoesao, AltoAcoplamento {
+        private BancoDadosOracle dbOracle;
+        
+        public void mostraFormulario() {}
+
+        public void submeteFormulario() {
+            dbOracle.salvaEmBanco();
+        }
+    }
+
+    public class Programa implements AltaCoesao, BaixoAcoplamento {
+        // Utiliza injeção de dependência para injetar uma instâncio de banco de dados
+        // Se mudar de postgresql para oracle terá menor impacto no sistema.
+        @Inject @BancoDados
+        private IBancoDados db;
+        
+        public void mostraFormulario() {}
+
+        public void submeteFormulario() {
+            db.salvaEmBanco();
+        }
+    }
