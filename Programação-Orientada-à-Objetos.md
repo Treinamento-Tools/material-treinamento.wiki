@@ -1,7 +1,7 @@
 * Classes e Objetos
 
-- Classe é um artefato de código-fonte onde são definidas características e comportamentos.
-- Objeto é uma instância de determinada classe.
+> Classe é um artefato de código-fonte onde são definidas características e comportamentos.
+> Objeto é uma instância de determinada classe.
 
     public class ContaCorrente {
    
