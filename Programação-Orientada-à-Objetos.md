@@ -1,1 +1,95 @@
-Programação Orientada à Objetos# 
+# Programação Orientada à Objetos
+
+* Classes e Objetos
+
+Classe é um artefato de código-fonte onde são definidas características e comportamentos.
+Objeto é uma instância de determinada classe.
+
+    public class ContaCorrente {
+   
+        // característica
+        private BigDecimal saldo;
+
+        // comportamento
+        private void debita(BigDecimal valor) {
+            saldo = saldo.subtract(valor);
+        }
+    }
+
+* Encapsulamento
+
+Encapsular é "esconder" os atributos de uma classe para evitar o uso indevido de determinado comportamento.
+
+    public class ContaCorrente {
+   
+        // característica encapsulada
+        private BigDecimal saldo;
+
+        // comportamento
+        private void debita(BigDecimal valor) {
+            // encapsulamento não permite fazer besteira
+            if(saldo.compareTo(BigDecimal.ZERO) == 0) {
+                throw new SaldoInsuficienteException("Seu saldo é " + saldo);
+            }
+            saldo = saldo.subtract(valor);
+        }
+    }
+
+Herança
+
+Permite o reuso de código.
+
+    public class Conta {
+        private int numero;
+
+        public Conta(int numero) {
+            this.numero = numero;
+        }
+
+        public int getNumero() {
+           return numero;
+        }
+    }
+
+    public class ContaCorrente extends Conta{
+   
+        // característica encapsulada
+        private BigDecimal saldo;
+
+        public ContaCorrente(int numero) {
+            super(numero);
+        }
+
+        // comportamento
+        private void debita(BigDecimal valor) {
+            // encapsulamento não permite fazer besteira
+            if(saldo.compareTo(BigDecimal.ZERO) == 0) {
+                throw new SaldoInsuficienteException("Seu saldo é " + saldo);
+            }
+            saldo = saldo.subtract(valor);
+        }
+    }
+
+Polimorfismo
+
+Se dá pela diferença de ação em um comportamento presente em subclasses que herdam de uma mesma classe.
+
+    public interface ContaCartao {
+        boolean possuiSaldoDisponivel();
+    }
+
+    public class ContaCartaoChinelo implements ContaCarta {
+        private BigDecimal saldo;
+        @Override
+        public boolean possuiSaldoDisponivel() {
+            return saldo.compareTo(BigDecima.ZERO) > 0;
+        }
+    }
+
+    public class ContaCartaoMasterBlack implements ContaCarta {
+        private BigDecimal saldo;
+        @Override
+        public boolean possuiSaldoDisponivel() {
+            return true;
+        }
+    }
