@@ -17,7 +17,7 @@
 
 * Herança
 
-Permite o reuso de código.
+> Permite o reuso de código.
 
     public class Conta {
         private int numero;
@@ -53,7 +53,7 @@ Permite o reuso de código.
 
 * Encapsulamento
 
-Encapsular é "esconder" os atributos de uma classe para evitar o uso indevido de determinado comportamento.
+> Encapsular é "esconder" os atributos de uma classe para evitar o uso indevido de determinado comportamento.
 
     public class ContaCorrente {
    
@@ -72,7 +72,7 @@ Encapsular é "esconder" os atributos de uma classe para evitar o uso indevido d
 
 * Polimorfismo
 
-Se dá pela diferença de ação em um comportamento presente em subclasses que herdam de uma mesma classe.
+> Se dá pela diferença de ação em um comportamento presente em subclasses que herdam de uma mesma classe.
 
     public interface ContaCartao {
         boolean possuiSaldoDisponivel();
