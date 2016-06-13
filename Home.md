@@ -3,6 +3,7 @@
 ### Aqui você encontrará informações sobre os seguintes tópicos:
 
 **Treinamento**
+* [[Referências | Referencias ]]
 * [[Exercícios | Exercicios]] 
 
 **JAVA**
