@@ -5,6 +5,11 @@ Esta é a página de introdução ao HTML apresentado na aula de desenvolvimento
 Doctype (Document Type Declaration) é o modelo (conjunto de definições) usado na criação da página html definido pela W3C.
 
 Atualmente existem vários doctypes desde modelos que aceitam entre duas versões quando os modelos estritos:
+* `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">`
+* `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/frameset.dtd">`
+* `<?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"            "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">`
+
+* _HTML 5 não exige mais doctype pois não usa mias SGML_
 
 #### Estrutura do HTML 4
     <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN"
