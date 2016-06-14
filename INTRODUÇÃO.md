@@ -19,7 +19,7 @@
 
 #### Estrutura do HTML 5
     <!DOCTYPE html>  
-    <html>
+    <html lang="pt-br">
         <head>
             <meta charset="UTF-8">
             <title>Página inicial</title>
