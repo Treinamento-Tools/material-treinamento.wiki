@@ -7,7 +7,9 @@
     <html>
         <head>
             <meta charset="UTF-8">
-            <title>Página inicial</title>
+            <title>
+                Página inicial
+            </title>
         </head>
         <body>
             <div id="header">Cabeçalho da Pagina</div>
