@@ -32,13 +32,27 @@
 
 
 #### Estrutura do HTML 5
-    <!DOCTYPE html>  
+    <!DOCTYPE html>
     <html lang="pt-br">
         <head>
             <meta charset="UTF-8">
-            <title>Página inicial</title>
+            <title>Título da Página</title>
         </head>
         <body>
-            <div id="header">Cabeçalho da Pagina</div>
-        </body>
-    </html>
+            <header>
+                Cabeçalho
+            </header>
+            <nav>
+                Menu Inicial
+            </nav>
+            <article>
+                Post
+            </article>
+            <section>
+                Conteudo
+            </section>
+            <footer>
+                Rodapé
+            </footer>
+    </body>
+</html>
