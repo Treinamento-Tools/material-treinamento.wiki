@@ -1,14 +1,28 @@
 ##HTML
 <descrição>
 
+#### Estrutura do HTML 4
+    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN"
+        "http://www.w3.org/TR/html4/strict.dtd">
+    <html>
+        <head>
+            <meta charset="UTF-8">
+            <title>Página inicial</title>
+        </head>
+        <body>
+            <div id="header">Cabeçalho da Pagina</div>
+        </body>
+    </html>
+
+
 #### Estrutura do HTML 5
-`<!DOCTYPE html>`  
-`<html>`  
-`<head>`  
-`<meta charset="UTF-8">`  
-`<title>Página inicial</title>`  
-`</head>`  
-`<body>`  
-`<div id="header">Cabeçalho da Pagina</div>`  
-`</body>`  
-`</html>`  
+    <!DOCTYPE html>  
+    <html>
+        <head>
+            <meta charset="UTF-8">
+            <title>Página inicial</title>
+        </head>
+        <body>
+            <div id="header">Cabeçalho da Pagina</div>
+        </body>
+    </html>
