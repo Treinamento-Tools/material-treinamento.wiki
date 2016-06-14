@@ -1,5 +1,5 @@
 ##HTML
-<descrição>
+Esta é a página de introdução ao HTML apresentado na aula de desenvolvimento WEB
 
 #### Estrutura do HTML 4
     <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN"
