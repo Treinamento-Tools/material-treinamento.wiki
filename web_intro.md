@@ -12,7 +12,7 @@ Atualmente existem vários doctypes desde modelos que aceitam entre duas versõe
 
 
 
-**_HTML 5 não exige mais doctype pois não usa mias SGML_**
+**_HTML 5 não exige mais doctype pois não usa mais SGML_**
 
 
 
