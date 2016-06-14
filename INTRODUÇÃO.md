@@ -12,7 +12,21 @@
             </title>
         </head>
         <body>
-            <div id="header">Cabeçalho da Pagina</div>
+                <div id="header">
+                        Cabeçalho da Pagina
+                </div>
+                <div id="menu">
+                        Menu inicial
+                </div>
+                <div id="content">
+                        Conteúdo
+                </div>
+                <div id="post">
+                        Post
+                </div>
+                <div id="footer">
+                        Rodapé
+                </div>
         </body>
     </html>
 
