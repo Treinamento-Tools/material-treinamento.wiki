@@ -2,8 +2,9 @@
 Esta é a página de introdução ao HTML apresentado na aula de desenvolvimento WEB
 
 #### DOCTYPES
-Doctype (Document Type Declaration) é o modulo usado na criação da página html definido pela W3C.
+Doctype (Document Type Declaration) é o modelo (conjunto de definições) usado na criação da página html definido pela W3C.
 
+Atualmente existem vários doctypes desde modelos que aceitam entre duas versões quando os modelos estritos:
 
 #### Estrutura do HTML 4
     <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN"
