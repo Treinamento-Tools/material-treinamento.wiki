@@ -3,6 +3,7 @@
 > Classe é um artefato de código-fonte onde são definidas características e comportamentos.
 > Objeto é uma instância de determinada classe.
 
+```java
     public class ContaCorrente {
    
         // característica
@@ -13,12 +14,13 @@
             saldo = saldo.subtract(valor);
         }
     }
-
+```
 
 * Herança
 
 > Permite o reuso de código.
 
+```java
     public class Conta {
         private int numero;
 
@@ -49,12 +51,13 @@
             saldo = saldo.subtract(valor);
         }
     }
-
+```
 
 * Encapsulamento
 
 > Encapsular é "esconder" os atributos de uma classe para evitar o uso indevido de determinado comportamento.
 
+```java
     public class ContaCorrente {
    
         // característica encapsulada
@@ -69,11 +72,13 @@
             saldo = saldo.subtract(valor);
         }
     }
+```
 
 * Polimorfismo
 
 > Se dá pela diferença de ação em um comportamento presente em subclasses que herdam de uma mesma classe.
 
+```java
     public interface ContaCartao {
         boolean possuiSaldoDisponivel();
     }
@@ -93,12 +98,13 @@
             return true;
         }
     }
-
+```
 
 * Coesão
 
 > Coesão é um conceito que está relacionado à correta divisão de responsabilidades entre os componentes de um sistema.
 
+```java
     public class Programa implements BaixaCoesao {
 
         public void salvaEmBanco() {}
@@ -118,12 +124,14 @@
             dbOracle.salvaEmBanco();
         }
     }
+```
 
 * Acoplamento
 
 > Acoplamento é o nível de dependência entre componentes de software, no caso de sistemas orientados à objetos. Quanto maior for a dependência entre as classes, mais difícil se torna a manutenção entre elas sem quebrar seu funcionamento. 
 > Como forma de evitar o alto acoplamento é foi criado o conceito de inversão de controle.
 
+```java
     public class Programa implements AltaCoesao, AltoAcoplamento {
         private BancoDadosOracle dbOracle;
         
@@ -146,3 +154,4 @@
             db.salvaEmBanco();
         }
     }
+```
