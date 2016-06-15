@@ -71,3 +71,12 @@ Atualmente existem vários doctypes desde modelos que aceitam entre duas versõe
             </footer>
     </body>
 </html>
+
+
+CSS 3
+
+
+JAVASCRIPT
+
+
+BOOSTRAP
