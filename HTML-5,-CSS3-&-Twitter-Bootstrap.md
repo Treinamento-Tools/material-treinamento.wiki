@@ -1,6 +1,6 @@
 ##HTML
 Esta é a página de introdução ao HTML apresentado na aula de desenvolvimento WEB
-![Introdução HTML](https://github.com/Treinamento-Tools/material-treinamento/blob/master/html_5.png)
+![Infográfico HTML](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/html_5_infografico.png)
 
 #### DOCTYPES
 Doctype (Document Type Declaration) é o modelo (conjunto de definições) usado na criação da página html definido pela W3C.
