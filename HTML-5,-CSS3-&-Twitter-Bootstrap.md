@@ -88,6 +88,8 @@ Seletores:
 - De tipo: a, h1, td, th, body
 
 
+![Arvore do DOM (Document Object Model)](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/arvore-dom-2.gif)
+
 Javascript
 
 
