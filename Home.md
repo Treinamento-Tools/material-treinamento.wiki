@@ -1,6 +1,15 @@
-## Bem-vindo à Wiki do Treinamento Java e Web da Tools.
+```java
+// Inicializando treinamento
+Treinamento treinamento = Treinamento.create("Tools")
+           .addConteudo(new ConteudoJava())
+           .addConteudo(new ConteudoWeb());
 
-### Aqui você encontrará informações sobre os seguintes tópicos:
+// Printando conteúdo...
+treinamento.printAll(System.out);
+```
+### Bem-vindo à Wiki do Treinamento Java e Web da Tools.
+
+**Aqui você encontrará informações sobre os seguintes tópicos:**
 
 **Treinamento**
 * [[Referências | Referências ]]
@@ -33,3 +42,8 @@
 * [[Acessando serviços REST/JSON|angular_rest]]
 * [[Diretivas|angular_directives]]
 * [[RequireJS|requirejs_intro]]
+
+```java
+// Iniciando thread
+treinamento.start();
+```
