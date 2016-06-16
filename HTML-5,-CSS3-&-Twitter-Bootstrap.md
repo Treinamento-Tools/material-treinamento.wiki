@@ -87,7 +87,7 @@ Cascading Style Sheets - Documento de estilos baseados no DOM - Document Object 
 - Identificador: #idElemento
 - De tipo: a, h1, td, th, body
 
-** Pseudo Classes:**
+**Pseudo Classes:**
 - :hover
 - :link
 - :visited
@@ -96,6 +96,20 @@ Cascading Style Sheets - Documento de estilos baseados no DOM - Document Object 
 - :nth-child(numero)
 - :nth-last-child(numero)
 - seletor1 + seletor2
+
+#### CSS3
+   border-radius:[tamanho];  /* bordas arredondadas */
+      border-radius:5px;
+   box-shadow:[topo] [esquerda] [borrão] [cor];  /* sombra */
+      box-shadow:2px 2px 2px #000;
+   text-shadow:[topo] [esquerda] [borrão] [cor];  /* sombra em letras */
+      text-shadow:2px 2px 2px #000;
+   opacity:[valor];  /* transparência */
+      opacity:0.5;
+   word-wrap:[definição]; /* quebra de palavra (quando ela ultrapassa o tamanho do elemento) */
+      word-wrap:break-word;
+   background-size:[largura] [altura];  /* especifica o tamanho do plano de fundo */
+      background-size:100px 80px;
 
 #### Document Object Model - DOM
 ![Arvore do DOM (Document Object Model)](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/arvore-dom-2.gif)
