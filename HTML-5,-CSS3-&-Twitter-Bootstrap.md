@@ -73,6 +73,9 @@ Atualmente existem vários doctypes desde modelos que aceitam entre duas versõe
 
 ***
 
+CANVAS
+SVG
+
 #### CSS
 Cascading Style Sheets - Documento de estilos baseados no DOM - Document Object Model - que é referenciado (linkado) por uma página para descrever como estilo da página será.
 
@@ -110,6 +113,10 @@ Cascading Style Sheets - Documento de estilos baseados no DOM - Document Object 
       word-wrap:break-word;
    background-size:[largura] [altura];  /* especifica o tamanho do plano de fundo */
       background-size:100px 80px;
+
+Transformações 2D
+Tranformações 3D
+Transições
 
 #### Document Object Model - DOM
 ![Arvore do DOM (Document Object Model)](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/arvore-dom-2.gif)
