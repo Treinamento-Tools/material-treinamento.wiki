@@ -82,10 +82,20 @@ Cascading Style Sheets - Documento de estilos baseados no DOM - Document Object 
     }
     /* comentário */
 
-Seletores:
+**Seletores:**
 - Classe: .elemento
 - Identificador: #idElemento
 - De tipo: a, h1, td, th, body
+
+** Pseudo Classes:**
+- :hover
+- :link
+- :visited
+- :last-child
+- :first-child
+- :nth-child(numero)
+- :nth-last-child(numero)
+- seletor1 + seletor2
 
 #### Document Object Model - DOM
 ![Arvore do DOM (Document Object Model)](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/arvore-dom-2.gif)
