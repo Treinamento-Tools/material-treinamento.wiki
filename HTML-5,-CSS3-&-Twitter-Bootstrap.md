@@ -45,21 +45,6 @@ Atualmente existem vários doctypes desde modelos que aceitam entre duas versõe
         </body>
     </html>
 
-
-#### CSS
-Cascading Style Sheets - Documento de estilos baseados no DOM - Document Object Model - que é referenciado (linkado) por uma página para descrever como estilo da página será.
-seletor [, seletor2, ...][:pseudo-class] {
-  propriedade: value;
- [outra propriedade: value2;  ...]
-}
-/* comentário */
-
-
-JAVASCRIPT
-
-
-BOOSTRAP
-
 #### Estrutura do HTML 5
     <!DOCTYPE html>
     <html lang="pt-br">
@@ -83,5 +68,27 @@ BOOSTRAP
             <footer>
                 Rodapé
             </footer>
-    </body>
-</html>
+        </body>
+    </html>
+
+***
+
+#### CSS
+Cascading Style Sheets - Documento de estilos baseados no DOM - Document Object Model - que é referenciado (linkado) por uma página para descrever como estilo da página será.
+
+    seletor [, seletor2, ...][:pseudo-class] {
+        propriedade: value;
+        [outra propriedade: value2;  ...]
+    }
+    /* comentário */
+
+Seletores:
+- Classe: .elemento
+- Identificador: #idElemento
+- De tipo: a, h1, td, th, body
+
+
+
+
+
+BOOSTRAP
