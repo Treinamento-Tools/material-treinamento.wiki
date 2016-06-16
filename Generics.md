@@ -5,13 +5,7 @@ import java.lang.reflect.Method;
 
 class Printer
 {
-   
-    public <T> void printArray(T[] list) {
-        for(T s : list) {
-            System.out.println(s);
-        }
-    }
- 
+    
 }
 
 public class Solution {
