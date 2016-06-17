@@ -126,3 +126,8 @@ Javascript
 
 
 BOOSTRAP
+
+
+
+##### Referências
+http://code.tutsplus.com/pt/tutorials/the-30-css-selectors-you-must-memorize--net-16048
