@@ -6,9 +6,11 @@ Esta é a página de introdução ao HTML apresentado na aula de desenvolvimento
 Doctype (Document Type Declaration) é o modelo (conjunto de definições) usado na criação da página html definido pela W3C.
 
 Atualmente existem vários doctypes desde modelos que aceitam entre duas versões quando os modelos estritos:
+```html
 * `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">`
 * `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/frameset.dtd">`
 * `<?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"            "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">`
+```
 
 
 
@@ -17,6 +19,7 @@ Atualmente existem vários doctypes desde modelos que aceitam entre duas versõe
 
 
 #### Estrutura do HTML 4
+```html
     <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN"
         "http://www.w3.org/TR/html4/strict.dtd">
     <html>
@@ -44,8 +47,10 @@ Atualmente existem vários doctypes desde modelos que aceitam entre duas versõe
                 </div>
         </body>
     </html>
+```
 
 #### Estrutura do HTML 5
+```html
     <!DOCTYPE html>
     <html lang="pt-br">
         <head>
@@ -70,7 +75,7 @@ Atualmente existem vários doctypes desde modelos que aceitam entre duas versõe
             </footer>
         </body>
     </html>
-
+```
 ***
 
 CANVAS
@@ -78,12 +83,13 @@ SVG
 
 #### CSS
 Cascading Style Sheets - Documento de estilos baseados no DOM - Document Object Model - que é referenciado (linkado) por uma página para descrever como estilo da página será.
-
+```css
     seletor [, seletor2, ...][:pseudo-class] {
         propriedade: value;
         [outra propriedade: value2;  ...]
     }
     /* comentário */
+```
 
 **Seletores:**
 - Classe: .elemento
@@ -101,6 +107,7 @@ Cascading Style Sheets - Documento de estilos baseados no DOM - Document Object 
 - seletor1 + seletor2
 
 #### CSS3
+```css
    border-radius:[tamanho];  /* bordas arredondadas */
       border-radius:5px;
    box-shadow:[topo] [esquerda] [borrão] [cor];  /* sombra */
@@ -113,6 +120,7 @@ Cascading Style Sheets - Documento de estilos baseados no DOM - Document Object 
       word-wrap:break-word;
    background-size:[largura] [altura];  /* especifica o tamanho do plano de fundo */
       background-size:100px 80px;
+```
 
 Transformações 2D
 Tranformações 3D
@@ -124,12 +132,15 @@ Transições
 #### Javascript
 - Linguagem de script que manipula o DOM.
 Variáveis:
+```js
    var variavel = "";
    variavel = 10;
    variavel = 10.4;
+```
 Sem tipagem!
 
 ##### Objetos (objetos! e não classes!):
+```js
     var Produto = function (nome, valor) {
         this.nome = nome;
         this.valor = valor;
@@ -138,7 +149,7 @@ Sem tipagem!
         }
     };
     var vinho = new Produto('vinho', 18.5);
-
+```
 Ao criar um objeto usando a função acima, o método sempre é criado ocupando a memória;
 E se pudéssemos criar métodos (funções em comum) entre os objetos de determinado tipo?
 ##### Prototype!
@@ -146,7 +157,7 @@ E se pudéssemos criar métodos (funções em comum) entre os objetos de determi
     Produto.prototype.descrever = function () {
         console.log('O produto ' + this.nome + ' custa ' + this.valor + ' reais');
     }
-
+```
 
 
 
