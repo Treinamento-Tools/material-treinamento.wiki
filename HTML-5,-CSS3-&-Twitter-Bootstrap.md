@@ -178,4 +178,5 @@ lista.appendChild(elem);
 
 ##### Referências
 Document Object Model Explicado com JS - http://www.devfuria.com.br/javascript/dom/
+
 Seletores CSS - http://code.tutsplus.com/pt/tutorials/the-30-css-selectors-you-must-memorize--net-16048
