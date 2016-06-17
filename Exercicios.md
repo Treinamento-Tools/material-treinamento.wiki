@@ -8,12 +8,12 @@ Após submeter o exercício acesse "Submissions" > "View Results" - Copie a URL 
 **Aula I:**
 
 Resolva:
-* [Java Stdin e Stout](https://www.hackerrank.com/challenges/java-stdin-and-stdout-1) ([[ view | Java-Stdin-e-Stout]])
-* [Int to String](https://www.hackerrank.com/challenges/java-int-to-string) ([[ view | Int-to-String]])
-* [Generics](https://www.hackerrank.com/challenges/java-generics) ([[ view | Generics]])
-* [Comparator](https://www.hackerrank.com/challenges/java-comparator) ([[ view | Comparator]])
-* [Abstract Class](https://www.hackerrank.com/challenges/java-abstract-class) ([[ view | Abstract-Class]])
-* [Interfaces](https://www.hackerrank.com/challenges/java-interface) ([[ view | Interfaces]])
-* [Try-catch](https://www.hackerrank.com/challenges/java-exception-handling-try-catch) ([[ view | Try-catch]])
+* [Java Stdin e Stout](https://www.hackerrank.com/challenges/java-stdin-and-stdout-1) ([[ view | Exercício-Java-Stdin-e-Stout]])
+* [Int to String](https://www.hackerrank.com/challenges/java-int-to-string) ([[ view | Exercício-Int-to-String]])
+* [Generics](https://www.hackerrank.com/challenges/java-generics) ([[ view | Exercício-Generics]])
+* [Comparator](https://www.hackerrank.com/challenges/java-comparator) ([[ view | Exercício-Comparator]])
+* [Abstract Class](https://www.hackerrank.com/challenges/java-abstract-class) ([[ view | Exercício-Abstract-Class]])
+* [Interfaces](https://www.hackerrank.com/challenges/java-interface) ([[ view | Exercício-Interfaces]])
+* [Try-catch](https://www.hackerrank.com/challenges/java-exception-handling-try-catch) ([[ view | Exercício-Try-catch]])
 
 
