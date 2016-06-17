@@ -142,7 +142,7 @@ Sem tipagem!
 Ao criar um objeto usando a função acima, o método sempre é criado ocupando a memória;
 E se pudéssemos criar métodos (funções em comum) entre os objetos de determinado tipo?
 ##### Prototype!
-
+```js
     Produto.prototype.descrever = function () {
         console.log('O produto ' + this.nome + ' custa ' + this.valor + ' reais');
     }
