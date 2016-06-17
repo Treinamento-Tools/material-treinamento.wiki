@@ -159,11 +159,23 @@ E se pudéssemos criar métodos (funções em comum) entre os objetos de determi
     }
 ```
 
-
-
-BOOSTRAP
+##### Manipulação do DOM
+```js
+var elemento = document.getElementById("identificacao");
+var elementos = document.getElementsByName("nome-dos-elementos");
+var spans = document.getElementsByTagName("span");
+var elementos = document.getElementsByClassName("nome-da-classe");
+elem.childNodes     // lista completa de filhos
+var link = document.getElementById("um-link-qualquer");
+console.log(link.href);
+var elem = document.createElement("li");
+var texto = document.createTextNode("mais um item");
+lista.appendChild(elem);
+```
+#### Twitter Bootstrap
 
 
 
 ##### Referências
+Document Object Model Explicado com JS - http://www.devfuria.com.br/javascript/dom/
 Seletores CSS - http://code.tutsplus.com/pt/tutorials/the-30-css-selectors-you-must-memorize--net-16048
