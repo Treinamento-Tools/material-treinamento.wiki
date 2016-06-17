@@ -84,8 +84,20 @@ Atualmente existem vários doctypes desde modelos que aceitam entre duas versõe
 ```
 ***
 
-CANVAS
-SVG
+
+###### SVG - Scalable Vector Graphic - Estático
+```html
+<svg width="100" height="100">
+  <circle cx="50" cy="50" r="40" stroke="green" stroke-width="4" fill="yellow" />
+</svg>
+
+<svg width="400" height="180">
+  <rect x="50" y="20" rx="20" ry="20" width="150" height="150"
+  style="fill:red;stroke:black;stroke-width:5;opacity:0.5" />
+</svg>
+```
+
+###### CANVAS - Gráficos 2D/3D com uso de javascrip - dinâmico
 
 #### CSS
 Cascading Style Sheets - Documento de estilos baseados no DOM - Document Object Model - que é referenciado (linkado) por uma página para descrever como estilo da página será.
@@ -128,9 +140,28 @@ Cascading Style Sheets - Documento de estilos baseados no DOM - Document Object 
       background-size:100px 80px;
 ```
 
-Transformações 2D
-Tranformações 3D
-Transições
+##### Transformações
+
+###### Translations
+```css
+div {
+  /* Move o elemento no eixo horizontal */
+  transform: translateX(50px);
+}
+```
+
+###### Rotação
+```css
+div {
+   transform: rotate(-10deg);
+}
+```
+##### Scale
+```css
+div { 
+   transform: scale(1.2);
+}
+```
 
 #### Document Object Model - DOM
 ![Arvore do DOM (Document Object Model)](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/arvore-dom-2.gif)
