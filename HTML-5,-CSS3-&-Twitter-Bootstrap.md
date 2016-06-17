@@ -122,7 +122,9 @@ Transições
 ![Arvore do DOM (Document Object Model)](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/arvore-dom-2.gif)
 
 Javascript
-
+- Linguagem de script que manipula o DOM.
+Variáveis:
+   var variavel = "";
 
 
 BOOSTRAP
@@ -130,4 +132,4 @@ BOOSTRAP
 
 
 ##### Referências
-http://code.tutsplus.com/pt/tutorials/the-30-css-selectors-you-must-memorize--net-16048
+Seletores CSS - http://code.tutsplus.com/pt/tutorials/the-30-css-selectors-you-must-memorize--net-16048
