@@ -7,8 +7,8 @@ Sobre objetos...
 * Elimine referências obsoletas
 
 Métodos comuns à todos objetos
-* Sempre sobreponha a dupla equals e hashCode quando necessário
-* Sempre sobreponha toString
+* Sempre sobrescreva a dupla equals e hashCode quando necessário
+* Sempre sobrescreva toString
 
 Classes e Interfaces
 * Prefira composição em vez de herança
@@ -36,8 +36,9 @@ Serialização
 Programação em Geral
 * Reduza o escopo de variáveis locais
 * Prefira loops for-each aos tradicionais loops for
-* Prefira tipos primitivos a primitivos encaixotados, com algumas exceções
+* Prefira tipos primitivos a classes de primitivos (Boxing), com algumas exceções
 * Evite Strings onde outros tipos forem mais apropriados
 
 
 [API Java 8] (https://docs.oracle.com/javase/8/docs/api)
+
