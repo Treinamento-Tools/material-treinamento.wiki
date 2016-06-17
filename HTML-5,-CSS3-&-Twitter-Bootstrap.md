@@ -121,10 +121,33 @@ Transições
 #### Document Object Model - DOM
 ![Arvore do DOM (Document Object Model)](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/arvore-dom-2.gif)
 
-Javascript
+#### Javascript
 - Linguagem de script que manipula o DOM.
 Variáveis:
    var variavel = "";
+   variavel = 10;
+   variavel = 10.4;
+Sem tipagem!
+
+##### Objetos (objetos! e não classes!):
+    var Produto = function (nome, valor) {
+        this.nome = nome;
+        this.valor = valor;
+        this.descrever = function () {
+            console.log('O produto ' + this.nome + ' custa ' + this.valor + ' reais');
+        }
+    };
+    var vinho = new Produto('vinho', 18.5);
+
+Ao criar um objeto usando a função acima, o método sempre é criado ocupando a memória;
+E se pudéssemos criar métodos (funções em comum) entre os objetos de determinado tipo?
+##### Prototype!
+
+    Produto.prototype.descrever = function () {
+        console.log('O produto ' + this.nome + ' custa ' + this.valor + ' reais');
+    }
+
+
 
 
 BOOSTRAP
