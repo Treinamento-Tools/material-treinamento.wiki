@@ -61,6 +61,7 @@ Para auxílio no exercício, user a documentação do twitter bootstrap: http://
 
 
 Exemplo de tela construída: 
+![Interface Nova imp](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/importacao-arquivo.png)
 ![Interface Nova](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/prototipo-novo.png)
 
 O que deve ser exercitado (obrigatório):
