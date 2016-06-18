@@ -254,7 +254,7 @@ col-md-8 // Medium devices Desktops (≥992px)
 col-lg-8 // Large devices Desktops (≥1200px)
 ```
 
-
+![Bootstrap CS](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/bootstrap-cheat-sheet.png)
 
 ##### Referências
 Document Object Model Explicado com JS - http://www.devfuria.com.br/javascript/dom/
