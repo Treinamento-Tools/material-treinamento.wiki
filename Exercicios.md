@@ -31,7 +31,8 @@ O que deve ser exercitado (obrigatório):
 - Uso da grid do bootstrap e tratamento de estilos CSS próprios.
 - Uso de formulários do bootstrap.
 - Uso de ícones e tipografia.
-- Usar tabs para separar as funcionalidades, Por exemplo.
+- Usar Abas para separar as funcionalidades, Por exemplo:
+![Tabs](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/tabs.png)
 - tags: ```html <form>, <input type="text">, <input type="date">, <button> ```
 
 
