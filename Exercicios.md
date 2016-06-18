@@ -23,8 +23,11 @@ Esta é a interface gráfica antiga do formulário de avaliação:
 Construir uma interface utilizando a biblioteca bootstrap. Esta interface nova deve ser separada em 4 seções: Importação de arquivo, Informações Gerais, Avaliação do Profissional e Conclusão
 
 1 - Construa as 4 abas das funcionalidades em uma pagina inicial (vide exemplo abaixo).
-2 - Separar estas quatro seções em 4 arquivos distintos dentro do projeto que construímos em aula. 
+
+2 - Separar estas quatro seções em 4 arquivos distintos dentro do projeto que construímos em aula.
+ 
 3 - Unir todos os arquivos em cada seção de uma aba.
+
 
 Para auxílio no exercício, user a documentação do twitter bootstrap: http://getbootstrap.com/components/#nav-tabs
 ```html
