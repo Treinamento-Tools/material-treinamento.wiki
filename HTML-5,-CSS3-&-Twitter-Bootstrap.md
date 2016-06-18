@@ -227,7 +227,7 @@ var texto = document.createTextNode("mais um item");
 lista.appendChild(elem);
 ```
 #### Twitter Bootstrap
-Conjunto de bibliotecas Javascript junto com CSS3 e HTML5 para desenvolver sites que podem ser responsivos.
+Conjunto de componentes CSS e HTML com JavaScript para desenvolver aplicações web que podem ser responsivos.
 
 
 ##### Referências
