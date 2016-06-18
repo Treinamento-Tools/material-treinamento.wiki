@@ -229,6 +229,25 @@ lista.appendChild(elem);
 #### Twitter Bootstrap
 Conjunto de componentes CSS e HTML com JavaScript para desenvolver aplicações web que podem ser responsivos.
 
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1">
+```
+Primeira coisa para ativar responsividade é usarmos a metatag viewport definindo a largura inicial como a do dispositivo automaticamente com escala inicial de 1
+
+
+#####GRID:
+
+ - Container:
+   Elemento que envolve todo o conteúdo da página. No framework existem dois tipos:
+     - container-fluid: tamanho fluído (width:100%) que aumenta ou diminui de acordo com o viewport.
+     - container: tamanho fixo respeitando uma centralização / deixando espaços entre as páginas
+ - A largura de todo o site é divido em 12 colunas - os espaços são calculados assim.
+```html
+<section class="col-md-12">
+</section>
+```
+
+
 
 ##### Referências
 Document Object Model Explicado com JS - http://www.devfuria.com.br/javascript/dom/
