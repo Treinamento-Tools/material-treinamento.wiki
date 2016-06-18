@@ -243,10 +243,16 @@ Primeira coisa para ativar responsividade é usarmos a metatag viewport definind
      - container: tamanho fixo respeitando uma centralização / deixando espaços entre as páginas
  - A largura de todo o site é divido em 12 colunas - os espaços são calculados assim.
 ```html
-<section class="col-md-12">
+<section class="col-xs-12 col-sm-12 col-md-8 col-lg-8">
 </section>
 ```
-
+onde:
+```css
+col-xs-12 //  Extra small devices (Phones) (<768px)
+col-sm-12 //  Small devices Tablets (≥768px)
+col-md-8 // Medium devices Desktops (≥992px)
+col-lg-8 // Large devices Desktops (≥1200px)
+```
 
 
 ##### Referências
