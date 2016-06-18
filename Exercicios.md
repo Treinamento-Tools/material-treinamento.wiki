@@ -18,11 +18,14 @@ Resolva:
 
 **Aula II:**
 Esta é a interface gráfica antiga do formulário de avaliação:
-https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/prototipo-antigo.png 
+![Interface Antiga](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/prototipo-antigo.png )
 
 Construir uma interface utilizando a biblioteca bootstrap. Esta interface nova deve ser separada em 4 seções: Importação de arquivo, Informações Gerais, Avaliação do Profissional e Conclusão
 
+Separar estas quatro seções em 4 arquivos distintos dentro do projeto que construímos em aula.
+
 Exemplo de tela construída: 
+![Interface Nova](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/prototipo-novo.png)
 
 O que deve ser exercitado (obrigatório):
 - Uso da grid do bootstrap e tratamento de estilos CSS próprios.
