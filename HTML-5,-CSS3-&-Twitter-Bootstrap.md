@@ -255,6 +255,7 @@ col-lg-8 // Large devices Desktops (≥1200px)
 ```
 
 
+
 ##### Referências
 Document Object Model Explicado com JS - http://www.devfuria.com.br/javascript/dom/
 
@@ -263,3 +264,5 @@ Seletores CSS - http://code.tutsplus.com/pt/tutorials/the-30-css-selectors-you-m
 Tutoriais simples sobre todos os padrões W3C - http://www.w3schools.com/
 
 Twitter Bootstrap - http://getbootstrap.com
+
+Twitter Bootstrap Cheat Sheet - http://creativealive.com/master-cheat-sheet-twitter-bootstrap-3-pdf-download/
