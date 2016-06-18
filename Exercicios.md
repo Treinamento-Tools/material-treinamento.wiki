@@ -27,6 +27,35 @@ Construir uma interface utilizando a biblioteca bootstrap. Esta interface nova d
 3 - Unir todos os arquivos em cada seção de uma aba.
 
 Para auxílio no exercício, user a documentação do twitter bootstrap: http://getbootstrap.com/components/#nav-tabs
+```html
+<ul class="nav nav-tabs" role="tablist">
+    <li role="presentation" class="active">
+        <a href="#passo1" data-toggle="tab" aria-controls="passo1" role="tab" title="Step 1">
+            <span class="round-tab">
+                <i class="glyphicon glyphicon-folder-open"></i>
+            </span>
+        </a>
+    </li>
+    <li role="presentation">
+        <a href="#passo2" data-toggle="tab" aria-controls="passo2" role="tab" title="Step 2">
+            <span class="round-tab">
+                <i class="glyphicon glyphicon-tags"></i>
+            </span>
+        </a>
+    </li>
+</ul>
+
+<div class="tab-content">
+    <div class="tab-pane active" role="tabpanel" id="passo1">
+        <h1>Tab1</h1>
+    </div>
+    <div class="tab-pane" role="tabpanel" id="passo2">
+        <h1>Tab2</h1>
+    </div>
+    
+</div>
+```
+
 
 Exemplo de tela construída: 
 ![Interface Nova](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/prototipo-novo.png)
