@@ -16,4 +16,18 @@ Resolva:
 * [Interfaces](https://www.hackerrank.com/challenges/java-interface) ([[ view | Exercício-Interfaces]])
 * [Try-catch](https://www.hackerrank.com/challenges/java-exception-handling-try-catch) ([[ view | Exercício-Try-catch]])
 
+**Aula II:**
+Através da interface gráfica antiga do formulário de avaliação - Construir uma interface utilizando a biblioteca bootstrap.
+
+Exemplo de tela construída: 
+
+O que deve ser exercitado:
+- Uso da grid do bootstrap e tratamento de estilos CSS próprios.
+- Uso de formulários do bootstrap.
+- Uso de ícones e tipografia.
+
+Algumas considerações:
+    - Neste exercício não serão avaliadas técnicas JavaScript para adicionar comportamento no formulário visto que o mesmo visa o uso da biblioteca sem dar fluxo total na funcionalidade.
+    - O exercício em questão considera o uso de scripts já desenvolvidos e disponíveis como no bootsnipp desde que a intenção seja de aprimorar a interface gráfica apresentando mais experiência ao usuário.
+
 
