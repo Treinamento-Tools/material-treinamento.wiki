@@ -18,7 +18,7 @@
 
 **WEB**
 
-* [[HTML5, CSS3 e o Bootstrap| HTML-5%2C-CSS3-%26-Twitter-Bootstrap]]
+* [[HTML5, CSS3 e o Bootstrap|HTML-5,-CSS3-&-Twitter-Bootstrap]]
 
 **AngularJS**
 
