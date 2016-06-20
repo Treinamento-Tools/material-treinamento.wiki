@@ -20,7 +20,6 @@ treinamento.printAll(System.out);
 * [[Conhecendo a API | Conhecendo-a-API]]
 * [[Servlets/JSP  |java_Servlet_JSP]]
 * [[Servidor de Aplicação  |java_Application_server]]
-* [[Frameworks Tools  |java_framework_tools]]
 * [[Eclipse IDE  |Eclipse-IDE]]
 * [[Maven |Maven]]
 * [[EJB |java_ejb]]
