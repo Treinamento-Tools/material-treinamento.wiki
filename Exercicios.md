@@ -7,7 +7,6 @@ Após submeter o exercício acesse "Submissions" > "View Results" - Copie a URL 
 
 **Aula I:**
 
-Resolva:
 * [Java Stdin e Stout](https://www.hackerrank.com/challenges/java-stdin-and-stdout-1) ([[ view | Exercício-Java-Stdin-e-Stout]])
 * [Int to String](https://www.hackerrank.com/challenges/java-int-to-string) ([[ view | Exercício-Int-to-String]])
 * [Generics](https://www.hackerrank.com/challenges/java-generics) ([[ view | Exercício-Generics]])
