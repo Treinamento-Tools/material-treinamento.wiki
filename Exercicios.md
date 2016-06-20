@@ -15,6 +15,11 @@ Após submeter o exercício acesse "Submissions" > "View Results" - Copie a URL 
 * [Interfaces](https://www.hackerrank.com/challenges/java-interface) ([[ view | Exercício-Interfaces]])
 * [Try-catch](https://www.hackerrank.com/challenges/java-exception-handling-try-catch) ([[ view | Exercício-Try-catch]])
 
+**Extras**
+
+* [Varargs](https://www.hackerrank.com/challenges/simple-addition-varargs) - ([Saiba mais] (http://docs.oracle.com/javase/1.5.0/docs/guide/language/varargs.html))
+* [Java Factory Pattern](https://www.hackerrank.com/challenges/java-factory) - ([Saiba mais] (http://howtodoinjava.com/design-patterns/creational/implementing-factory-design-pattern-in-java/))
+
 **Aula II:**
 
 * [[Exercício prático de Html/Css/Bootstrap | Exercício-prático-de-html-css-Bootstrap]]
