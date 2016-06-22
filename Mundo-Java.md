@@ -1,11 +1,17 @@
-### O Pequeno Mundo **Java ME Embedded**
+### O Pequeno Mundo **[Java ME Embedded](http://docs.oracle.com/javame/8.3/index.html)**
 
 ![](http://www.oracle.com/ocom/groups/public/@ocompublic/documents/webcontent/1844141.jpeg)
 
-### O Complexo Mundo **Java SE**
+### O Complexo Mundo **[Java SE](http://docs.oracle.com/javase/8/javase-books.htm)**
 
 ![](http://www.oracle.com/ocom/groups/public/@otn/documents/digitalasset/2167990.jpg)
 
-### Ainda mais complexo Mundo **Java EE**
+### Ainda mais complexo Mundo **[Java EE](http://docs.oracle.com/javaee/7/index.html)**
 
 ![](https://lazure2.files.wordpress.com/2013/06/image53.png)
+
+### **[Java Community Process](https://jcp.org/en/home/index)**
+
+O Java Community Process Program é uma comunidade aberta que serve como mecanismo para o desenvolvimento de especificações técnicas para a tecnologia Java através das JSRs (Java Specification Requests).
+
+Saiba mais [JSR by Platform](https://jcp.org/en/jsr/platform)
