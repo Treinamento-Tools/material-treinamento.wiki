@@ -31,7 +31,7 @@ init()
 ```
 ```java
 // Filtra a requisição enviada pelo cliente ou por outro filtro
-doFilter(HttpServletRequest, HttpServletResponse)
+doFilter(HttpServletRequest, HttpServletResponse, FilterChain)
 ```
 ```java
 // finaliza o ciclo de vida
