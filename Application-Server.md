@@ -1,10 +1,4 @@
-### O Complexo mundo Java SE
 
-![](http://www.oracle.com/ocom/groups/public/@otn/documents/digitalasset/2167990.jpg)
-
-### Ainda mais complexo mundo Java EE
-
-![](https://lazure2.files.wordpress.com/2013/06/image53.png)
 
 ### Apache Tomcat®
 
