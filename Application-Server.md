@@ -22,11 +22,11 @@ Isso significa que o servidor já possui os recursos necessários para rodar uma
 
 ### Outros Servidores de Aplicação
 
-* [Weblogic] (https://www.oracle.com/middleware/weblogic/index.html)
+* [Oracle Weblogic] (https://www.oracle.com/middleware/weblogic/index.html)
 
 ![](https://community.dynatrace.com/community/download/attachments/45383813/OracleSmall.png?version=1&modificationDate=1302510275983&api=v2)
 
-* [Websphere](http://www.ibm.com/software/websphere)
+* [IBM Websphere](http://www.ibm.com/software/websphere)
 
 ![](http://convensysglobal.com/wp-content/uploads/2014/09/ibm-websphere.jpeg)
 
