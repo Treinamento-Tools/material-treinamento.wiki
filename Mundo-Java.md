@@ -13,6 +13,9 @@
 ### Do the evolution
 
 ![](https://steveschols.files.wordpress.com/2013/12/javaee_future.png)
+> JPE (Java Professional Edition)*
+
+ 
 
 ### **[Java Community Process](https://jcp.org/en/home/index)**
 
