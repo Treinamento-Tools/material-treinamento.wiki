@@ -7,8 +7,9 @@
 **JAVA**
 * [[POO | Programação-Orientada-à-Objetos]]
 * [[Conhecendo a API | Conhecendo-a-API]]
-* [[Servlets/JSP  |java_Servlet_JSP]]
-* [[Servidor de Aplicação  |java_Application_server]]
+* [[Mundo Java  |  Mundo-Java]]
+* [[Servlets/JSP  | Servlet/JSP]]
+* [[Servidor de Aplicação  |  Application-Server]]
 * [[Eclipse IDE  |Eclipse-IDE]]
 * [[Maven |Maven]]
 * [[EJB |java_ejb]]
