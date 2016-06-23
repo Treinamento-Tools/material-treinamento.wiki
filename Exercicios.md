@@ -20,6 +20,13 @@ Após submeter o exercício acesse "Submissions" > "View Results" - Copie a URL 
 * [Varargs](https://www.hackerrank.com/challenges/simple-addition-varargs) ([Saiba mais] (http://docs.oracle.com/javase/1.5.0/docs/guide/language/varargs.html)) ([[ view | Exercício-Varargs]])
 * [Java Factory Pattern](https://www.hackerrank.com/challenges/java-factory) ([Saiba mais] (http://howtodoinjava.com/design-patterns/creational/implementing-factory-design-pattern-in-java/)) ([[ view | Exercício-Factory-Pattern]])
 
+Extra F*** test - will make you cry like a baby
+
+* [Annotations e Reflection] (https://www.hackerrank.com/challenges/java-annotations) ([[ view | Exercício-Annotations-e-Reflection]])
+
+[Annotations](https://docs.oracle.com/javase/tutorial/java/annotations/basics.html)
+[Reflection](https://docs.oracle.com/javase/tutorial/reflect/member/index.html)
+
 **Aula II:**
 
 * [[Exercício prático de Html/Css/Bootstrap | Exercício-prático-de-html-css-Bootstrap]]
