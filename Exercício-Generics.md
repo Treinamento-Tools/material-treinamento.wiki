@@ -6,6 +6,10 @@ import java.lang.reflect.Method;
 
 class Printer
 {
+    /**
+     * Adicionado na versão JavaSE 5, tem como objetivo possibilitar a tipagem de métodos e classes de forma
+     * à assegurar a integridade da implementação.
+     */
     public <T> void printArray(T[] array ) {
         for(T t : array) {
             System.out.println(t);
