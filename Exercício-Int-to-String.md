@@ -10,7 +10,9 @@ public class Solution {
 		try{
 			Scanner in = new Scanner(System.in);
 			int n=in.nextInt();
-			//String s=???; Complete this line below
+                        // String s = String.valueOf(n);
+			String s = Integer.toString(n);
+
 
 			if(n==Integer.parseInt(s))
 			{
