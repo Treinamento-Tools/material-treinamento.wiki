@@ -24,8 +24,8 @@ Extra F*** test - will make you cry like a baby
 
 * [Annotations e Reflection] (https://www.hackerrank.com/challenges/java-annotations) ([[ view | Exercício-Annotations-e-Reflection]])
 
-[Annotations](https://docs.oracle.com/javase/tutorial/java/annotations/basics.html)
-[Reflection](https://docs.oracle.com/javase/tutorial/reflect/member/index.html)
+> Leia sobre [Annotations](https://docs.oracle.com/javase/tutorial/java/annotations/basics.html)
+> e sobre [Reflection](https://docs.oracle.com/javase/tutorial/reflect/member/index.html)
 
 **Aula II:**
 
