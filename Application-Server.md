@@ -1,16 +1,22 @@
-### Apache [Tomcat](http://tomcat.apache.org/) 7+
+### Introdução
 
-![](http://tomcat.apache.org/images/tomcat.png) <br/>
+Servidores de Aplicação (Application Server) são sistema que funcionam como um middleware para apoio à outros sistema (aplicações) diminuindo a complexidade no desenvolvimento. 
 
-Simplesmente um Web Container! É utilizado para distribuição de aplicações Java Enterprise que utilizem Servlet/JSP. Além disso, nas versões mais recentes, possuí suporte à WebSockets.
+Os recursos fornecidos pelos servidores irão variar de acordo com a especificação do Java EE em que foram baseados, mas geralmente são: conexão com banco de dados, comunicação via protocolos JMS, conexão http e https, SOAP, REST, etc...
 
-Isso significa que para construir uma aplicação Java mais complexa, é necessário adicionar as libs à sua aplicação. Assim, se eu quiser utilizar a JPA para camada de persistência, preciso escolher qual implementação irei utilizar e adicionar a dependência ao meu projeto.
+### Hierarquia do ClassLoader
 
-### [Jetty](http://www.eclipse.org/jetty/)
+ClassLoader é um mecanismo da plataforma Java para inicializar os recursos necessários para o funcionamento de uma aplicação, seja ela standalone ou dentro de um servidor de aplicação.
 
-![](http://www.eclipse.org/jetty/images/jetty-logo-80x22.png)
+Se tratando de servidor de aplicação, temos uma hierarquia que deve ser conhecida para evitar problemas como o *ClassCastException* que ocorre quando uma classe com mesmo package e name está no ClassLoader da aplicação mas é incompatível com a classe que está se tentando instanciar.
 
-Assim como o Tomcat, o Jetty é um Web Container para desenvolvimento de aplicação Java mais simples.
+A figura abaixo mostra a hierarquia do ClassLoader numa aplicação JavaEE (.ear) dentro de um servidor de aplicação.
+
+![](http://what-when-how.com/wp-content/uploads/2011/06/tmp650_thumb1.jpg)
+
+Geralmente, os servidores de aplicação possuem um mecanismo para isolar o ClassLoader da aplicação para dar preferência às bibliotecas adicionadas na aplicação.
+
+***
 
 ### [Wildfly](http://www.wildfly.org/) 10
 
@@ -34,4 +40,22 @@ Isso significa que o servidor já possui os recursos necessários para rodar uma
 
 ![](http://www.h-online.com/imgs/43/6/3/6/7/1/2/glassfish_logo_200-e75d4a3e717904ad.png)
 
+***
 
+### Web Containers
+
+São sistemas mais simples que fornecem recursos básicos para as aplicações.
+
+### Apache [Tomcat](http://tomcat.apache.org/) 7+
+
+![](http://tomcat.apache.org/images/tomcat.png) <br/>
+
+Simplesmente um Web Container! É utilizado para distribuição de aplicações Java Enterprise que utilizem Servlet/JSP. Além disso, nas versões mais recentes, possuí suporte à WebSockets.
+
+Isso significa que para construir uma aplicação Java mais complexa, é necessário adicionar as libs à sua aplicação. Assim, se eu quiser utilizar a JPA para camada de persistência, preciso escolher qual implementação irei utilizar e adicionar a dependência ao meu projeto.
+
+### [Jetty](http://www.eclipse.org/jetty/)
+
+![](http://www.eclipse.org/jetty/images/jetty-logo-80x22.png)
+
+Assim como o Tomcat, o Jetty é um Web Container para desenvolvimento de aplicação Java mais simples.
