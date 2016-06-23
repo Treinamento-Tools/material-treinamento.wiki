@@ -17,8 +17,8 @@ Após submeter o exercício acesse "Submissions" > "View Results" - Copie a URL 
 
 **Extras**
 
-* [Varargs](https://www.hackerrank.com/challenges/simple-addition-varargs) ([Saiba mais] (http://docs.oracle.com/javase/1.5.0/docs/guide/language/varargs.html))
-* [Java Factory Pattern](https://www.hackerrank.com/challenges/java-factory) ([Saiba mais] (http://howtodoinjava.com/design-patterns/creational/implementing-factory-design-pattern-in-java/))
+* [Varargs](https://www.hackerrank.com/challenges/simple-addition-varargs) ([Saiba mais] (http://docs.oracle.com/javase/1.5.0/docs/guide/language/varargs.html)) ([[ view | Exercício-Varargs]])
+* [Java Factory Pattern](https://www.hackerrank.com/challenges/java-factory) ([Saiba mais] (http://howtodoinjava.com/design-patterns/creational/implementing-factory-design-pattern-in-java/)) ([[ view | Exercício-Factory-Pattern]])
 
 **Aula II:**
 
