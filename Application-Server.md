@@ -62,7 +62,7 @@ Assim como o Tomcat, o Jetty é um Web Container para desenvolvimento de aplica�
 
 *** 
 
-### 
+### Novas tendências
 
 * [Serverless Architecture](http://martinfowler.com/articles/serverless.html)
     * Arquitetura de software baseado em serviços distribuídos na nuvem.
