@@ -2,6 +2,16 @@
 
 ![](http://www.oracle.com/ocom/groups/public/@ocompublic/documents/webcontent/1844141.jpeg)
 
+* Java Runtime para dispositivos baseados na arquitetura ARM.
+* Features:
+    * Conexão Wireless
+    * Webservices
+    * Localização
+* Plataformas:
+    * Raspberry Pi Model B on Debian Linux
+    * STMicroelectronics STM32429I-EVAL (CortexM4/RTX)
+    * STMicroelectronics 32746GDISCOVERY (CortexM7/RTX)
+
 ### O Complexo Mundo **[Java SE](http://docs.oracle.com/javase/8/javase-books.htm)**
 
 ![](http://www.oracle.com/ocom/groups/public/@otn/documents/digitalasset/2167990.jpg)
@@ -14,7 +24,6 @@
 
 ![](https://steveschols.files.wordpress.com/2013/12/javaee_future.png)
 > JPE (Java Professional Edition)*
-
  
 
 ### **[Java Community Process](https://jcp.org/en/home/index)**
