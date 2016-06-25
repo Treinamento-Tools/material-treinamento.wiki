@@ -29,9 +29,9 @@
 
 ![](https://lazure2.files.wordpress.com/2013/06/image53.png)
 
-* EJB
+* EJB (Objetos de negócio)
 * CDI (Injeção de dependência)
-* JPA (Persistência)
+* JPA (Persistência de dados)
 * JTA (Gerenciamento de transações com banco de dados)
 * JavaMail
 * JAX-WS (WebServices SOAP)
@@ -40,6 +40,7 @@
 * JSON Processing
 * Websockets
 * JAAS (Java Authentication and Authorization Service)
+...
 
 ### Veja a evolução...
 
