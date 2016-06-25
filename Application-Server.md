@@ -60,22 +60,5 @@ Isso significa que para construir uma aplicação Java mais complexa, é necess�
 
 Assim como o Tomcat, o Jetty é um Web Container para desenvolvimento de aplicação Java mais simples.
 
-*** 
-
-### Novas tendências
-
-* [Serverless Architecture](http://martinfowler.com/articles/serverless.html)
-    * Arquitetura de software baseado em serviços distribuídos na nuvem.
-    * Backend para vários tipos de clientes: mobile, webapps (SPA), smartTV...
-
-* [Microservices](http://martinfowler.com/articles/microservices.html)
-    * Geralmente não depende de um servidor pois cada aplicação possui um objetivo específico e tende a ser implementado de forma simples
-    * Frameworks:
-        * Spring Boot
-        * Wildfly Swarm
-        ...
-
-
-
 
 
