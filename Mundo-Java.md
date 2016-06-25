@@ -30,6 +30,7 @@
 ![](https://lazure2.files.wordpress.com/2013/06/image53.png)
 
 * EJB (Objetos de negócio)
+* JMS (Mensageria)
 * CDI (Injeção de dependência)
 * JPA (Persistência de dados)
 * JTA (Gerenciamento de transações com banco de dados)
