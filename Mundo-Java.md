@@ -16,15 +16,35 @@
 
 ![](http://www.oracle.com/ocom/groups/public/@otn/documents/digitalasset/2167990.jpg)
 
+* JVM
+* Componentes Core da linguagem
+* Componentes para desenvolvimento Desktop
+* NIO
+* JDBC
+* WebServices
+* Conectividade
+...
+
 ### Ainda mais complexo Mundo **[Java EE](http://docs.oracle.com/javaee/7/index.html)**
 
 ![](https://lazure2.files.wordpress.com/2013/06/image53.png)
 
-### Do the evolution
+* EJB
+* CDI (Injeção de dependência)
+* JPA (Persistência)
+* JTA (Gerenciamento de transações com banco de dados)
+* JavaMail
+* JAX-WS (WebServices SOAP)
+* JAX-RS (WebServices Rest)
+* JAXB (Binding XML)
+* JSON Processing
+* Websockets
+* JAAS (Java Authentication and Authorization Service)
+
+### Veja a evolução...
 
 ![](https://steveschols.files.wordpress.com/2013/12/javaee_future.png)
 > JPE (Java Professional Edition)*
- 
 
 ### **[Java Community Process](https://jcp.org/en/home/index)**
 
