@@ -27,9 +27,13 @@ Após submeter o exercício acesse "Submissions" > "View Results" - Copie a URL 
 > Leia sobre [Annotations](https://docs.oracle.com/javase/tutorial/java/annotations/basics.html)
 > e sobre [Reflection](https://docs.oracle.com/javase/tutorial/reflect/member/index.html)
 
+***
+
 **Aula II:**
 
 * [[Exercício prático de Html/Css/Bootstrap | Exercício-prático-de-html-css-Bootstrap]]
+
+***
 
 **Aula III:**
 
@@ -37,3 +41,5 @@ Após submeter o exercício acesse "Submissions" > "View Results" - Copie a URL 
 * [Instance Of](https://www.hackerrank.com/challenges/java-instanceof-keyword) ([[ view | Exercício-Java-Instance-Of]])
 * [Java Stack](https://www.hackerrank.com/challenges/java-stack) ([[ view | Exercício-Java-Stack]])
 * [Java Array](https://www.hackerrank.com/challenges/java-1d-array) ([[ view | Exercício-Java-Array]])
+
+***
