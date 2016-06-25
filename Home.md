@@ -19,7 +19,7 @@ treinamento.printAll(System.out);
 * [[Programação Orientada à Objetos |Programação-Orientada-à-Objetos]]
 * [[Conhecendo a API | Conhecendo-a-API]]
 * [[Mundo Java  |  Mundo-Java]]
-* [[Servlets/JSP  | Servlet/JSP]]
+* [[Servlets | Servlets]]
 * [[Servidor de Aplicação  |  Application-Server]]
 * [[Eclipse IDE  |Eclipse-IDE]]
 * [[Maven |Maven]]
