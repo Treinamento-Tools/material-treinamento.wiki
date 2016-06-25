@@ -31,4 +31,9 @@ Após submeter o exercício acesse "Submissions" > "View Results" - Copie a URL 
 
 * [[Exercício prático de Html/Css/Bootstrap | Exercício-prático-de-html-css-Bootstrap]]
 
+**Aula III:**
 
+* [Primality Test](https://www.hackerrank.com/challenges/java-primality-test)
+* [Instance Of](https://www.hackerrank.com/challenges/java-instanceof-keyword)
+* [Java Stack](https://www.hackerrank.com/challenges/java-stack)
+* [Java Array](https://www.hackerrank.com/challenges/java-1d-array)
