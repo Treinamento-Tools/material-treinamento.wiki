@@ -52,3 +52,20 @@
 O Java Community Process Program é uma comunidade aberta que serve como mecanismo para o desenvolvimento de especificações técnicas para a tecnologia Java através das JSRs (Java Specification Requests).
 
 Saiba mais [JSR by Platform](https://jcp.org/en/jsr/platform)
+
+*** 
+
+### Novas tendências
+
+* [Serverless Architecture](http://martinfowler.com/articles/serverless.html)
+    * Arquitetura de software baseado em serviços distribuídos na nuvem.
+    * Backend para vários tipos de clientes: mobile, webapps (SPA), smartTV...
+
+* [Microservices](http://martinfowler.com/articles/microservices.html)
+    * Geralmente não depende de um servidor pois cada aplicação possui um objetivo específico e tende a ser implementado de forma simples
+    * Frameworks:
+        * Spring Boot
+        * Wildfly Swarm
+        ...
+
+
