@@ -1,10 +1,10 @@
 # Aula II - Introdução ao Angular JS
 
+
 ## Antes de Começar
 ![Estrutura de diretórios](https://github.com/Treinamento-Tools/material-treinamento/blob/master/estrutura-diretorios.png)
 - Definir estrutura padrão da aplicação
 - Usar algum servidor para botar os arquivos
-- Carregar as bibliotecas do angular JS (Estão separadas num arquivo assets.rar)
 
 
 ##Framework JavaScript que trabalha os seguintes padrões:
@@ -16,7 +16,7 @@
 - A viewModel interage com a View através de data binding, eventos e comportamentos
 - A view altera o estado do model através do acesso à viewModel
 
-Two Way Data Binding
+###Two Way Data Binding
 - A alteração ocorre em todos os lados      
 
 ![Data Binding](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/concepts-databinding1.png)
