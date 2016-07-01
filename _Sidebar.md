@@ -23,9 +23,9 @@
 
 **AngularJS**
 
-* [[Introdução|angular_intro]]
-* [[Controllers|angular_controllers]]
-* [[Módulos|angular_modules]]
+* [[Introdução|Introdução-ao-AngularJS]]
+* [[Controllers|Introdução-ao-AngularJS]]
+* [[Módulos|Introdução-ao-AngularJS]]
 * [[Roteamento|angular_routing]]
 * [[Factory/Service|angular_factory_service]]
 * [[Acessando serviços REST/JSON|angular_rest]]
