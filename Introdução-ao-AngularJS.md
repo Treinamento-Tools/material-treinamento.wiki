@@ -47,8 +47,26 @@ Cabeçalho:
 ```
 
 
+## IIFE e USE STRICT
 
+```javascript
+  (function(){
+      'use strict'
 
+      // Código .....
+
+  })();
+```
+
+### Immediately Invoked Function Expression (IIFE) 
+ 
+ Vantagens:
+ - Não polui o escopo global, gerando colisões (concatenação de arquvios).
+
+### USE STRICT
+  - sintaxe mal definida gera erro;
+  - Os identificadores "eval" e "arguments" não podem ser utilizados como nomes de parâmetros de funções; isso é um SyntaxError.
+  - Funções não podem ter múltiplos parâmetros com o mesmo nome; isso é um SyntaxError.
 
 ## O que é
 ### Framework JavaScript que trabalha os seguintes padrões:
