@@ -23,7 +23,7 @@
 
 **AngularJS**
 * [[Introdução|Introdução-ao-AngularJS#framework-javascript-que-trabalha-os-seguintes-padr%C3%B5es]]
-* [[Controllers|Introdução-ao-AngularJS]]
+* [[Controllers|Introdução-ao-AngularJS#definindo-um-controller]]
 * [[Módulos|Introdução-ao-AngularJS]]
 * [[Roteamento|angular_routing]]
 * [[Factory/Service|angular_factory_service]]
