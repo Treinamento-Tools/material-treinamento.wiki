@@ -4,11 +4,29 @@
 ## Antes de Começar
 ![Estrutura de diretórios](https://github.com/Treinamento-Tools/material-treinamento/blob/master/estrutura-diretorios.png)
 - Definir estrutura padrão da aplicação
-- Usar algum servidor para botar os arquivos
+
+### Diretório app
+Diretório onde fica a aplicação
+- Components: diretório onde ficam as partes específicas do projeto
+- Shared: diretório onde ficam as partes em comum do projeto
+
+### Diretório assets
+Diretório separado por tecnologia, onde ficam as bibliotecas para construir o sistema:
+js
+  angular.min.js
+  jquery.min.js
+  bootstrap.min.js
+css
+  bootstrap.min.css
+
+### app.module.js
+### app.routes.js
+### index.html
 
 
-##Framework JavaScript que trabalha os seguintes padrões:
-###MVVM - Model-View-View-Model (John Gossman / SilverLight)
+## O que é
+### Framework JavaScript que trabalha os seguintes padrões:
+### MVVM - Model-View-View-Model (John Gossman / SilverLight)
 
 ![MVVM](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/mvvm-pattern.png)
 - O modelo não conhece a view
