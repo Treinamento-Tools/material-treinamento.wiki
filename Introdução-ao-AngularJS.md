@@ -251,6 +251,31 @@ Uso da Expressão:
 </html>
 ```
 
+### NgOptions
+ - usa-se para construir selects sem a criação de vários escopos
+ - o ng-model é ligado por **referencia** e não por valor
+ - para selecionar um atributo especifico da collection usa-se track by
+Uso da Expressão:
+```html
+<html ng-app="aplicacao">
+<div ng-app="myapp">
+    <fieldset ng-controller="FirstCtrl">
+        <select ng-options="pessoa.id as pessoa.nome for pessoa in pessoas"
+            ng-model="pessoaSelecionada"></select>
+        {{ pessoaSelecionada }}
+    </fieldset>
+</div>
+```
+```javascript
+ $scope.pessoas = 
+     [
+      {id: 11, nome: "fulano", label: "Pessoa 1"}, 
+      {id: 22, nome: "pessoa", label: "Pessoa 2"}
+     ];
+    $scope.pessoaSelecionada = 11;
+```
+
+
 #### NgForm  
  - Alias para o formulário html
  - Entende formulários aninhados
@@ -371,5 +396,55 @@ Considerando as páginas construídas na última aula:
 - Crie um módulo principal(aplicacao) chamado sistemaRH.
 - Neste módulo construa um controller para cada página complentando cada informação da página.
 
-Sugestão:
+  Sugestões:
 
+  MainController:
+    - Criar um controller principal para definir informações gerais da página como nome do titulo.
+
+  Importação de arquivo:
+    - Criar controller
+    - Definir o título da página
+    - Definir os nomes das ações
+    - Atribuir informações no html
+
+  Informações Gerais:
+    - Criar uma lista de objetos que representam as informacoes do profissional
+    Exemplo:
+    ```javascript
+    [{
+          nome: "Yuri Kilian"
+          cargo: "desenvolvedor",
+          equipe: "Desenvolvimento"
+      },
+      {
+          nome: "Fulano"
+          cargo: "desenvolvedor",
+          equipe: "Desenvolvimento"
+    }]
+    ```
+    - Usar a lista acima para selecionar o profissional utilizan o campo select com a diretiva NgOptions
+
+
+  Avaliação do Profissional
+    - Criar título da página
+    - Criar uma lista que tenham objetos que representam as competencias avaliadas, por exemplo:
+      lista = [
+          {
+            label:"Competencia 1", 
+            respostaDoProfissional: 10,
+            respostaDoGestor: 10
+          },
+          .....
+          {
+            label:"Competencia 1", 
+            respostaDoProfissional: 10,
+            respostaDoGestor: 10
+          }
+      ];
+
+      Ligar os atributos da avaliação do gestor desta lista nos inputs html com ng-model. 
+
+    - Criar atributos para o restante dos componentes da tela - ligando os mesmos com ng-model. 
+
+    Conclusão
+    - Criar os radio buttons da avaliação geral ligando os registros com o escope do controller
