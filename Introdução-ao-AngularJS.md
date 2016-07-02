@@ -283,3 +283,8 @@ Uso da Expressão:
   <div ng-switch-default>default</div>
 </div>
 ```
+
+###Filtros
+ - currency
+ - date
+ - uppercase
