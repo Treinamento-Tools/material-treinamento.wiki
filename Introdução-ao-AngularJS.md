@@ -1,6 +1,3 @@
-# Aula II - Introdução ao Angular JS
-
-
 ## Antes de Começar
 ![Estrutura de diretórios](https://github.com/Treinamento-Tools/material-treinamento/blob/master/estrutura-diretorios.png)
 - Definir estrutura padrão da aplicação
