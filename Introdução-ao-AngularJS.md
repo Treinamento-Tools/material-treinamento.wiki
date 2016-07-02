@@ -175,6 +175,34 @@ Uso da Expressão:
 ###Ciclo de vida de um escopo.
 ![Ciclo de vida do escopo](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/scope_lifecycle.png)
 
+```js
+  function addTextInterpolateDirective(directives, text) {
+      var interpolateFn = $interpolate(text, true);
+      if (interpolateFn) {
+        directives.push({
+          priority: 0,
+          compile: function textInterpolateCompileFn(templateNode) {
+            var templateNodeParent = templateNode.parent(),
+                hasCompileParent = !!templateNodeParent.length;
+
+            // When transcluding a template that has bindings in the root
+            // we don't have a parent and thus need to add the class during linking fn.
+            if (hasCompileParent) compile.$$addBindingClass(templateNodeParent);
+
+            return function textInterpolateLinkFn(scope, node) {
+              var parent = node.parent();
+              if (!hasCompileParent) compile.$$addBindingClass(parent);
+              compile.$$addBindingInfo(parent, interpolateFn.expressions);
+              scope.$watch(interpolateFn, function interpolateFnWatchAction(value) {
+                node[0].nodeValue = value;
+              });
+            };
+          }
+        });
+      }
+    }
+```
+
 ####$apply
  - Funções fora do contexto (realm) do angular, a view fica desincronizada.
  - Para o angular
@@ -332,3 +360,16 @@ Uso da Expressão:
  - currency
  - date
  - uppercase
+
+
+### Exercícios em Aula
+https://www.codecademy.com/pt/courses/learn-angularjs/lessons/your-first-app/exercises/your-first-app-hello-angularjs-i
+
+### Exercícios para casa
+Considerando as páginas construídas na última aula:
+
+- Crie um módulo principal(aplicacao) chamado sistemaRH.
+- Neste módulo construa um controller para cada página complentando cada informação da página.
+
+Sugestão:
+
