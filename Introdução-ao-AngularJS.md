@@ -409,18 +409,22 @@ Considerando as páginas construídas na última aula:
 
   Informações Gerais:
     - Criar uma lista de objetos que representam as informacoes do profissional
+
     Exemplo:
+    
     ```javascript
-    [{
-          nome: "Yuri Kilian"
-          cargo: "desenvolvedor",
-          equipe: "Desenvolvimento"
-      },
-      {
-          nome: "Fulano"
-          cargo: "desenvolvedor",
-          equipe: "Desenvolvimento"
-    }]
+
+      [{
+            nome: "Yuri Kilian"
+            cargo: "desenvolvedor",
+            equipe: "Desenvolvimento"
+        },
+        {
+            nome: "Fulano"
+            cargo: "desenvolvedor",
+            equipe: "Desenvolvimento"
+      }]
+
     ```
     - Usar a lista acima para selecionar o profissional utilizan o campo select com a diretiva NgOptions
 
