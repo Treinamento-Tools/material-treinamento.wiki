@@ -4,8 +4,8 @@
 
 ### Diretório app
 Diretório onde fica a aplicação
-- Components: diretório onde ficam as partes específicas do projeto
-- Shared: diretório onde ficam as partes em comum do projeto
+- **Components**: diretório onde ficam as partes específicas do projeto
+- **Shared**: diretório onde ficam as partes em comum do projeto
 
 ### Diretório assets
 Diretório separado por tecnologia, onde ficam as bibliotecas para construir o sistema:
