@@ -411,7 +411,7 @@ Considerando as páginas construídas na última aula:
     - Criar uma lista de objetos que representam as informacoes do profissional
 
     Exemplo:
-    
+
     ```javascript
 
       [{
@@ -432,7 +432,9 @@ Considerando as páginas construídas na última aula:
   Avaliação do Profissional
     - Criar título da página
     - Criar uma lista que tenham objetos que representam as competencias avaliadas, por exemplo:
-      lista = [
+
+    ```javascript
+          lista = [
           {
             label:"Competencia 1", 
             respostaDoProfissional: 10,
@@ -446,7 +448,9 @@ Considerando as páginas construídas na última aula:
           }
       ];
 
-      Ligar os atributos da avaliação do gestor desta lista nos inputs html com ng-model. 
+    ```
+
+    - Ligar os atributos da avaliação do gestor desta lista nos inputs html com ng-model. 
 
     - Criar atributos para o restante dos componentes da tela - ligando os mesmos com ng-model. 
 
