@@ -12,10 +12,10 @@
 * [[Servidor de Aplicação  |  Application-Server]]
 * [[Eclipse IDE  |Eclipse-IDE]]
 * [[Maven |Maven]]
-* [[EJB |java_ejb]]
-* [[JPA |java_jpa]]
-* [[SOAP|java_soap]]
-* [[REST/JSON|java_rest]]
+* [[EJB |EJB]]
+* [[JPA |JPA]]
+* [[SOAP|WS-SOAP]]
+* [[REST/JSON|WS-REST]]
 
 **WEB**
 
