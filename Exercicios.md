@@ -43,3 +43,7 @@ Após submeter o exercício acesse "Submissions" > "View Results" - Copie a URL 
 * [Java Array](https://www.hackerrank.com/challenges/java-1d-array) ([[ view | Exercício-Java-Array]])
 
 ***
+
+**Aula V:**
+
+* [Prime Checker](https://www.hackerrank.com/challenges/prime-checker) ([[ view | Exercício-Java-Prime-Checker ]])
