@@ -4,20 +4,20 @@ EJB's (Enterprise JavaBeans)  são componentes de software para uma arquitetura 
 
 ### Evolução
 
-Até a versão 2.X (ainda suportada por muitos containers), a arquitetura EJB era de difícil implementação, com a utilização de muita configuração utilizando xml e muita implementação de código desnecessário. Com isso, tornando muito pouco atrativa a utilização da API.
+Até a **versão 2.X** (ainda suportada por muitos containers), a arquitetura EJB era de difícil implementação, com a utilização de muita configuração utilizando xml e muita implementação de código desnecessário. Com isso, tornando muito pouco atrativa a utilização da API.
 
 Durante esse período, eram utilizados plugins para tentar facilitar o desenvolvimento, como o XDoclet, onde um POJO poderia ser mapeado através da documentação em comentários /** @ejb.bean... */ e um procedimento de execução da ferramenta para geração do código-fonte.
 
 > Um dos motivos que levaram a frameworks como Spring a tirem maior popularidade.
 
-À partir da versão 3.0 (do JavaEE 5), a arquitetura do EJB teve várias melhorias para facilitar o desenvolvimento de seus componentes utilizando menos arquivos xml de configuração com a utilização de annotations.
+À partir da **versão 3.0 (do JavaEE 5)**, a arquitetura do EJB teve várias melhorias para facilitar o desenvolvimento de seus componentes utilizando menos arquivos xml de configuração com a utilização de annotations.
 
 * Session Beans: @Stateless e @Statefull - interface Local e Remota
 * MDB (Message Driven Bean): Para execução de eventos assíncronos através do Java Messaging System (JMS).
 * JPA: para camada de persistência com banco de dados
 * WebServices SOAP: Adicionado a arquitetura EJB os WebServices para externalização de serviços de negócio.
 
-Na versão 3.1 (do JavaEE 6), foram acrescentadas novas melhorias para criação de novos tipos de componentes, facilidade para integração com outras técnologias, suporte à servidores mais leves, acesso aos EJBs em contexto web (servlets).
+Na **versão 3.1 (do JavaEE 6)**, foram acrescentadas novas melhorias para criação de novos tipos de componentes, facilidade para integração com outras técnologias, suporte à servidores mais leves, acesso aos EJBs em contexto web (servlets).
 
 * Session Beans: @Stateless, @Statefull e @Singleton.
 * MDB (Message Driven Bean): Nenhuma mudança significativa.
@@ -26,7 +26,7 @@ Na versão 3.1 (do JavaEE 6), foram acrescentadas novas melhorias para criação
 * WebServices SOAP: Nenhuma mudança significativa. 
 * TimerService: suporte à agendamentos utilizando a especificação cron-like.
 
-Na versão 3.2 (do JavaEE 7), foram feitas novas melhorias com o intuíto de simplificar ainda mais a utilização dos recursos da arquitetura EJB.
+Na **versão 3.2 (do JavaEE 7)**, foram feitas novas melhorias com o intuíto de simplificar ainda mais a utilização dos recursos da arquitetura EJB.
 
 * Session Beans: Maior facilidade no desenvolvimento e utilização do contexto transacional nos callbacks: 
 * MDB (Message Driven Bean): Simplificação na utilização da API.
@@ -47,6 +47,12 @@ São componentes que não guardam estado, possuem um ciclo de vida simplificado.
 ![](http://docs.oracle.com/javaee/6/tutorial/doc/figures/ejbcon-statelesssblifecycle.gif)
 
 > Geralmente, o EJB é mantido em um pool pelo container.
+
+* Callbacks
+
+@PostConstruct: Invocado após a construção do EJB e injeção de todas as dependências.
+
+@PreDestroy: Invocado antes do container destruír a instância do componente.
 
 * Utilização
 
