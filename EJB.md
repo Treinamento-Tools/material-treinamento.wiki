@@ -168,4 +168,63 @@ public class SystemStatusService {
 
 ### MDB
 
+São Beans baseados em eventos que permite ao componente processar mensagens de forma assíncronam geralmente utilizados para comunicação entre sistemas. 
+
+
+* Queue
+
+* Fluxo
+
+![](http://docs.oracle.com/javaee/6/tutorial/doc/figures/mdb-simpleMessageApp.gif)
+
+* Utilização
+
+* Topic
+
+
+* Server Listener
+
+```java
+
+@MessageDriven(mappedName="jms/Queue", activationConfig =  {
+        @ActivationConfigProperty(propertyName = "acknowledgeMode",
+                                  propertyValue = "Auto-acknowledge"),
+        @ActivationConfigProperty(propertyName = "destinationType",
+                                  propertyValue = "javax.jms.Queue") // REmetente
+    })
+public class SimpleMessageMDB implements MessageListener {
+
+    @EJB // injeta o EJB
+    private SimpleMessageService simpleMessageService;
+
+    @Override
+    public void onMessage(Message message) {
+        simpleMessageService.regrasDeNegocio();
+    }
+
+}
+```
+* Client
+
+```java
+@Resource(mappedName="jms/ConnectionFactory")
+private static ConnectionFactory connectionFactory;
+
+@Resource(mappedName="jms/Queue")
+private static Queue queue;
+
+connection = connectionFactory.createConnection();
+session = connection.createSession(false, Session.AUTO_ACKNOWLEDGE);
+messageProducer = session.createProducer(queue);
+Finally, the client sends several messages to the queue:
+
+message = session.createTextMessage();
+
+for (int i = 0; i < NUM_MSGS; i++) {
+    message.setText("This is message " + (i + 1));
+    System.out.println("Sending message: " + message.getText());
+    messageProducer.send(message);
+}
+
+```
 ### Interceptors
