@@ -1,6 +1,6 @@
 ### Definição
 
-> EJB's (Enterprise JavaBeans)  são componentes de software para uma arquitetura escalonável, transacional e com alta disponibilidade para implementação de aplicativos distribuídos baseados em componentes.
+EJB's (Enterprise JavaBeans)  são componentes de software para uma arquitetura escalonável, transacional e com alta disponibilidade para implementação de aplicativos distribuídos baseados em componentes.
 
 ### Evolução
 
@@ -8,7 +8,7 @@ Até a versão 2.X (ainda suportada por muitos containers), a arquitetura EJB er
 
 Durante esse período, eram utilizados plugins para tentar facilitar o desenvolvimento, como o XDoclet, onde um POJO poderia ser mapeado através da documentação em comentários /** @ejb.bean... */ e um procedimento de execução da ferramenta para geração do código-fonte.
 
-> Por esse motivo, frameworks como Spring tiveram grande popularidade.
+> Um dos motivos que levaram a frameworks como Spring a tirem maior popularidade.
 
 À partir da versão 3.0 (do JavaEE 5), a arquitetura do EJB teve várias melhorias para facilitar o desenvolvimento de seus componentes utilizando menos arquivos xml de configuração com a utilização de annotations.
 
@@ -36,7 +36,7 @@ Na versão 3.2 (do JavaEE 7), foram feitas novas melhorias com o intuíto de sim
 
 ### Session Bean
 
-> É onde a regra de negócio do seu sistema deve ser implementada.
+> São componentes EJB que estão ligados a sessão durante o escopo de sua execução, podem ser Stateless (sem estado), Stateful (com estado) ou Singleton (único). Basicamente, os Session Beans são componentes onde as regra de negócio do seu sistema devem ser implementadas.
 
 * Stateless Session Bean
 
@@ -48,13 +48,13 @@ São componentes que não guardam estado, possuem um ciclo de vida simplificado.
 
 > Geralmente, o EJB é mantido em um pool pelo container.
 
-* Evolução/Utilização
+* Utilização
 
 Na versão EJB 3.0 - Era necessário uma interface (@Local e/ou @Remote) e um class (@Stateless).
 
 ```java
 @Local // para acesso local, no mesmo EAR
-@Remote // para acesso remoto/distribuído
+//  @Remote para acesso remoto/distribuído
 public interface CadastroServiceLocalRemote extends Serializable {}
 
 @Stateless
@@ -98,28 +98,57 @@ São componentes que guardam estado, possuem um ciclo de vida mais complexo.
 
 ![](http://docs.oracle.com/javaee/6/tutorial/doc/figures/ejbcon-statefulsblifecycle.gif)
 
-Quando o container detecta que o EJB Stateful não está sendo utilizado, ele o coloca no estado de desativado, chamado de passivate e só torna a reativá-lo que alguma chamada for feita.
+- Quando o container detecta que o EJB Stateful não está sendo utilizado, ele o coloca no estado de desativado, chamado de passivate e só torna a reativá-lo que alguma chamada for feita.
 
-A implementação só permite o controle de um método do ciclo de vida do EJB Stateful: o método que estiver anotado com @Remove.
+- A implementação só permite o controle de um método do ciclo de vida do EJB Stateful: o método que estiver anotado com @Remove.
 
 * Utilização
 
+```java
+@Stateful
+public class CarrinhoComprasService implements Serializable {
+    private List<ItemVenda> itens;
+    
+    ...
+    
+    @Remove
+    public void remove() {
+        itens.clear();
+    }
+}
+```
+
 * Singleton
+
+Singleton são EJB de sessão que foram introduzidos na arquitetura à partir da versão 3.1. Dentro de um aplicação num container EJB, só haverá uma instância de determinado EJB Singleton. 
+
+É importante frizar que, quando utilizado num cluster, cada node terá uma instância de determinado EJB Singleton.
 
 * Ciclo de Vida
 
+O ciclo de vida de um EJB Singleton é semelhante ao Stateless Session Bean, onde não existe um estado passivate (inativação). O EJB Singleton fica com seu estado ativo enquanto a aplicação estiver ativa.
+
 ![](http://docs.oracle.com/javaee/6/tutorial/doc/figures/ejbcon-statelesssblifecycle.gif)
 
+* Utilização
 
+```java
 
-### TimerService
+@Startup // inicializa no start do sistema
+@Singleton
+public class SystemStatusService {
+  private String status;
+
+  // Método que faz parte do ciclo de vida, será chamado durante a criação do EJB
+  @PostConstruct 
+  public void init {
+    status = "Ready";
+  }
+  ...
+}
+
+```
 
 ### MDB
 
 ### Interceptors
-
-### JNDI (DI)
-
-### JPA
-
-### JTA
