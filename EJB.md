@@ -170,17 +170,15 @@ public class SystemStatusService {
 
 São Beans baseados em eventos que permite ao componente processar mensagens de forma assíncronam geralmente utilizados para comunicação entre sistemas. 
 
-
 * Queue
 
-* Fluxo
+Implementa um modelo de mensageria "point-to-point" onde a mensagem é consumida por somente um Listener, mesmo que existam mais de um consumidores da mensageria.
 
 ![](http://docs.oracle.com/javaee/6/tutorial/doc/figures/mdb-simpleMessageApp.gif)
 
-* Utilização
-
 * Topic
 
+Implementa o modelo de mensageria "publish-and-subscribe" onde a mensagem é enviada para mais de um Listener.
 
 * Server Listener
 
@@ -216,7 +214,7 @@ private static Queue queue;
 connection = connectionFactory.createConnection();
 session = connection.createSession(false, Session.AUTO_ACKNOWLEDGE);
 messageProducer = session.createProducer(queue);
-Finally, the client sends several messages to the queue:
+// Finally, the client sends several messages to the queue:
 
 message = session.createTextMessage();
 
@@ -227,4 +225,3 @@ for (int i = 0; i < NUM_MSGS; i++) {
 }
 
 ```
-### Interceptors
