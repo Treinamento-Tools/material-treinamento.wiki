@@ -36,7 +36,7 @@ Na versão 3.2 (do JavaEE 7), foram feitas novas melhorias com o intuíto de sim
 
 ### Session Bean
 
-> São componentes EJB que estão ligados a sessão durante o escopo de sua execução, podem ser Stateless (sem estado), Stateful (com estado) ou Singleton (único). Basicamente, os Session Beans são componentes onde as regra de negócio do seu sistema devem ser implementadas.
+São componentes EJB que estão ligados a sessão durante o escopo de sua execução, podem ser Stateless (sem estado), Stateful (com estado) ou Singleton (único). Basicamente, os Session Beans são componentes onde as regra de negócio do seu sistema devem ser implementadas.
 
 * Stateless Session Bean
 
@@ -72,7 +72,8 @@ public interface CadastroServiceRemote extends Serializable {}
 public class AindaComInterfaceCadastroService implements CadastroServiceRemote {}
 
 @Stateless
-@LocalBean // é local, não precisa de interface - mais ainda tem que ser serializável.
+@LocalBean // é local, não precisa de interface - 
+           // mais ainda tem que ser serializável.
 public class QuaseSemInterfaceCadastroService implements Serializable {}
 
 ```
@@ -101,6 +102,16 @@ São componentes que guardam estado, possuem um ciclo de vida mais complexo.
 - Quando o container detecta que o EJB Stateful não está sendo utilizado, ele o coloca no estado de desativado, chamado de passivate e só torna a reativá-lo que alguma chamada for feita.
 
 - A implementação só permite o controle de um método do ciclo de vida do EJB Stateful: o método que estiver anotado com @Remove.
+
+* Callbacks
+
+@PostConstruct: Invocado após a construção do EJB e injeção de todas as dependências.
+
+@PreDestroy: Invocado depois da chamada do método anotado com @Remove e antes do container destruír a instância.
+
+@PostActivate: Invocado após o container alterar o estado do componente para ativo.
+
+@PrePassivate: Invocado antes do componente ser colocado para o estado inatívo.
 
 * Utilização
 
