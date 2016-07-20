@@ -2,9 +2,10 @@
 Um objeto Promise é usado para processamento assincrono e demorado. 
 
 Um Promise está em um dos três estados:
-		pendente: estado inicial, ainda não concluido ou rejeitado.
-		realizada: sucesso na operação
-		rejeitado: falha na operação.
+
+* pendente: estado inicial, ainda não concluido ou rejeitado.
+* realizada: sucesso na operação
+* rejeitado: falha na operação.
 
 Sintaxe
 ```javascript
