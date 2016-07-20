@@ -1,24 +1,20 @@
-Instalação do servidor (Xampp)
+#Promises
+Um objeto Promise é usado para processamento assincrono e demorado. 
 
-O controller mais a fundo
-A maneira correta de se fazer um controller
-
-Como declarar o módulo principal
-Como usar os módulos
-
-Introdução à promises
-Resumo
-Um objeto Promise é usado para processamento assincrono e demorado. Um Promise está em um dos três estados:
-
-pendente: estado inicial, ainda não concluido ou rejeitado.
-realizada: sucesso na operação
-rejeitado: falha na operação.
+Um Promise está em um dos três estados:
+		pendente: estado inicial, ainda não concluido ou rejeitado.
+		realizada: sucesso na operação
+		rejeitado: falha na operação.
 
 Sintaxe
+```javascript
 new Promise(executor);
 new Promise(function(resolve, reject) { ... });
+```
 
-No Angular (Exemplo)
+
+No Angular (Exemplo):
+```javascript
 $http.get("/api/my/name")
   .then(
     /* sucesso */
@@ -29,9 +25,12 @@ $http.get("/api/my/name")
     function(error) {
       console.log("The request failed: " + error);
   });
+```
+
 
 ou
 
+```javascript
 var promise = $http.get("/api/my/name");  
 promise.success(function(name) {  
    console.log("Your name is: " + name);
@@ -39,6 +38,8 @@ promise.success(function(name) {
 promise.error(function(response, status) {  
    console.log("The request failed with response " + response + " and status code " + status);
 });
+```
+
 
 Uma promessa representa o resultado final de uma operação. Você pode usar uma promessa para especificar o que fazer quando uma operação eventualmente é bem sucedida ou falha.
 
@@ -54,7 +55,7 @@ Além disto o angular usa a biblioteca $q para trabalhar com promises
    var deferred = $q.defer();
 
 
-Providers
+Providerss
 Value
 Factory
 Service
