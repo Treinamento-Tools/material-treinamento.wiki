@@ -28,6 +28,7 @@ $http.get("/api/my/name")
   });
 ```
 
+success e error são funções especiais adicionados na promise através do $http - normalmente com promises nós apenas usamos o then, o que leva a função de success como o primeiro parâmetro e a função de error como o segundo.
 
 ou
 
@@ -44,29 +45,21 @@ promise.error(function(response, status) {
 Uma promessa (promise) representa o resultado final de uma operação **assíncrona**. 
 Você pode usar uma promessa para especificar o que fazer quando uma operação eventualmente é bem sucedida ou falha.
 
-Na verdade, success e error são funções especiais adicionados na promise através do $http - normalmente com promises nós apenas usamos o then, o que leva a função de success como o primeiro parâmetro e a função de error como o segundo.
+O angular usa a biblioteca $q para trabalhar com promises
 
 
-Além disto o angular usa a biblioteca $q para trabalhar com promises
 
+#Providers
+##Value
+##Factory
+##Service
+##Constant
 
- self.getName = function() {
-   //  Create a deferred operation.
-   var deferred = $q.defer();
-
-
-Providerss
-Value
-Factory
-Service
-Constant
-https://docs.angularjs.org/guide/providers
 
 Continuação dos exercícios
 Exercícios do code school
 
-
+https://docs.angularjs.org/guide/providers
 http://code4word.com/the-simplest-javascript-promises-examples/
 https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Promise
-
 http://nomadev.com.br/angularjs-promises-promessas-o-guia-definitivo/	
