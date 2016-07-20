@@ -41,9 +41,8 @@ promise.error(function(response, status) {
 });
 ```
 
-
-Uma promessa representa o resultado final de uma operação. Você pode usar uma promessa para especificar o que fazer quando uma operação eventualmente é bem sucedida ou falha.
-
+Uma promessa (promise) representa o resultado final de uma operação **assíncrona**. 
+Você pode usar uma promessa para especificar o que fazer quando uma operação eventualmente é bem sucedida ou falha.
 
 Na verdade, success e error são funções especiais adicionados na promise através do $http - normalmente com promises nós apenas usamos o then, o que leva a função de success como o primeiro parâmetro e a função de error como o segundo.
 
