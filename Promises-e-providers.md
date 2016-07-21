@@ -147,6 +147,33 @@ app.constant('NOMEPROJETO', 'Admcart');
 http://jsfiddle.net/uoj10m9y/
 
 
+##Decorators
+Além de fornecer um padrão de estruturas, o angular permite o uso de decorators para providers já iniciados.
+```javascript
+angular.module('app', []).config([ '$provide', function($provide) {
+
+  $provide.decorator('meuServico', ['$delegate',
+    function myServiceDecorator($delegate) {
+      var atributo = $delegate.nomeDoAtributo;
+      $delegate.nomeDoAtributo = atributo + "Decorado";
+    
+      return myDecoratedService;
+    }
+  ]);
+}]);
+```
+
+```javascript
+app.constant('NOMEPROJETO', 'Admcart');
+```
+
+
+
+##Providers angular conhecidos:
+$httpProvider
+
+
+
 Continuação dos exercícios
 Exercícios do code school
 
