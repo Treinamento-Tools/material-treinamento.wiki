@@ -50,10 +50,95 @@ O angular usa a biblioteca $q para trabalhar com promises
 
 
 #Providers
+São estruturas que auxiliam a composição de uma API que estamos construindo.
+Para o angular saber como injetar determinados objetos o mesmo precisa de uma "receita".
+Esta "receita" é fornecida pelo angular.
+
+####Todos os providers são singleton!
+
+
+Na forma mais básica o angular fornece uma interface para construir um Provider genérico: 
+
+```javascript
+myApp.provider('helloWorld', function() {
+
+    this.name = 'Default';
+
+    this.$get = function() {
+        var name = this.name;
+        return {
+            sayHello: function() {
+                return "Hello, " + name + "!"
+            }
+        }
+    };
+
+    this.setName = function(name) {
+        this.name = name;
+    };
+});
+```
+
+a diferença é que com provider, nós podemos chamá-lo no momento de configuração de um módulo / aplicação
+
+
+```javascript
+myApp.config(function(helloWorldProvider){
+    helloWorldProvider.setName('World');
+});
+```
+
 ##Value
 ##Factory
+Função que deve retornar um objeto literal que será usado pela aplicação.
+
+```javascript
+app.factory('todoListService', function() {
+  var todoList = [];
+  function addTodo(todo) {
+    // Sua implementação
+  }
+  function removeTodo(todo) {
+    // Sua implementação
+  }
+
+  return {
+    todoList: todoList,
+    addTodo: addTodo,
+    removeTodo: removeTodo
+  };
+});
+
+app.controller('MyController', ['$scope', 'todoListService', function($scope, todoListService) {
+  $scope.todoList = todoListService.todoList;
+}]);
+```
+
 ##Service
+Igual ao factory exceto que o provider é configurado através de uma função construtora
+
+```javascript
+app.service('todoListService', function() {
+  this.todoList = [];
+  this.addTodo = function (todo) {
+    // Sua implementação
+  }
+  this.removeTodo = function (todo) {
+    // Sua implementação
+  }
+});
+
+app.controller('MyController', ['$scope', 'todoListService', function($scope, todoListService) {
+  $scope.todoList = todoListService.todoList;
+}]);
+```
+
+
+
 ##Constant
+
+
+http://jsfiddle.net/uoj10m9y/
 
 
 Continuação dos exercícios
@@ -62,4 +147,4 @@ Exercícios do code school
 https://docs.angularjs.org/guide/providers
 http://code4word.com/the-simplest-javascript-promises-examples/
 https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Promise
-http://nomadev.com.br/angularjs-promises-promessas-o-guia-definitivo/	
+http://nomadev.com.br/angularjs-promises-promessas-o-guia-definitivo/   
