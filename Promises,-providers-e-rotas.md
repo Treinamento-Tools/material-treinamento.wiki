@@ -334,8 +334,17 @@ Exemplo de uso:
 
 ```
 
-Continuação dos exercícios
-Exercícios do code school
+###Continuação dos exercícios
+* Exercícios do code school
+
+A partir do exercicio feito na última aula:
+* Criar um arquivo de rotas e defini-lás.
+* No arquivo da página principal difinir a diretiva ng-view.
+* Remover o cabeçalho dás páginas separadas por funcionalidade (avaliacao-do-profissional.html, finalizacao.html ...) para ser compativel ao ng-view.
+* Alterar links da aplicação para as rotas.
+* Definir controllers para cada página - utilizar a estrutura de pastas já definidas.
+
+
 
 
 
