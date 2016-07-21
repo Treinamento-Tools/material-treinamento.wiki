@@ -1,54 +1,3 @@
-#Promises
-Um objeto Promise é usado para processamento assincrono e demorado. 
-
-Um Promise está em um dos três estados:
-
-* pendente: estado inicial, ainda não concluido ou rejeitado.
-* realizada: sucesso na operação
-* rejeitado: falha na operação.
-
-Sintaxe
-```javascript
-new Promise(executor);
-new Promise(function(resolve, reject) { ... });
-```
-
-
-No Angular (Exemplo):
-```javascript
-$http.get("/api/my/name")
-  .then(
-    /* sucesso */
-    function(response) {
-      console.log("Your name is: " + response.data);
-    },
-    /* falha */
-    function(error) {
-      console.log("The request failed: " + error);
-  });
-```
-
-success e error são funções especiais adicionados na promise através do $http - normalmente com promises nós apenas usamos o then, o que leva a função de success como o primeiro parâmetro e a função de error como o segundo.
-
-ou
-
-```javascript
-var promise = $http.get("/api/my/name");  
-promise.success(function(name) {  
-   console.log("Your name is: " + name);
-});
-promise.error(function(response, status) {  
-   console.log("The request failed with response " + response + " and status code " + status);
-});
-```
-
-Uma promessa (promise) representa o resultado final de uma operação **assíncrona**. 
-Você pode usar uma promessa para especificar o que fazer quando uma operação eventualmente é bem sucedida ou falha.
-
-O angular usa a biblioteca $q para trabalhar com promises
-
-
-
 #Providers
 São estruturas que auxiliam a composição de uma API que estamos construindo.
 Para o angular saber como injetar determinados objetos o mesmo precisa de uma "receita".
@@ -148,7 +97,7 @@ http://jsfiddle.net/uoj10m9y/
 
 
 ##Decorators
-Além de fornecer um padrão de estruturas, o angular permite o uso de decorators para providers já iniciados.
+Além de fornecer um padrão de estruturas, o angular permite o uso de decorators para servicos, diretivas ou filtros.
 ```javascript
 angular.module('app', []).config([ '$provide', function($provide) {
 
@@ -167,10 +116,60 @@ angular.module('app', []).config([ '$provide', function($provide) {
 app.constant('NOMEPROJETO', 'Admcart');
 ```
 
+#Promises
+Um objeto Promise é usado para processamento assincrono e demorado. 
+
+Um Promise está em um dos três estados:
+
+* pendente: estado inicial, ainda não concluido ou rejeitado.
+* realizada: sucesso na operação
+* rejeitado: falha na operação.
+
+Sintaxe
+```javascript
+new Promise(executor);
+new Promise(function(resolve, reject) { ... });
+```
 
 
-##Providers angular conhecidos:
-$httpProvider
+No Angular (Exemplo):
+```javascript
+$http.get("/api/my/name")
+  .then(
+    /* sucesso */
+    function(response) {
+      console.log("Your name is: " + response.data);
+    },
+    /* falha */
+    function(error) {
+      console.log("The request failed: " + error);
+  });
+```
+
+success e error são funções especiais adicionados na promise através do $http - normalmente com promises nós apenas usamos o then, o que leva a função de success como o primeiro parâmetro e a função de error como o segundo.
+
+ou
+
+```javascript
+var promise = $http.get("/api/my/name");  
+promise.success(function(name) {  
+   console.log("Your name is: " + name);
+});
+promise.error(function(response, status) {  
+   console.log("The request failed with response " + response + " and status code " + status);
+});
+```
+
+Uma promessa (promise) representa o resultado final de uma operação **assíncrona**. 
+Você pode usar uma promessa para especificar o que fazer quando uma operação eventualmente é bem sucedida ou falha.
+
+O angular usa a biblioteca $q para trabalhar com promises.
+$q possibilita a execução de tratamento de erros de funções assincronas dentro da aplicação.
+
+Exemplo de uso de services com promise para tomar uma ação em um objeto:
+
+http://jsfiddle.net/86h7yrLj/
+
 
 
 
