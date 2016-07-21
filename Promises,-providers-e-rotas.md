@@ -280,7 +280,7 @@ A url criada fica: http://meuservidor/home/3.0.0
 
 ##### Junto com este mecanismo, existem eventos que podem ser observados para manipular as requisições feitas nas rotas:
 
-* $routeChangeStart
+#####$routeChangeStart
 
 Disparado antes da mudança da rota.
 
@@ -290,7 +290,7 @@ Parâmetros:
   * next: informação sobre a futura rota;
   * current: informação sobre a rota atual;
 
-* $routeChangeSuccess
+#####$routeChangeSuccess
 
 É disparado após a mudança bem sucedida da rota.
 
@@ -300,7 +300,7 @@ Parâmetros:
   * current: informação sobre a rota atual;
   * previous: informações da rota anterior, ou undefined se for a primeira rota a ser invocada.
 
-* $routeChangeError
+#####$routeChangeError
 
 Se alguma mudança de rota for rejeitada, esse evento será disparado.
 
@@ -346,3 +346,4 @@ http://code4word.com/the-simplest-javascript-promises-examples/
 https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Promise
 http://nomadev.com.br/angularjs-promises-promessas-o-guia-definitivo/   
 http://apievangelist.com/2013/05/23/ember-angular-backbone-single-page-applications-and-apis/
+http://gabrielfeitosa.com/angularjs-route/
