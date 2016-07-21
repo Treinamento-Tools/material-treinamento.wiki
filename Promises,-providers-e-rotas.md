@@ -282,38 +282,61 @@ A url criada fica: http://meuservidor/home/3.0.0
 
 * $routeChangeStart
 Disparado antes da mudança da rota.
-Parâmetros:
 
-angularEvent: objeto de evento;
-next: informação sobre a futura rota;
-current: informação sobre a rota atual;
+Parâmetros:
+  angularEvent: objeto de evento;
+  next: informação sobre a futura rota;
+  current: informação sobre a rota atual;
 
 * $routeChangeSuccess
 É disparado após a mudança bem sucedida da rota.
 
 Parâmetros:
-
-angularEvent: o objeto de evento;
-current: informação sobre a rota atual;
-previous: informações da rota anterior, ou undefined se for a primeira rota a ser invocada.
+  angularEvent: o objeto de evento;
+  current: informação sobre a rota atual;
+  previous: informações da rota anterior, ou undefined se for a primeira rota a ser invocada.
 
 * $routeChangeError
-
 Se alguma mudança de rota for rejeitada, esse evento será disparado.
 
 Parâmetros:
+  angularEvent: o objeto de evento;
+  current: informação sobre a rota atual;
+  previous: informações da rota anterior;
+  rejection: a promise que foi rejeitada.
 
-angularEvent: o objeto de evento;
-current: informação sobre a rota atual;
-previous: informações da rota anterior;
-rejection: a promise que foi rejeitada.
+Exemplo de uso: 
+```javascript
 
+(function() {
+  'use strict';
+  angular.module('aplicativo', ['ngRoute']);
 
+  angular.module('aplicativo')
+    .run(function($rootScope, $route, $routeParams, $location) {
+      
+      $rootScope.$on('$routeChangeStart',function(evt,next,current){
+        console.log('Nome do Evento:'+evt.name);
+        console.log('Próxima Rota:'+ angular.toJson(next));
+        console.log('Rota Atual:'+ angular.toJson(current));
+      });
+
+      $rootScope.$route = $route;
+      $rootScope.$location = $location;
+      $rootScope.$routeParams = $routeParams;
+    });
+})();
+
+```
 
 Continuação dos exercícios
 Exercícios do code school
 
+
+
 https://docs.angularjs.org/guide/providers
+https://docs.angularjs.org/api/ngRoute/service/$route
+https://docs.angularjs.org/api/ng/service/$location#search
 http://code4word.com/the-simplest-javascript-promises-examples/
 https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Promise
 http://nomadev.com.br/angularjs-promises-promessas-o-guia-definitivo/   
