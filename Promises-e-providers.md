@@ -170,6 +170,114 @@ Exemplo de uso de services com promise para tomar uma ação em um objeto:
 
 http://jsfiddle.net/86h7yrLj/
 
+#SPA
+Quando precisamos desenvolver uma aplicação single page (SPA - Single Page Application), não queremos que para mudar de uma url para outra haja um novo request síncrono no browser(redirect + refresh).
+
+ * Este mecanismo é baseado em ações do usuário que provoca uma ação que altera o html de um elemento alvo.
+ * O desenvolvimento deste mecanismo, ao decorrer do tempo pode se tornar complexo e desorganizado.
+ 
+ ![Single Page Application](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/spa.png)
+
+
+##NgRoute (rotas)
+Assim como em alguns frameworks existenstes, o Angular JS possui um mecanismo de rotas que referenciam suas aplicações onde suas chamadas são efetuadas de maneira assíncrona com o uso de httpProvider e ngView.
+
+####Rota: basicamente é definir qual arquivo corresponde à uma URL do navegador em um arquivo de configuração completo da aplicação.
+
+Passos para configurar uma SPA no angular:
+
+ * Importar o módulo ngRoute (este módulo é separado do framework principal):
+```javascript
+ angular.module("aplicativo", ["ngRoute"]);
+```
+
+ * Usar a diretiva ngView como ponto de entrada para as chamadas pelas rotas:
+```html
+  <!-- Página index.html -->
+  <div class="tab-content container">
+      <div ng-view></div>
+  </div>
+```
+Quando definimos uma diretiva ng-view estamos dizendo para o angular olhar a página html e relacionar todas as rotas para esta diretiva.
+
+* Definir as rotas e quais templates devem ser carregados em **tempo de configuração do módulo**, através do $routeProvider em um arquivo centralizado por módulo:
+
+```javascript
+/* Arquivo app.routes.js */
+(function() {
+    'use strict';
+
+    angular.module("aplicativo").config(Configuracao);
+
+    Configuracao.$inject = ["$routeProvider"];
+    function Configuracao($routeProvider) {
+
+        $routeProvider
+            .when("/home", {
+                templateUrl: "components/home/home.html"
+            })
+            .when("/informacoes-gerais", {
+                templateUrl: "components/informacoes-gerais/informacoes-gerais.html"
+            })
+            .when("/avaliacao-do-profissional", {
+                templateUrl: "components/avaliacao-do-profissional/avaliacao-do-profissional.html"  
+            })
+            .when("/finalizacao", {
+                templateUrl: "components/finalizacao/finalizacao.html"  
+            });
+
+        $routeProvider.otherwise({
+             templateUrl: "components/home/home.html"
+        });
+
+    }
+})();   
+```
+
+* Podemos definir controllers no momento da criação da rota:
+```javascript
+/* Arquivo app.routes.js */
+...
+        $routeProvider
+            .when("/home", {
+                templateUrl: "components/home/home.html",
+                controller: "HomeController"
+            });
+...  
+```
+
+* Podemos definir parametros de url no angular do seguinte modo:
+```javascript
+/* Arquivo app.routes.js */
+...
+        $routeProvider
+            .when("/home", {
+                templateUrl: "components/home/home.html/:versaoAplicacao",
+                controller: "HomeController"
+            });
+...  
+```
+E acessar estes parametros do seguinte modo:
+```javascript
+/* Arquivo app.routes.js */
+...
+(function() {
+    'use strict';
+
+    angular.module("aplicativo").controller("HomeController", HomeController);
+    HomeController.$inject = ["$routeParams"];
+
+    function HomeController($routeParams) {
+        var vm = this;
+        vm.versaoAplicacao = $routeParams.versaoAplicacao;
+    }
+
+})();
+...  
+```
+A url criada fica: http://meuservidor/home/3.0.0
+
+
 
 
 
@@ -180,3 +288,4 @@ https://docs.angularjs.org/guide/providers
 http://code4word.com/the-simplest-javascript-promises-examples/
 https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Promise
 http://nomadev.com.br/angularjs-promises-promessas-o-guia-definitivo/   
+http://apievangelist.com/2013/05/23/ember-angular-backbone-single-page-applications-and-apis/
