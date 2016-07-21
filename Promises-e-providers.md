@@ -88,7 +88,6 @@ myApp.config(function(helloWorldProvider){
 });
 ```
 
-##Value
 ##Factory
 Função que deve retornar um objeto literal que será usado pela aplicação.
 
@@ -134,9 +133,16 @@ app.controller('MyController', ['$scope', 'todoListService', function($scope, to
 ```
 
 
+##Value
+```javascript
+app.value('ID', '1123154x');
+```
+
 
 ##Constant
-
+```javascript
+app.constant('NOMEPROJETO', 'Admcart');
+```
 
 http://jsfiddle.net/uoj10m9y/
 
