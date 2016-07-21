@@ -275,7 +275,7 @@ E acessar estes parametros do seguinte modo:
 })();
 ...  
 ```
-A url criada fica: http://meuservidor/home/3.0.0
+A url criada fica: _http://meuservidor/home/3.0.0_
 
 
 ##### Junto com este mecanismo, existem eventos que podem ser observados para manipular as requisições feitas nas rotas:
