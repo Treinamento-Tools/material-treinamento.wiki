@@ -22,6 +22,7 @@ Exemplo:
 ```java
 
     @Entity
+    @Table(name = "CLIENTE")
     public class Cliente implements Serializable {
         ...
     }
@@ -34,15 +35,18 @@ Exemplo:
 ```java
 
     @Entity
+    @Table(name = "CLIENTE")
     public class Cliente implements Serializable {
         
         @Id
+        @Column(name = "OID")
         private Long oid;
 
         ...
     }
 
     @Entity
+    @Table(name = "ENDERECO_CLIENTE")
     public class EnderecoCliente implements Serializable {
 
         @EmbeddedId
@@ -53,10 +57,10 @@ Exemplo:
 
     @Embeddable
     public class EnderecoClienteOid implements Serializable {
-        @Column
+        @Column(name = "CLIENTE_OID")
         private Long clienteOid;
 
-        @Column
+        @Column(name = "ENDERECO_OID")
         private Long enderecoOid;
 
         ...
@@ -77,3 +81,42 @@ Os relacionamentos entre entidades podem ser unidirecionais quando somente uma d
 
 Quando houver um relacionamento bidirecional, para o elemento que possuir a anotação @OneToMany ou @ManyToMany deve ser designado a propriedade mappedBy na anotação, indicando quem será o owner do relacionamento. Quando o relacionamento conter @OneToOne, a entidade que possuir a chave-estrangeira deverá ser o owner do relacionamento.
 
+```java
+
+    @Entity
+    @Table(name = "ENDERECO_CLIENTE")
+    public class EnderecoCliente implements Serializable {
+
+        @EmbeddedId
+        private EnderecoClienteOid oid;
+
+        @ManyToOne
+        @JoinColumn(name = "CLIENTE_OID", updatable=false, insertable=false)
+        private Cliente cliente;
+        ...
+    }
+
+    @Embeddable
+    public class EnderecoClienteOid implements Serializable {
+        @Column(name = "CLIENTE_OID")
+        private Long clienteOid;
+
+        @Column(name = "ENDERECO_OID")
+        private Long enderecoOid;
+
+        ...
+    }
+
+    @Entity
+    @Table(name = "CLIENTE")
+    public class Cliente implements Serializable {
+        
+        @Id
+        @Column(name = "OID")
+        private Long oid;
+
+        @OneToMany(mappedBy="cliente")
+        private List<EnderecoCliente> enderecos;
+        ...
+    }
+```
