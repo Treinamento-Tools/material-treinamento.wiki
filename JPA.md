@@ -81,6 +81,8 @@ Os relacionamentos entre entidades podem ser unidirecionais quando somente uma d
 
 Quando houver um relacionamento bidirecional, para o elemento que possuir a anotação @OneToMany ou @ManyToMany deve ser designado a propriedade mappedBy na anotação, indicando quem será o owner do relacionamento. Quando o relacionamento conter @OneToOne, a entidade que possuir a chave-estrangeira deverá ser o owner do relacionamento.
 
+Exemplo:
+
 ```java
 
     @Entity
