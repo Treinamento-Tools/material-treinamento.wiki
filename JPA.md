@@ -122,3 +122,19 @@ Exemplo:
         ...
     }
 ```
+
+***
+
+### Queries
+
+Existem 3 maneiras de se fazer acesso aos dados persistidos em tabelas utilizando a JPA: Native Query (SQL), JPQL (Java Persistence Query Language) e Criteria API.
+
+* Native Query: dispensa apresentações - permite a construção de queries de acordo com a syntax do banco de dados utilizado.
+
+* JPQL: Possui uma syntax semelhante a uma SQL ANSI, mas ao invés de fazer referencia à tabela e colunas,são utilizadas o nome da classe e de suas colunas.
+
+* Criteria API: A consulta é construída com código java que posteriormente é traduzido para SQL. Possui uma curva de aprendizado um pouco maior por se tratar de uma API não tão convensional.
+> É diferente da Criteria utilizada na API do Hibernate.
+
+
+
