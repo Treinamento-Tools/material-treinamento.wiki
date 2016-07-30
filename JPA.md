@@ -65,3 +65,15 @@ Exemplo:
 
 ### Relacionamentos
 
+* @OneToOne: Uma instância da entidade A está relacionada à uma instância da entidade B.
+
+* @OneToMany: Uma instância da entidade A está relacionada à múltiplas instâncias da entidade B.
+
+* @ManyToOne: Múltiplas instâncias da entidade A estão relacionadas a uma instância da entidade B.
+
+* @ManyToMany: Múltiplas instâncias das entidades A e B se relacionam entre si.
+
+Os relacionamentos entre entidades podem ser unidirecionais quando somente uma das entidades do relacionamento conhece a outra, ou bidirecionais quando as duas entidades se conhecem (possuem o mapeamento explícito).
+
+Quando houver um relacionamento bidirecional, para o elemento que possuir a anotação @OneToMany ou @ManyToMany deve ser designado a propriedade mappedBy na anotação, indicando quem será o owner do relacionamento. Quando o relacionamento conter @OneToOne, a entidade que possuir a chave-estrangeira deverá ser o owner do relacionamento.
+
