@@ -14,8 +14,10 @@
 * [[Maven |Maven]]
 * [[EJB |EJB]]
 * [[JPA |JPA]]
-* [[SOAP|WS-SOAP]]
-* [[REST/JSON|WS-REST]]
+* [[SOA | SOA]]
+* [[SOAP WebServices | SOAP-WebServices]]
+* [[RESTful WebServices | RESTful-WebServices]]
+
 
 **WEB**
 
