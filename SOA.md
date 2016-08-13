@@ -30,12 +30,12 @@ O SOAP possuí quatro convenções importantes para suprir as necessidades de in
         <!-- 
 
             * Contém a mensagem que está sendo enviada, geralmente formada 
-              por um complexType que deve ser conhecido pelo cliente através do XSD.
+              por um complexType que deve ser conhecido pelo cliente através 
+              do XSD.
 
             * Na definição do XSD é feita a declaração do namespace 
               que deve ser único para determinado documento xml para 
               evitar conflitos de nomes de complexTypes.
-
         -->
         <ct:Cartao xmlns:ct="http://cartoes.com.br/cartao/"></ct:Cartao>
         <!-- Ou quando o serviço retornar erro -->
@@ -46,5 +46,12 @@ O SOAP possuí quatro convenções importantes para suprir as necessidades de in
 Referência: [w3schools/xml](http://www.w3schools.com/xml/)
 
 * Regras de codificação: 
+
+
 * Convenção RPC:
+
+
 * Vinculação (Binding):
+
+
+
