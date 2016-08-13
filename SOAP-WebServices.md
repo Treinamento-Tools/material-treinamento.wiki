@@ -20,7 +20,7 @@ package br.com.cartoes.hello;
 @WebService(serviceName="HelloWS"
             , portName="HelloWS"
             , targetNamespace="http://cartoes.com.br/hello/")
-public class HelloWSLocal extends Serializable {
+public interface HelloWSLocal extends Serializable {
 
     @WebResult(name="HelloTo", targetNamespace="http://cartoes.com.br/hello/")
     @WebMethod
