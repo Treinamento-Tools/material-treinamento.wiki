@@ -28,10 +28,14 @@ O SOAP possuí quatro convenções importantes para suprir as necessidades de in
     </soap:Header>
     <soap:Body>
         <!-- 
-            * Contém a mensagem que está sendo enviada, geralmente formada por um complexType que deve 
-              ser conhecido pelo cliente através do XSD.
-            * Na definição do XSD é feita a declaração do namespace que deve ser único para determinado      
-              documento xml para evitar conflitos de nomes de complexTypes
+
+            * Contém a mensagem que está sendo enviada, geralmente formada 
+              por um complexType que deve ser conhecido pelo cliente através do XSD.
+
+            * Na definição do XSD é feita a declaração do namespace 
+              que deve ser único para determinado documento xml para 
+              evitar conflitos de nomes de complexTypes.
+
         -->
         <ct:Cartao xmlns:ct="http://cartoes.com.br/cartao/"></ct:Cartao>
         <!-- Ou quando o serviço retornar erro -->
