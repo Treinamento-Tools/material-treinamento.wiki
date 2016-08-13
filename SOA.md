@@ -10,7 +10,7 @@ São três padrões básicos da primeira geração de serviços web e SOA:
 
 ![](http://file.mrbool.com/mrbool/articles/Manisha/WebServicesJava/webService_1.jpg)
 
-Outros padrões, ditos como de segunda geração (WS-*) são: WS-Security, WS-Reliable Messaging, WS-Addressing, WS-Atomic Transaction, etc...
+Outros padrões, ditos como de segunda geração (WS-*) são: WS-Security, WS-Reliable Messaging, WS-Addressing, WS-Atomic Transaction, etc... Esses recursos variam de acordo com o servidor de aplicação que está fornecendo os recursos para utilização de WebServices SOAP, com isso geralmente estão relacionados a alguma dependência do Servidor.
 
 ### SOAP
 
@@ -19,6 +19,12 @@ O SOAP possuí quatro convenções importantes para suprir as necessidades de in
 * Envelope da Mensagem: Define o pacote e conteúdo de mensagens para troca de informações entre webservices. Formato xml seguindo as definições do xsd (Xml Schema Definition).
 
 ```xml
+POST /InStock HTTP/1.1
+Host: www.example.org
+Content-Type: application/soap+xml; charset=utf-8
+Content-Length: 299
+SOAPAction: "http://www.w3.org/2003/05/soap-envelope"
+
 <?xml version="1.0"?>
 <soap:Envelope
       xmlns:soap="http://www.w3.org/2003/05/soap-envelope/"
@@ -47,11 +53,19 @@ Referência: [w3schools/xml](http://www.w3schools.com/xml/)
 
 * Regras de codificação: 
 
+Fornece convenções para mapear as informações aplicadas ao XML, conforme já comentado:
 
-* Convenção RPC:
+    * Uso de Namespace's para todos os elementos e atributos da mensagem.
+    * Exclusão de Instruções de Processamento do DTD (Definição do Tipe de Documento) ou DOCTYPE. Geralmente utilizados para validar o XML
+    * Uso do elemento <Header /> para WS-*.
 
+* Convenção RPC (Remote Procedure Call):
+
+Endereção como os dados são roteados (Serialização) através da solicitação-resposta da mensagem SOAP.
 
 * Vinculação (Binding):
 
+Por ser um padrão independente do protocolo de transporte, uma mensagem SOAP pode ser trocada em qualquer protocolo sem afetar estrutura ou conteúdo da mensagem. Quando a mensagem SOAP é construída, ela indica explícitamente a vinculação com o protocolo de transporte. Na arquitetura JavaEE é utilizado o protocolo HTTP.
 
 
+Vamos ao JavaEE --> [[SOAP WebServices | SOAP-WebServices]]
