@@ -2,8 +2,9 @@
 
 A específicação JavaEE que define a implementação de webservices, tanto server-side quanto client-side, é o JAX-WS (Java API for Xml WebServices). Fornece a especificação standard para o protocolo SOAP. 
 
-Comunicação cliente-servidor
-![](https://docs.oracle.com/javaee/7/tutorial/img/jeett_dt_019.png)
+
+![Comunicação cliente-servidor](https://docs.oracle.com/javaee/7/tutorial/img/jeett_dt_019.png)
+
 
 ### JAX-B
 
