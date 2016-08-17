@@ -27,7 +27,7 @@
 * [[Introdução|Introdução-ao-AngularJS#framework-javascript-que-trabalha-os-seguintes-padr%C3%B5es]]
 * [[Controllers|Introdução-ao-AngularJS#definindo-um-controller]]
 * [[Módulos|Introdução-ao-AngularJS#como-definir-uma-aplica%C3%A7%C3%A3o]]
-* [[Roteamento](https://github.com/Treinamento-Tools/material-treinamento/wiki/Promises,-providers-e-rotas)]
+* [Roteamento](https://github.com/Treinamento-Tools/material-treinamento/wiki/Promises,-providers-e-rotas)
 * [[Factory/Service|angular_factory_service]]
 * [[Acessando serviços REST/JSON|angular_rest]]
 * [[Diretivas|angular_directives]]
