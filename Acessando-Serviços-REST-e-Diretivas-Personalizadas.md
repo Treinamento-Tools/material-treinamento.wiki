@@ -681,19 +681,15 @@ Exemplo: http://plnkr.co/edit/C0zlV1XnpbFHDPnbb5YS?p=preview
 
 Cria um *scope* isolado que não herda prototipicamente do *scope* pai, mas você pode acessar o escopo pai usando scope.$parent.
 
-> How can I then share the data between isolated scope and its parent scope as scope.$parent is not much useful in case of templates?
-
 > Como eu posso compartilhar dados entre *scope* isolate e o *scope* pai?
 
 Bem, *scope* isolado pega um objeto/hash que leva você às propriedades do *scope* pai e *binda* elas no *scope* local. Existem 3 formas de fazer isso:
 
-- **@**: pega o valor do *scope* pai
-- **=**: pega um valor passado via atributo para diretiva
-- **&**: *binda* uma expressão ou método que será executada no *scope* da diretiva
+- **@** pega o valor do *scope* pai
+- **=** pega um valor passado via atributo para diretiva
+- **&** *binda* uma expressão ou método que será executado no *scope* da diretiva
 
-@ – binds the value of parent scope property (which always a string) to the local scope. So the value you want to pass in should be wrapped in {{}}. Remember `a` in braces.
-= – binds parent scope property directly which will be evaluated before being passed in.
-& – binds an expression or method which will be executed in the context of the scope it belongs.
+Exemplo: http://fiddle.jshell.net/gqvqhc79/1/
 
 ####terminal
 
@@ -771,8 +767,6 @@ Caso você queira compartilhar a mesma instância do *Controller* você deve usa
 
 ***
 ####require
-
-![](https://cldup.com/yMjyuh51Cq-2000x2000.jpeg)
 
 Essa opção permite que você compartilhe a mesma instância do *Controller* em várias diretivas.
 
