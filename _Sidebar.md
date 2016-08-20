@@ -29,6 +29,6 @@
 * [[Módulos|Introdução-ao-AngularJS#como-definir-uma-aplica%C3%A7%C3%A3o]]
 * [Roteamento](https://github.com/Treinamento-Tools/material-treinamento/wiki/Promises,-providers-e-rotas#ngroute-rotas)
 * [Factory/Service](https://github.com/Treinamento-Tools/material-treinamento/wiki/Promises,-providers-e-rotas#providers)
-* [[Acessando serviços REST/JSON|angular_rest]]
-* [[Diretivas|angular_directives]]
+* [Acessando serviços REST/JSON](https://github.com/Treinamento-Tools/material-treinamento/wiki/Diretivas-Personalizadas-e-REST)
+* [Diretivas](https://github.com/Treinamento-Tools/material-treinamento/wiki/Diretivas-Personalizadas-e-REST)
 * [[RequireJS|requirejs_intro]]
