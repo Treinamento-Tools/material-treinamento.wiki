@@ -602,7 +602,7 @@ Exemplo: [http://plnkr.co/edit/YSxjvRzP8TK5BJos7inB?p=preview](http://plnkr.co/e
 
 Você só deve usar essa propriedade caso uma diretiva dependa da outra para algo.
 
-A prioridade mais alta significa executar primeiro.
+A prioridade mais alta significa compilar a diretiva por primeiro.
 
 ***
 ####scope
