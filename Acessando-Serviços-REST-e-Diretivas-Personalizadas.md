@@ -237,29 +237,19 @@ ANGULAR JS
  
 
 
-#AngularJS
-
-![Logo do AngularJS](https://cldup.com/cWbFHP8Pol-1200x1200.png)
-
 ##Directivas
 
-![Exército de clones](https://cldup.com/04QHfHjmPv.thumb.png)
+As diretivas são marcadores em um elemento DOM (como um atributo, o nome do elemento, comentário ou classe CSS) que informam ao compilador HTML do AngularJS ($compile) para anexar um comportamento específico para o elemento DOM ou mesmo transformar o elemento DOM e seus filhos.
 
-As directivas são marcadores em um elemento DOM (como um atributo, o nome do elemento, comentário ou classe CSS) que informam ao compilador HTML do AngularJS ($compile) para anexar um comportamento específico para o elemento DOM ou mesmo transformar o elemento DOM e seus filhos.
+Basicamente utilizamos as diretivas para encapsular a lógica de apresentação de um módulo, qualquer tipo de interação no DOM deve ser feita única e exclusivamente na diretiva.
+Manipulação de DOM não deve ser feita em controllers!
 
-Basicamente utilizamos as directivas para encapsular a lógica de apresentação de um módulo, qualquer tipo de interação no DOM deve ser feita única e exclusivamente na directiva, se você estiver fazendo isso no *Controller* tenho péssimas notícias para você.
-
-![Você está errado, mas continue tentando.](https://cldup.com/kQb7cU5bJg-3000x3000.jpeg)
-
-O AngularJS vem com um conjunto de directivas internas, como `ngBind`, `ngModel` e `ngClass`. Assim como você pode criar *Controllers* e *Services*, também pode criar suas próprias directivas para o Angular usar.
+O AngularJS vem com um conjunto de diretivas internas, como `ngBind`, `ngModel` e `ngClass`. Assim como você pode criar *Controllers* e *Services*, também pode criar suas próprias diretivas para o Angular usar.
 
 *O que significa "compilar" um template de HTML? Para AngularJS, "compilação" significa anexar listeners de eventos no HTML para torná-lo interativo.*
 
-###Como criar?
-
-![Como criar? Imagem da patente de uma campainha](http://chestofbooks.com/crafts/electricity/Electricity-For-Boys/images/Fig-49-Electric-Bell.png)
-
-Já levando em consideração boas práticas esse é o código para iniciarmos a programação de uma directiva:
+###Criação de diretivas
+Já levando em consideração boas práticas esse é o código para iniciarmos a programação de uma diretiva:
 
 ```js
 (function () {
@@ -276,19 +266,13 @@ Já levando em consideração boas práticas esse é o código para iniciarmos a
 }());
 ```
 
-No código anterior, a função `directive()` registra uma nova directiva em nosso módulo. O primeiro argumento para esta função é o nome da directiva. O segundo argumento é uma função que retorna um objeto de definição da directiva.
+No código anterior, a função `directive()` registra uma nova diretiva em nosso módulo. O primeiro argumento para esta função é o nome da diretiva. O segundo argumento é uma função construtora da diretiva.
 
-O segredo mora no que retornamos nesse objeto e para isso temos uma API para trabalhar com as directivas.
-
-E todo o código foi encapsulado em uma [IIFE](http://benalman.com/news/2010/11/immediately-invoked-function-expression/) para que não haja "vazamentos" no módulo.
-
-![WAT](https://cldup.com/I-XX4sQNwq.jpg)
-
-Isso vazamento, para que seus dados não *vazem* para o escopo global, então com essa IIFE criamos um escopo local que nos garante o encapsulamento dos dados.
+E todo o código deve ser encapsulado em uma [IIFE](http://benalman.com/news/2010/11/immediately-invoked-function-expression/) para que não haja "vazamentos" no módulo.
 
 ###API
 
-A API da directiva pode ser um pouco complexa no início, mas com o tempo os conceitos vão se enraizando e começa a ficar um pouco mais fácil, vamos ver do que é composta essa API:
+A API:
 
 ```js
 var myModule = angular.module('moduleName'); 
@@ -315,12 +299,7 @@ myModule.directive('directiveName', function (injectables) {
 });
 ```
 
-![Will falando THE FUCK?](https://cldup.com/zZtuN3sHf0-1200x1200.jpeg)
-
-Ela pode assustar no começo mas nada que meses de estudo não nos ajude, vamos conhecer cada opção, porém começaremos com os mais utilizados.
-
-Para iniciar usaremos esse exemplo simples de directiva:
-
+Exemplo inicial:
 ```js
 (function () {
 
