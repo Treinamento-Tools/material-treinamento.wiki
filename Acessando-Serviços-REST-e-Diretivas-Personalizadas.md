@@ -692,6 +692,48 @@ Bem, *scope* isolado pega um objeto/hash que leva você às propriedades do *sco
 Exemplo: http://fiddle.jshell.net/gqvqhc79/1/
 
 ####terminal
+No momento da criação da diretiva, diz ao angular que a partir desta todas as outras diretivas devem ser desconsideradas.
+Geralmente usada com a prioridade.
+Exemplo:
+
+```js
+myModule.directive('myDirective1', function() {
+    return {
+        priority: 1,
+        terminal: false,
+        link: function() {
+            console.log("I'm myDirective1");
+        }
+    }
+});
+
+myModule.directive('myDirective2', function() {
+    return {
+        priority: 10,
+        terminal: true,
+        link: function() {
+            console.log("I'm myDirective2");
+        }
+    }
+});
+
+myModule.directive('myDirective3', function() {
+    return {
+        priority: 100,
+        terminal: false,
+        link: function() {
+            console.log("I'm myDirective3");
+        }
+    }
+});
+```
+
+```html
+<div my-directive1 my-directive2 my-directive3></div>
+```
+
+Neste exemplo, soment as diretivas 2 e 3 serão apresentadas.
+
 
 ####controller
 
@@ -810,6 +852,10 @@ A função `compile` recebe 2 parâmetros:
 
 - $elem: é um objeto jqLite contendo o nó do DOM que está sendo compilado (então se a diretiva estiver dentro de um elemento div, então o objeto jqLite é o nó que está dentro desse div)
 - $attrs: é um objeto e cada atributo no nó do DOM corresponde a uma propriedade dentro do objeto attrs (note que o nome da propriedade é a versão normalizada do nome do atributo, por exemplo, se meu-atributo é especificado no nó DOM, em seguida, o objeto attrs terá a propriedade meuAtributo e seu valor será o valor real atribuído ao atributo no DOM)
+
+Neste exemplo vamos ver como as diretivas são processadas pelo AngularJS quando os encontra em um template HTML e como podemos escrever nossas próprias diretivas personalizadas.
+
+Exemplo: [http://plnkr.co/edit/B8zFNUcwARkjONxZhohX?p=preview](http://plnkr.co/edit/B8zFNUcwARkjONxZhohX?p=preview)
 
 #####Fases de inicialização, compilação e linking
 
