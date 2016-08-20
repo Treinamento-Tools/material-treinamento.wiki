@@ -732,7 +732,8 @@ Quando fazemos uma aplicação RESTful dizemos que ela utiliza a arquitetura RES
 
 
 Existe uma definição de modelo de maturidade de API's REST:
-![](material-treinamento/richardson-maturity-model.png)
+
+![](https://raw.githubusercontent.com/Treinamento-Tools/material-treinamento/master/richardson-maturity-model.png)
 
 
 Nível 0 - The swamp of pox (Pântano de XML)
