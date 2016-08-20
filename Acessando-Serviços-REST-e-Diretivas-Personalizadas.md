@@ -869,13 +869,15 @@ E também podemos receber como quarto parâmetro um *Controller*.
 ***
 ####transclude
 
-Pode haver um momento em que você quer que sua diretiva "sobrescreva" o conteúdo existente de um elemento. Angular não só lhe permite fazer isso, mas também lhe dá um controle para inserir o DOM "transcluído" onde quiser usando a diretiva ngTransclude.
+Pode haver um momento em que você quer que sua diretiva "sobrescreva" o conteúdo existente de um elemento. 
+Angular permite fazer isso,e dá um controle para inserir o DOM "transcluído" onde quiser usando a diretiva ngTransclude.
 
 - true
 - element
 
 #####true
-Dentro da função de *compile*, você pode manipular o DOM com a ajuda da função de transclude ou você pode inserir o DOM "transcluído" para o template usando a diretiva ngTransclude em qualquer tag HTML. Observe nossa antiga e adorada tag marquee:
+Dentro da função de *compile*, você pode manipular o DOM com a ajuda da função de transclude 
+ou você pode inserir o DOM "transcluído" para o template usando a diretiva ngTransclude em qualquer tag HTML. 
 
 ```html
 <div class="thumbnail" style="width: 260px;">
