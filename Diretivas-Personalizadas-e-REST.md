@@ -709,7 +709,7 @@ https://www.codecademy.com/pt/courses/learn-angularjs/lessons/directives/exercis
 
 
 
-Representational State Transfer (REST),
+##REST - Representational State Transfer
 É o nome dado à arquitetura da World Wide Web baseada em verbos para representar troca de dados entre um cliente e servidor.
 
 
@@ -720,7 +720,7 @@ Deve ter clara definição do que faz parte do cliente e do servidor. O cliente 
 Permite o uso em camadas também facilitando a escalabilidade, confiabilidade e segurança.
 Frequentemente é criado com alguma forma de extensibilidade.
 
-Utilizamos os verbos http para fazer o gerenciamento CRID de um recurso:
+Utilizamos os verbos http para fazer o gerenciamento CRUD de um recurso:
 
 ```js
   HTTP GET - Leitura / Listagem / Busca
