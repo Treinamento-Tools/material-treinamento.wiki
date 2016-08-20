@@ -960,4 +960,6 @@ Exercícios: https://www.codecademy.com/en/courses/learn-angularjs/lessons/servi
 Referências:
 http://martinfowler.com/articles/richardsonMaturityModel.html
 http://blog.octo.com/wp-content/uploads/2015/12/RESTful-API-design-OCTO-Quick-Reference-Card-PT-2.3.pdf
-
+https://github.com/suissa/angularjs-directive-manual
+http://nomadev.com.br/angularjs-directives-restrict-manual/
+https://gist.github.com/CMCDragonkai/6282750
