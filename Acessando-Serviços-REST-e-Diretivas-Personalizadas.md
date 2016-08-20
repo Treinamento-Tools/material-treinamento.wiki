@@ -661,52 +661,6 @@ E também podemos receber como quarto parâmetro um *Controller*.
 
 ***
 ####transclude
-
-Pode haver um momento em que você quer que sua diretiva "sobrescreva" o conteúdo existente de um elemento. 
-Angular permite fazer isso,e dá um controle para inserir o DOM "transcluído" onde quiser usando a diretiva ngTransclude.
-
-- true
-- element
-
-#####true
-Dentro da função de *compile*, você pode manipular o DOM com a ajuda da função de transclude 
-ou você pode inserir o DOM "transcluído" para o template usando a diretiva ngTransclude em qualquer tag HTML. 
-
-```html
-<div class="thumbnail" style="width: 260px;">
-  <div><img ng-src="{{data.owner.avatar_url}}" style="width:100%;"/></div>
-  <div class="caption">
-    <p><b>Name: </b>{{data.name}}</p>
-    <p><b>Homepage: </b>{{data.homepage}}</p>
-    <p><b>Watchers: </b>{{data.watchers}}</p>
-    <p><b>Forks: </b>{{data.network_count}}</p>
-    <marquee ng-transclude></marquee>
-  </div>
-</div>
-```
-
-```js
-<div whoiam>Eu fui "transcluded"</div>
-
-<script src="angular.min.js"></script>
-<script>
-  angular.module('Diretivas', [])
-  .directive('whoiam', function($http) {
-    return {
-      restrict: 'A',
-      transclude: true,
-      templateUrl: 'whoiam.html',
-      link: function(scope, element, attrs) {
-        $http.get('https://api.github.com/repos/angular/angular.js')
-        .success(function(data) {
-          scope.data = data;
-        });
-      }
-   };
- });
-</script>
-```
-
 #####element
 
 Essa opção "sobrescreve" todo o elemento e uma função transclude é introduzida na função de *compile*. Você não pode ter acesso ao *scope* aqui, pois o *scope* ainda não foi criado. A função *compile* cria uma função *link* para a diretiva que tem acesso ao *scope* e transcludeFn permite tocar o elemento clonado (que foi "transcluído") para manipulação de DOM ou fazer uso de dados vinculados ao seu *scope*. Isso é usado em ng-repeat e ng-switch.
