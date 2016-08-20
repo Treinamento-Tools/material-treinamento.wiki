@@ -701,11 +701,13 @@ Essa opção "sobrescreve" todo o elemento e uma função transclude é introduz
 
 
 
-
-
 Exercícios:
 https://www.codecademy.com/pt/courses/learn-angularjs/lessons/directives/exercises/directives-directives-i?action=lesson_resume
  
+
+
+
+
 
 Representational State Transfer (REST),
 É o nome dado à arquitetura da World Wide Web baseada em verbos para representar troca de dados entre um cliente e servidor.
@@ -720,12 +722,13 @@ Frequentemente é criado com alguma forma de extensibilidade.
 
 Utilizamos os verbos http para fazer o gerenciamento CRID de um recurso:
 
+```js
   HTTP GET - Leitura / Listagem / Busca
   HTTP POST - Criação de um novo recurso
   HTTP PUT/PATCH - Atualização de um recurso
   HTTP DELETE - Remoção de um recurso
-
-Quando fazemos uma aplicação RESTful dizemos que ela utiliza a arquitetura REST para se comunicar entre os vários serviços disponibilziados no backend.
+```
+Quando fazemos uma aplicação RESTful dizemos que ela utiliza a arquitetura REST para se comunicar entre os vários serviços disponibilizados no backend.
 
 
 Existe uma definição de modelo de maturidade de API's REST:
@@ -736,25 +739,24 @@ Nível 0 - The swamp of pox (Pântano de XML)
 Quando não existe nenhum mínimo de padrão, requisições são feitas de acordo com a necessidade atual.
 Usa apenas um verbo HTTP para fazer a maioria das requisições. 
 Por exemplo: 
-
-  Para criar um produto:
+```js
+  // Para criar um produto:
   HTTP POST /produto
   {
         nome:"TV",
         valor:1000,00
   }
 
-  retorna:
+   // retorna:
   HTTP/1.1 200 OK
 
-  Para listar vários produtos:
+   // Para listar vários produtos:
   HTTP POST /listaProdutos
   
 
-  retorna:
+   // retorna:
   HTTP/1.1 200 OK
   
-
 
   [{
       nome: "TV",
@@ -763,7 +765,7 @@ Por exemplo:
       nome: "Chromecast",
       valor: 299,00
   }];
-
+```
 
 Nível 1: Resources (recursos)
 Quando a API Rest já possui um nível de separação por recusos. Quando as urls que apontam para um recurso.
@@ -947,6 +949,5 @@ ANGULAR JS
 
 Referências:
 http://martinfowler.com/articles/richardsonMaturityModel.html
-
 http://blog.octo.com/wp-content/uploads/2015/12/RESTful-API-design-OCTO-Quick-Reference-Card-PT-2.3.pdf
 
