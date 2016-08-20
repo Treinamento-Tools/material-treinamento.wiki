@@ -353,13 +353,11 @@ Para criar seu elemento da diretiva, no template, podemos utilizar 4 formas dife
 
 > Para validar seu código em HTML5 use o prefixo **data**, exemplo: data-hello-world.
 
-As mais comumente utilizadas são a `A` e `E` pois as de classe e comentário podem causar confusões em pessoas que não estão acostumadas com AngularJs e na minha opinião pessoal são péssimas para demonstrar que aquele código é uma diretiva.
+As mais comumente utilizadas são a `A` e `E` pois as de classe e comentário podem causar confusões em pessoas que não estão acostumadas com AngularJs.
 
 Exemplo: http://plnkr.co/edit/Wlnul9IGuDnZwOFjJdC3?p=preview
 
-![eu não quero](http://memeblender.com/wp-content/uploads/2012/08/ecce-homo-jesus-painting-meme.jpg)
-
-Perceba que o nome da diretiva em camelCase, `helloWorld` pode ser usado das seguintes formas no template:
+O nome da diretiva deve ser em camelCase, `helloWorld` que pode ser usado das seguintes formas no template:
 
 ```html
 <hello-world></hello-world>
@@ -395,21 +393,6 @@ Exemplo: http://plnkr.co/edit/n9Az6LdPJjI9QQXtW8u1?p=preview
 
 Ele não irá compilar corretamente mostrando apenas o `Hello`.
 
-![](https://cldup.com/d6fnc_Dq9j-3000x3000.png)
-
-Vamos ver como o HTML foi compilado:
-
-```
-<hello>Hello</hello>
-```
-
-Então podemos perceber que ele terminou a compilação na primeira tag, que não foi corretamente fechada.
-
-Discussão sobre em [https://github.com/angular/angular.js/issues/1953](https://github.com/angular/angular.js/issues/1953).
-
-> self-closing or void elements as the html spec defines them are very special to the browser parser. you can't make your own, so for your custom elements you have to stick to non-void elements (<foo></foo>).
-> 
-> this can't be changed in angular. closing.
 
 **Dica:** se você deseja compor um elemento com mais de um comportamento, pode por exemplo agrupar diretivas do tipo `A` em um único elemento.
 
@@ -484,17 +467,7 @@ Já sabe que é porque você não encapsulou seu template em uma tag.
 
 Exemplo: [http://plnkr.co/edit/n9Az6LdPJjI9QQXtW8u1?p=preview](http://plnkr.co/edit/n9Az6LdPJjI9QQXtW8u1?p=preview)
 
-![Fácil não?](https://cldup.com/KwOd022vK8-3000x3000.jpeg)
-
-Mas em busca de mais material para estudar sobre esse atributo encontrei uma informação que diz que ele será depreciado.
-
-> docs($compile): deprecate `replace` directives
-> **BREAKING CHANGE:**
-
-> The `replace` flag for defining directives that replace the element that they are on will be removed in the next major angular version. This feature has difficult semantics (e.g. how attributes are merged) and leads to more problems compared to what it solves.
-> Also, with WebComponents it is normal to have custom elements in the DOM.
-
-Então melhor se acostumar a deixar ele como `false`.
+O atributo replace está depreciado. Não se utiliza mais replace.
 
 ***
 ####template
@@ -517,42 +490,7 @@ Define o conteúdo que deve ser usado pela diretiva. Pode incluir HTML, express�
 }());
 ```
 
-Para usarmos os valores de escopo do *Controller* onde a diretiva está, precisamos apenas chamar a variável como no template:
-
-```html
- <div superman flash></div>
-```
-
-```js
-(function () {
-
-  var directiveSuperman = function () {
-    return {
-      restrict: "A",
-      link: function(){
-         alert("Superman ao resgate!");
-       }
-    };
-  },
-  directiveFlash = function () {
-    return {
-      restrict: "A",
-      link: function(){
-         alert("Superman ao resgate!");
-       }
-    };
-  }
-
-  angular.module('moduleName')
-    .directive('superman', directiveSuperman)
-    .directive('flash', directiveFlash);
-
-}());
-```
-
-Exemplo: [http://plnkr.co/edit/kmHvPtrUTY6rQkU4seAI?p=preview](http://plnkr.co/edit/kmHvPtrUTY6rQkU4seAI?p=preview)
-
-Também podemos utilizar outras diretivas dentro, como por exemplo o `ng-repeat`:
+Podemos utilizar outras diretivas dentro, como por exemplo o `ng-repeat`:
 
 ```js
 return {
@@ -590,27 +528,19 @@ return {
   };
 ```
 
-Vamos passar a lógica que estava no nosso `template` para um arquivo HTML:
+Lógica que estava no `template` para um arquivo HTML:
 
 ```html
 <!-- linguagens.html -->
 <ul><li ng-repeat="l in languages">{{ l }}</li></ul>
 ```
 
-Ou Jade:
-```jade
-<!-- linguagens.jade -->
-ul
-  li(ng-repeat="l in languages"){{ l }}
-```
-
 ***
 ####priority
 
-![Tudo é prioridade](https://cldup.com/K2QgqX7BRL-1200x1200.jpeg)
 Esta opção diz ao AngularJS para ordenar as diretivas por prioridade, então uma diretiva que tem maior prioridade será compilada ligadas antes das outras. A razão para ter essa opção é para podermos realizar seleção condicionada à saída da diretiva compilada anteriormente.
 
-No exemplo abaixo, eu quero adicionar classe `btn-primary` somente o elemento tem `btn` classe nele.
+No exemplo abaixo, a classe `btn-primary` só é adicionada quando há a classe `btn` nela.
 
 ```js
 .directive("btn", function(){
@@ -671,6 +601,8 @@ app.directive("primary", function(){
 Exemplo: [http://plnkr.co/edit/YSxjvRzP8TK5BJos7inB?p=preview](http://plnkr.co/edit/YSxjvRzP8TK5BJos7inB?p=preview)
 
 Você só deve usar essa propriedade caso uma diretiva dependa da outra para algo.
+
+A prioridade mais alta significa executar primeiro.
 
 ***
 ####scope
@@ -743,7 +675,6 @@ angular.module('myapp')
 
 Exemplo: http://plnkr.co/edit/C0zlV1XnpbFHDPnbb5YS?p=preview
 
-**#escrever sobre o scope.$parent**
 
 ***
 #####scope: isolate
