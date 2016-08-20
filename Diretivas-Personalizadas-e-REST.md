@@ -757,7 +757,6 @@ Por exemplo:
    // retorna:
   HTTP/1.1 200 OK
   
-
   [{
       nome: "TV",
       valor: 1000,00
@@ -770,11 +769,11 @@ Por exemplo:
 Nível 1: Resources (recursos)
 Quando a API Rest já possui um nível de separação por recusos. Quando as urls que apontam para um recurso.
 Por exemplo:
-  
-  Listar todos produtos:
+```js  
+  //Listar todos produtos:
   HTTP POST /produto/listar
 
-  retorna:
+  //retorna:
   HTTP/1.1 200 OK
 
   [{
@@ -786,25 +785,25 @@ Por exemplo:
   }];
 
 
-  Listar Produto específico:
+  //Listar Produto específico:
   HTTP POST /produto/1
   {
         nome:"TV",
         valor:1000,00
   }
 
-  retorna:
+  //retorna:
   HTTP/1.1 200 OK
-
+```
 
 Nível 2 - HTTP VERBS (Verbos HTTP)
 Quando a API REST possui nível de recursos e também usa métodos HTTP e respostas para indicar cada ação do CRUD e sua respectiva resposta.
 Por Exemplo:
-    
-  Listar todos produtos:
+```js
+   //Listar todos produtos:
   HTTP GET /produto
 
-  retorna:
+   //retorna:
   HTTP/1.1 200 OK
 
   [{
@@ -816,54 +815,55 @@ Por Exemplo:
   }];
 
 
-  Listar Produto específico:
+   //Listar Produto específico:
   HTTP GET /produto/1
   {
         nome:"TV",
         valor:1000,00
   }
 
-  retorna:
+   //retorna:
   HTTP/1.1 200 OK
 
-  Adiciona produto:
+   //Adiciona produto:
   HTTP POST /produto
   {
         nome:"TV",
         valor:1000,00
   }
 
-   retorna:
+    //retorna:
   HTTP/1.1 201 Created
 
 
-  Atualiza o produto 1:
+   //Atualiza o produto 1:
   HTTP PUT /produto/1
   {
         nome:"TV",
         valor:1000,00
   }
 
-   retorna:
+   // retorna:
   HTTP/1.1 200 OK
 
 
-  Deleta o produto 1:
+   // Deleta o produto 1:
   HTTP DELETE /produto/1
 
-  retorna:
+   // retorna:
   HTTP/1.1 204 DELETED
-
+```
 
 Nível 3 - Hypermedia Controls / HATEOAS - Hypertext As The Engine Of Application State (Hipertext como motor de estado da aplicação)
 O nível ideal, consiste em disponibilizar links para as ações de continuidade da aplicação. Ou seja, na própria resposta a API deve fornecer links que encaminham
 para outros recursos relacionados. 
 
 Por exemplo: 
-  Listar todos produtos:
+```js
+  //Listar todos produtos:
   HTTP GET /produto
 
-  retorna:
+  //retorna:
   HTTP/1.1 200 OK
 
   [{
@@ -892,13 +892,12 @@ Por exemplo:
         }
       ]
   }];
-
-
-ANGULAR JS
+```
 
 (usar este exemplo: http://jsfiddle.net/jsengel/t3kcwc7y/)
-  $HTTP (Provider http)
 
+##$HTTP (Provider http)
+```js
     var funcaoDeSucesso = function(data) {
           console.log(data);
     };
@@ -907,24 +906,27 @@ ANGULAR JS
           console.log(data);
     };
 
-    Buscando a Lista: (GET)
+    //Buscando a Lista: (GET)
     $http.get('/produto', funcaoDeSucesso, funcaoDeErro);
 
-    Buscando um produto específico: (GET)
+    //Buscando um produto específico: (GET)
     $http.get('/produto/1', funcaoDeSucesso, funcaoDeErro);
 
 
-    Criando:
+    //Criando:
     $http.post('/produto', {nome:"Tv", valor: 1000.00});
 
-    Atualizando:
+    //Atualizando:
     $http.put('/produto', {nome:"Tv", valor: 1000.00});
     $http.patch('/produto', {nome:"Tv", valor: 1000.00});
 
-    Deletando:
+    //Deletando:
     $http.delete('/produto/1');
+```
+
 
   $RESOURCE
+```js
     angular.module('myApp.controllers').controller('ResourceController',function($scope, Produto) {
       var produto = Produto.get({ id: $scope.id }, function() {
         console.log(produto);
@@ -945,7 +947,7 @@ ANGULAR JS
 
       produto.delete();
     });
- 
+```
 
 Referências:
 http://martinfowler.com/articles/richardsonMaturityModel.html
