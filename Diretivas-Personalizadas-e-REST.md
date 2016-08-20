@@ -926,7 +926,8 @@ Por exemplo:
 ```
 
 Exemplo de código: http://jsfiddle.net/xbjptL0d/
-  $RESOURCE
+  
+##$RESOURCE
 ```js
     angular.module('myApp.controllers').controller('ResourceController',function($scope, Produto) {
       var produto = Produto.get({ id: $scope.id }, function() {
@@ -950,6 +951,11 @@ Exemplo de código: http://jsfiddle.net/xbjptL0d/
       produto.delete();
     });
 ```
+Exemplo: http://jsfiddle.net/jsengel/aogu66fj/
+
+
+Exercícios: https://www.codecademy.com/en/courses/learn-angularjs/lessons/services/exercises/services-i?action=lesson_resume&link_content_target=interstitial_lesson
+
 
 Referências:
 http://martinfowler.com/articles/richardsonMaturityModel.html
