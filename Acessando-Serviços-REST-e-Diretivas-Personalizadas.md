@@ -811,10 +811,6 @@ A função `compile` recebe 2 parâmetros:
 - $elem: é um objeto jqLite contendo o nó do DOM que está sendo compilado (então se a diretiva estiver dentro de um elemento div, então o objeto jqLite é o nó que está dentro desse div)
 - $attrs: é um objeto e cada atributo no nó do DOM corresponde a uma propriedade dentro do objeto attrs (note que o nome da propriedade é a versão normalizada do nome do atributo, por exemplo, se meu-atributo é especificado no nó DOM, em seguida, o objeto attrs terá a propriedade meuAtributo e seu valor será o valor real atribuído ao atributo no DOM)
 
-Neste exemplo vamos ver como as diretivas são processadas pelo AngularJS quando os encontra em um template HTML e como podemos escrever nossas próprias diretivas personalizadas.
-
-Exemplo: [http://plnkr.co/edit/B8zFNUcwARkjONxZhohX?p=preview](http://plnkr.co/edit/B8zFNUcwARkjONxZhohX?p=preview)
-
 #####Fases de inicialização, compilação e linking
 
 Quando AngularJS analisa o template HTML para processar as diretivas, podemos identificar as três fases principais que cada diretiva passa:
