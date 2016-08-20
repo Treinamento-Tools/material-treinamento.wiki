@@ -237,7 +237,7 @@ ANGULAR JS
  
 
 
-##Directivas
+##diretivas
 
 As diretivas são marcadores em um elemento DOM (como um atributo, o nome do elemento, comentário ou classe CSS) que informam ao compilador HTML do AngularJS ($compile) para anexar um comportamento específico para o elemento DOM ou mesmo transformar o elemento DOM e seus filhos.
 
@@ -320,7 +320,7 @@ Exemplo inicial:
 ***
 ####restrict
 
-Para criar seu elemento da directiva, no template, podemos utilizar 4 formas diferentes:
+Para criar seu elemento da diretiva, no template, podemos utilizar 4 formas diferentes:
 
 - A: via atributo
 - C: via classe
@@ -353,13 +353,13 @@ Para criar seu elemento da directiva, no template, podemos utilizar 4 formas dif
 
 > Para validar seu código em HTML5 use o prefixo **data**, exemplo: data-hello-world.
 
-As mais comumente utilizadas são a `A` e `E` pois as de classe e comentário podem causar confusões em pessoas que não estão acostumadas com AngularJs e na minha opinião pessoal são péssimas para demonstrar que aquele código é uma directiva.
+As mais comumente utilizadas são a `A` e `E` pois as de classe e comentário podem causar confusões em pessoas que não estão acostumadas com AngularJs e na minha opinião pessoal são péssimas para demonstrar que aquele código é uma diretiva.
 
 Exemplo: http://plnkr.co/edit/Wlnul9IGuDnZwOFjJdC3?p=preview
 
 ![eu não quero](http://memeblender.com/wp-content/uploads/2012/08/ecce-homo-jesus-painting-meme.jpg)
 
-Perceba que o nome da directiva em camelCase, `helloWorld` pode ser usado das seguintes formas no template:
+Perceba que o nome da diretiva em camelCase, `helloWorld` pode ser usado das seguintes formas no template:
 
 ```html
 <hello-world></hello-world>
@@ -411,7 +411,7 @@ Discussão sobre em [https://github.com/angular/angular.js/issues/1953](https://
 > 
 > this can't be changed in angular. closing.
 
-**Dica:** se você deseja compor um elemento com mais de um comportamento, pode por exemplo agrupar directivas do tipo `A` em um único elemento.
+**Dica:** se você deseja compor um elemento com mais de um comportamento, pode por exemplo agrupar diretivas do tipo `A` em um único elemento.
 
 ```js
 (function () {
@@ -442,7 +442,7 @@ Exemplo: [http://plnkr.co/edit/DPk8jazoAnpjFCdRampH?p=preview](http://plnkr.co/e
 ***
 ####replace
 
-Usado para especificar se o template gerado irá substituir o elemento HTML em que a directiva está ligada. No caso utilizando uma directiva como `<hello-world> </hello-world>`, a substituição é definida como `true`. Assim, após a directiva ser compilada, o template produzido substitui <hello-world> </hello-world>. O resultado final é `<h3> Hello World!!</h3>`. Se você definir `replace` como `false`, o padrão, o template será inserido no elemento em que a directiva é invocada.
+Usado para especificar se o template gerado irá substituir o elemento HTML em que a diretiva está ligada. No caso utilizando uma diretiva como `<hello-world> </hello-world>`, a substituição é definida como `true`. Assim, após a diretiva ser compilada, o template produzido substitui <hello-world> </hello-world>. O resultado final é `<h3> Hello World!!</h3>`. Se você definir `replace` como `false`, o padrão, o template será inserido no elemento em que a diretiva é invocada.
 
 O código gerado com `replace: false`:
 
@@ -458,7 +458,7 @@ E agora gerado com `replace: true`:
 <h3>Hello World!!</h3>
 ```
 
-Então ele basicamente substitui o seu elemento da directiva pelo resultado *compilado* dela. Com o `replace` setado como `true` você necessariamente precisa ter um elemento como raíz agrupando o conteúdo do template.
+Então ele basicamente substitui o seu elemento da diretiva pelo resultado *compilado* dela. Com o `replace` setado como `true` você necessariamente precisa ter um elemento como raíz agrupando o conteúdo do template.
 
 Exemplo correto:
 
@@ -499,7 +499,7 @@ Então melhor se acostumar a deixar ele como `false`.
 ***
 ####template
 
-Define o conteúdo que deve ser usado pela directiva. Pode incluir HTML, expressões de data-binding e até mesmo outras directivas.
+Define o conteúdo que deve ser usado pela diretiva. Pode incluir HTML, expressões de data-binding e até mesmo outras diretivas.
 
 ```js
 (function () {
@@ -517,7 +517,7 @@ Define o conteúdo que deve ser usado pela directiva. Pode incluir HTML, express
 }());
 ```
 
-Para usarmos os valores de escopo do *Controller* onde a directiva está, precisamos apenas chamar a variável como no template:
+Para usarmos os valores de escopo do *Controller* onde a diretiva está, precisamos apenas chamar a variável como no template:
 
 ```html
  <div superman flash></div>
@@ -552,7 +552,7 @@ Para usarmos os valores de escopo do *Controller* onde a directiva está, precis
 
 Exemplo: [http://plnkr.co/edit/kmHvPtrUTY6rQkU4seAI?p=preview](http://plnkr.co/edit/kmHvPtrUTY6rQkU4seAI?p=preview)
 
-Também podemos utilizar outras directivas dentro, como por exemplo o `ng-repeat`:
+Também podemos utilizar outras diretivas dentro, como por exemplo o `ng-repeat`:
 
 ```js
 return {
@@ -572,7 +572,7 @@ Exemplo: [http://plnkr.co/edit/FkC9H2AtUEdMtUtJGDcv?p=preview](http://plnkr.co/e
 ***
 ####templateUrl
 
-Fornece o caminho para o template que deve ser utilizado pela directiva. Aqui podemos tanto chamar um HTML como podemos chamar uma rota no servidor que sirva esse template renderizado, comumente utilizado em sistemas [MEAN](http://bemean.com.br/) onde o AngularJs consome uma *view* em Jade renderizada pelo Node.js e servida via Express por uma rota.
+Fornece o caminho para o template que deve ser utilizado pela diretiva. Aqui podemos tanto chamar um HTML como podemos chamar uma rota no servidor que sirva esse template renderizado, comumente utilizado em sistemas [MEAN](http://bemean.com.br/) onde o AngularJs consome uma *view* em Jade renderizada pelo Node.js e servida via Express por uma rota.
 
 ```js
 return {
@@ -608,7 +608,7 @@ ul
 ####priority
 
 ![Tudo é prioridade](https://cldup.com/K2QgqX7BRL-1200x1200.jpeg)
-Esta opção diz ao AngularJS para ordenar as directivas por prioridade, então uma directiva que tem maior prioridade será compilada ligadas antes das outras. A razão para ter essa opção é para podermos realizar seleção condicionada à saída da directiva compilada anteriormente.
+Esta opção diz ao AngularJS para ordenar as diretivas por prioridade, então uma diretiva que tem maior prioridade será compilada ligadas antes das outras. A razão para ter essa opção é para podermos realizar seleção condicionada à saída da diretiva compilada anteriormente.
 
 No exemplo abaixo, eu quero adicionar classe `btn-primary` somente o elemento tem `btn` classe nele.
 
@@ -670,7 +670,7 @@ app.directive("primary", function(){
 
 Exemplo: [http://plnkr.co/edit/YSxjvRzP8TK5BJos7inB?p=preview](http://plnkr.co/edit/YSxjvRzP8TK5BJos7inB?p=preview)
 
-Você só deve usar essa propriedade caso uma directiva dependa da outra para algo.
+Você só deve usar essa propriedade caso uma diretiva dependa da outra para algo.
 
 ***
 ####scope
@@ -694,7 +694,7 @@ Essa opção é usada para criar um novo *scope* filho ou um *scope* isolado, el
 ***
 #####scope: false
 
-É a opção padrão a qual não cria um novo *scope* para a directiva, mas a faz compartilhar as propriedades com o *scope* pai, nesse caso o `$rootScope`.
+É a opção padrão a qual não cria um novo *scope* para a diretiva, mas a faz compartilhar as propriedades com o *scope* pai, nesse caso o `$rootScope`.
 
 ```js
 var app = angular.module('myapp', []);
@@ -757,8 +757,8 @@ Cria um *scope* isolado que não herda prototipicamente do *scope* pai, mas voc�
 Bem, *scope* isolado pega um objeto/hash que leva você às propriedades do *scope* pai e *binda* elas no *scope* local. Existem 3 formas de fazer isso:
 
 - **@**: pega o valor do *scope* pai
-- **=**: pega um valor passado via atributo para directiva
-- **&**: *binda* uma expressão ou método que será executada no *scope* da directiva
+- **=**: pega um valor passado via atributo para diretiva
+- **&**: *binda* uma expressão ou método que será executada no *scope* da diretiva
 
 @ – binds the value of parent scope property (which always a string) to the local scope. So the value you want to pass in should be wrapped in {{}}. Remember `a` in braces.
 = – binds parent scope property directly which will be evaluated before being passed in.
@@ -768,12 +768,12 @@ Bem, *scope* isolado pega um objeto/hash que leva você às propriedades do *sco
 
 ####controller
 
-Utilizado para definir o *Controller* que será associado ao template da directiva.
+Utilizado para definir o *Controller* que será associado ao template da diretiva.
 
-Pode ser tratada como uma sala de controle de directiva. Você pode vincular as propriedades/métodos para US $ âmbito disponível ou essa palavra-chave. Os dados ligados a este estará acessível em outras directivas, injetando o controlador usando exigir opção. 
+Pode ser tratada como uma sala de controle de diretiva. Você pode vincular as propriedades/métodos para US $ âmbito disponível ou essa palavra-chave. Os dados ligados a este estará acessível em outras diretivas, injetando o controlador usando exigir opção. 
 
-Você pode pensar nesse método como a sala de controle da directiva, você pode adicionar propriedades/métodos ao `$scope` desse *Controller* e ele pode ser acessado em outras directivas injetando o *Controller* usando a opção `require`.
-No exemplo abaixo, vamos alternar o estado de uma lâmpada de modo que as directivas filhas saberão sobre o estado atual.
+Você pode pensar nesse método como a sala de controle da diretiva, você pode adicionar propriedades/métodos ao `$scope` desse *Controller* e ele pode ser acessado em outras diretivas injetando o *Controller* usando a opção `require`.
+No exemplo abaixo, vamos alternar o estado de uma lâmpada de modo que as diretivas filhas saberão sobre o estado atual.
 
 ```js
 return {
@@ -799,11 +799,11 @@ E no HTML:
 <span>{{state}}</span>
 ```
 
-Nesse exemplo criamos um *Controller* específico para essa directiva, onde adicionamos propriedade e método, esse o qual pôde ser chamado no método `link` para atrelar a função `toggle` ao evento de click desse elemento usando a directiva `ng-click="toggle()"`. Então a cada click nesse botão ele inverte o `$scope.state`, simples não?
+Nesse exemplo criamos um *Controller* específico para essa diretiva, onde adicionamos propriedade e método, esse o qual pôde ser chamado no método `link` para atrelar a função `toggle` ao evento de click desse elemento usando a diretiva `ng-click="toggle()"`. Então a cada click nesse botão ele inverte o `$scope.state`, simples não?
 
 Exemplo: [http://plnkr.co/edit/AYi0Fh9tsHo428DoMXZd?p=preview](http://plnkr.co/edit/AYi0Fh9tsHo428DoMXZd?p=preview)
 
-Além de criamos um *Controller* para a directiva também podemos utilizar um já existente.
+Além de criamos um *Controller* para a diretiva também podemos utilizar um já existente.
 
 ```html
 <produto-titulo></produto-titulo>
@@ -814,7 +814,7 @@ Além de criamos um *Controller* para a directiva também podemos utilizar um j�
 .controller('ProductCtrl', function($scope, $http) {
   $scope.Product = { name: 'Produto teste', 
   price: 666,
-  description: 'Testando controller das directivas'};
+  description: 'Testando controller das diretivas'};
 })
 .directive("produtoTitulo", function(){
   return {
@@ -832,7 +832,7 @@ Além de criamos um *Controller* para a directiva também podemos utilizar um j�
 })
 ```
 
-Nesse caso cada directiva recebe sua própria instância do *Controller*, porém estamos compartilhando a lógica entre elas e usando seus dados no template das directivas.
+Nesse caso cada diretiva recebe sua própria instância do *Controller*, porém estamos compartilhando a lógica entre elas e usando seus dados no template das diretivas.
 
 Exemplo: http://plnkr.co/edit/Yk2D9yD567Rh1McjNCzv?p=preview
 
@@ -843,14 +843,14 @@ Caso você queira compartilhar a mesma instância do *Controller* você deve usa
 
 ![](https://cldup.com/yMjyuh51Cq-2000x2000.jpeg)
 
-Essa opção permite que você compartilhe a mesma instância do *Controller* em várias directivas.
+Essa opção permite que você compartilhe a mesma instância do *Controller* em várias diretivas.
 
 O nome pode ser prefixado com:
 
-> ? – Não acusará nenhum erro se a directiva mencionada não existir.
-> ^ - Vai procurar pela directiva nos elementos pai, se não estiver disponível no mesmo elemento.
+> ? – Não acusará nenhum erro se a diretiva mencionada não existir.
+> ^ - Vai procurar pela diretiva nos elementos pai, se não estiver disponível no mesmo elemento.
 
-Use colchetes para requisitar múltiplas directivas:
+Use colchetes para requisitar múltiplas diretivas:
 
 > [‘directive1′, ‘directive2′, ‘directive3′]
 
@@ -888,20 +888,20 @@ O `ngModelController` não precisa ser utilizado necessariamente na directive. V
 
 A função `compile` recebe 2 parâmetros:
 
-- $elem: é um objeto jqLite contendo o nó do DOM que está sendo compilado (então se a directiva estiver dentro de um elemento div, então o objeto jqLite é o nó que está dentro desse div)
+- $elem: é um objeto jqLite contendo o nó do DOM que está sendo compilado (então se a diretiva estiver dentro de um elemento div, então o objeto jqLite é o nó que está dentro desse div)
 - $attrs: é um objeto e cada atributo no nó do DOM corresponde a uma propriedade dentro do objeto attrs (note que o nome da propriedade é a versão normalizada do nome do atributo, por exemplo, se meu-atributo é especificado no nó DOM, em seguida, o objeto attrs terá a propriedade meuAtributo e seu valor será o valor real atribuído ao atributo no DOM)
 
-Neste exemplo vamos ver como as directivas são processadas pelo AngularJS quando os encontra em um template HTML e como podemos escrever nossas próprias directivas personalizadas.
+Neste exemplo vamos ver como as diretivas são processadas pelo AngularJS quando os encontra em um template HTML e como podemos escrever nossas próprias diretivas personalizadas.
 
 Exemplo: [http://plnkr.co/edit/B8zFNUcwARkjONxZhohX?p=preview](http://plnkr.co/edit/B8zFNUcwARkjONxZhohX?p=preview)
 
 #####Fases de inicialização, compilação e linking
 
-Quando AngularJS analisa o template HTML para processar as directivas, podemos identificar as três fases principais que cada directiva passa:
+Quando AngularJS analisa o template HTML para processar as diretivas, podemos identificar as três fases principais que cada diretiva passa:
 
-- inicialização: isso acontece quando uma directiva é encontrada pela primeira vez na passagem de árvore DOM (assim acontece apenas uma vez, mesmo que a directiva apareça várias vezes no template HTML) e permite que a directiva inicialize-se internamente, se necessário
-- compilação: nesta fase o AngularJS manipula o DOM do template HTML e cada directiva tem uma chance de fazer algum processamento para cada nó em que ela aparece (por isso, se a mesma directiva aparece em vários nós DOM, a compilação da directiva será chamada para cada node); na fase de compilação de uma directiva também tem a chance de modificar o nó DOM antes de um escopo ser ligado a ele
-- linking: nesta fase o AngularJS atribui *listeners* de eventos para o template HTML para torná-lo interativo e atribui um *scope* da directiva e ele faz isso para cada nó do DOM em que a directiva aparece; a fase de linking ocorre após a compilação de todo o template HTML executado
+- inicialização: isso acontece quando uma diretiva é encontrada pela primeira vez na passagem de árvore DOM (assim acontece apenas uma vez, mesmo que a diretiva apareça várias vezes no template HTML) e permite que a diretiva inicialize-se internamente, se necessário
+- compilação: nesta fase o AngularJS manipula o DOM do template HTML e cada diretiva tem uma chance de fazer algum processamento para cada nó em que ela aparece (por isso, se a mesma diretiva aparece em vários nós DOM, a compilação da diretiva será chamada para cada node); na fase de compilação de uma diretiva também tem a chance de modificar o nó DOM antes de um escopo ser ligado a ele
+- linking: nesta fase o AngularJS atribui *listeners* de eventos para o template HTML para torná-lo interativo e atribui um *scope* da diretiva e ele faz isso para cada nó do DOM em que a diretiva aparece; a fase de linking ocorre após a compilação de todo o template HTML executado
 
 ***
 ####link
@@ -935,7 +935,7 @@ return {
 
 Como vemos a função `link` recebe 3 parâmetros:
 
-- $scope: é o *scope* associado a nossa directiva
+- $scope: é o *scope* associado a nossa diretiva
 - $elem: é equivalente ao mesmo parâmetro a função `compile`
 - $attrs: é equivalente ao mesmo parâmetro a função `compile`
 
@@ -944,13 +944,13 @@ E também podemos receber como quarto parâmetro um *Controller*.
 ***
 ####transclude
 
-Pode haver um momento em que você quer que sua directiva "sobrescreva" o conteúdo existente de um elemento. Angular não só lhe permite fazer isso, mas também lhe dá um controle para inserir o DOM "transcluído" onde quiser usando a directiva ngTransclude.
+Pode haver um momento em que você quer que sua diretiva "sobrescreva" o conteúdo existente de um elemento. Angular não só lhe permite fazer isso, mas também lhe dá um controle para inserir o DOM "transcluído" onde quiser usando a diretiva ngTransclude.
 
 - true
 - element
 
 #####true
-Dentro da função de *compile*, você pode manipular o DOM com a ajuda da função de transclude ou você pode inserir o DOM "transcluído" para o template usando a directiva ngTransclude em qualquer tag HTML. Observe nossa antiga e adorada tag marquee:
+Dentro da função de *compile*, você pode manipular o DOM com a ajuda da função de transclude ou você pode inserir o DOM "transcluído" para o template usando a diretiva ngTransclude em qualquer tag HTML. Observe nossa antiga e adorada tag marquee:
 
 ```html
 <div class="thumbnail" style="width: 260px;">
@@ -989,7 +989,7 @@ Dentro da função de *compile*, você pode manipular o DOM com a ajuda da funç
 
 #####element
 
-Essa opção "sobrescreve" todo o elemento e uma função transclude é introduzida na função de *compile*. Você não pode ter acesso ao *scope* aqui, pois o *scope* ainda não foi criado. A função *compile* cria uma função *link* para a directiva que tem acesso ao *scope* e transcludeFn permite tocar o elemento clonado (que foi "transcluído") para manipulação de DOM ou fazer uso de dados vinculados ao seu *scope*. Isso é usado em ng-repeat e ng-switch.
+Essa opção "sobrescreve" todo o elemento e uma função transclude é introduzida na função de *compile*. Você não pode ter acesso ao *scope* aqui, pois o *scope* ainda não foi criado. A função *compile* cria uma função *link* para a diretiva que tem acesso ao *scope* e transcludeFn permite tocar o elemento clonado (que foi "transcluído") para manipulação de DOM ou fazer uso de dados vinculados ao seu *scope*. Isso é usado em ng-repeat e ng-switch.
 
 ```js
 <div transclude-element>I fui "transcluído" <filho></filho></div>
