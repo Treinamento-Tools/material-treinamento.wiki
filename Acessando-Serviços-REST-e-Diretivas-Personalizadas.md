@@ -796,8 +796,6 @@ Outra forma de uso do controller:
 
 Nesse caso cada diretiva recebe sua própria instância do *Controller*, porém estamos compartilhando a lógica entre elas e usando seus dados no template das diretivas.
 
-Exemplo: http://plnkr.co/edit/Yk2D9yD567Rh1McjNCzv?p=preview
-
 Caso você queira compartilhar a mesma instância do *Controller* você deve usar o **require**.
 
 ***
