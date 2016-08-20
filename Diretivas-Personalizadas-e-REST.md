@@ -925,7 +925,7 @@ Por exemplo:
     $http.delete('/produto/1');
 ```
 
-
+Exemplo de código: http://jsfiddle.net/xbjptL0d/
   $RESOURCE
 ```js
     angular.module('myApp.controllers').controller('ResourceController',function($scope, Produto) {
@@ -937,7 +937,8 @@ Por exemplo:
         console.log(produtos);
       }); //retorna todos os produtos
 
-      $scope.produto = new produto(); Criando um produto
+      //Criando um produto
+      $scope.produto = new produto(); 
 
       $scope.produto.nome="TV";
       $scope.produto.valor=10.00;
