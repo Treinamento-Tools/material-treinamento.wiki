@@ -697,11 +697,6 @@ Exemplo: http://fiddle.jshell.net/gqvqhc79/1/
 
 Utilizado para definir o *Controller* que será associado ao template da diretiva.
 
-Pode ser tratada como uma sala de controle de diretiva. Você pode vincular as propriedades/métodos para US $ âmbito disponível ou essa palavra-chave. Os dados ligados a este estará acessível em outras diretivas, injetando o controlador usando exigir opção. 
-
-Você pode pensar nesse método como a sala de controle da diretiva, você pode adicionar propriedades/métodos ao `$scope` desse *Controller* e ele pode ser acessado em outras diretivas injetando o *Controller* usando a opção `require`.
-No exemplo abaixo, vamos alternar o estado de uma lâmpada de modo que as diretivas filhas saberão sobre o estado atual.
-
 ```js
 return {
   restrict: 'A',
