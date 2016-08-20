@@ -763,11 +763,9 @@ E no HTML:
 <span>{{state}}</span>
 ```
 
-Nesse exemplo criamos um *Controller* específico para essa diretiva, onde adicionamos propriedade e método, esse o qual pôde ser chamado no método `link` para atrelar a função `toggle` ao evento de click desse elemento usando a diretiva `ng-click="toggle()"`. Então a cada click nesse botão ele inverte o `$scope.state`, simples não?
-
 Exemplo: [http://plnkr.co/edit/AYi0Fh9tsHo428DoMXZd?p=preview](http://plnkr.co/edit/AYi0Fh9tsHo428DoMXZd?p=preview)
 
-Além de criamos um *Controller* para a diretiva também podemos utilizar um já existente.
+Outra forma de uso do controller: 
 
 ```html
 <produto-titulo></produto-titulo>
@@ -810,6 +808,7 @@ Essa opção permite que você compartilhe a mesma instância do *Controller* em
 O nome pode ser prefixado com:
 
 > ? – Não acusará nenhum erro se a diretiva mencionada não existir.
+
 > ^ - Vai procurar pela diretiva nos elementos pai, se não estiver disponível no mesmo elemento.
 
 Use colchetes para requisitar múltiplas diretivas:
@@ -852,10 +851,6 @@ A função `compile` recebe 2 parâmetros:
 
 - $elem: é um objeto jqLite contendo o nó do DOM que está sendo compilado (então se a diretiva estiver dentro de um elemento div, então o objeto jqLite é o nó que está dentro desse div)
 - $attrs: é um objeto e cada atributo no nó do DOM corresponde a uma propriedade dentro do objeto attrs (note que o nome da propriedade é a versão normalizada do nome do atributo, por exemplo, se meu-atributo é especificado no nó DOM, em seguida, o objeto attrs terá a propriedade meuAtributo e seu valor será o valor real atribuído ao atributo no DOM)
-
-Neste exemplo vamos ver como as diretivas são processadas pelo AngularJS quando os encontra em um template HTML e como podemos escrever nossas próprias diretivas personalizadas.
-
-Exemplo: [http://plnkr.co/edit/B8zFNUcwARkjONxZhohX?p=preview](http://plnkr.co/edit/B8zFNUcwARkjONxZhohX?p=preview)
 
 #####Fases de inicialização, compilação e linking
 
