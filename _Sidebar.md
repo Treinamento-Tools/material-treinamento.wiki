@@ -31,4 +31,4 @@
 * [Factory/Service](https://github.com/Treinamento-Tools/material-treinamento/wiki/Promises,-providers-e-rotas#providers)
 * [Acessando serviços REST/JSON](https://github.com/Treinamento-Tools/material-treinamento/wiki/Diretivas-Personalizadas-e-REST)
 * [Diretivas](https://github.com/Treinamento-Tools/material-treinamento/wiki/Diretivas-Personalizadas-e-REST)
-* [[RequireJS|Encapsulamento-e-módulos-em-JavaScript---Angular-JS]]
+* [[Modularização Javascript|Encapsulamento-e-módulos-em-JavaScript---Angular-JS]]
