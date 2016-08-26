@@ -122,10 +122,56 @@ App.modules.slider = (function () {
 })();
 ```
 
+Utiliza um objeto global chamado exports para definir modulos
+### Common JS Module Specification
+```js
+// math.js
+exports.add = function() {
+    var sum = 0, i = 0, args = arguments, l = args.length;
+    while (i < l) {
+        sum += args[i++];
+    }
+    return sum;
+};
+```
+
+
+```js
+// increment.js
+var add = require('math').add;
+exports.increment = function(val) {
+    return add(val, 1);
+};
+```
+Os módulos são requisitados com a função require
+
+```js
+// program.js
+var inc = require('increment').increment;
+var a = 1;
+inc(a); // 2
+ 
+module.id == "program";
+```
+
+
+
 ### ES6 modules
+```js
+// lib/math.js
+export function sum(x, y) {
+  return x + y;
+}
+export var pi = 3.141593;
+// app.js
+import * as math from "lib/math";
+console.log("2π = " + math.sum(math.pi, math.pi));
+// otherApp.js
+import {sum, pi} from "lib/math";
+console.log("2π = " + sum(pi, pi));
+```
 
 
-### Common JS
 
 ### Asyncronous Module Definition (AMD)
 O propósito do AMD é definir módulos em que ambos modulo e dependencias possam ser carregados de forma assíncrona.
@@ -239,7 +285,7 @@ define(["meuModuloAngular","angular-routes"],function (angular,angular-routes) {
 });
 ```
 
-### Mundo real - ADMCART:
+### ADMCART:
 
 ### Referências
 Exemplos retirados de: 
@@ -249,3 +295,4 @@ https://addyosmani.com/resources/essentialjsdesignpatterns/book/#modulepatternja
 
 https://www.sitepoint.com/using-requirejs-angularjs-applications/
 
+https://groups.google.com/forum/#!forum/commonjs
