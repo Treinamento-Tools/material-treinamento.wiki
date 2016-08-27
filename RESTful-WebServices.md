@@ -62,8 +62,8 @@ O exemplo acima será acessado confome demostrado abaixo:
 GET /api/pessoa -- Retorna a lista de pessoas
 
 GET /api/pessoa/12 -- Retorna uma pessoa com id=12 -- se utilizado @PathParam
-GET /api/pessoa/?id=12 -- Retorna uma pessoa com id=12 -- se utilizado @PathParam
-
+OU
+GET /api/pessoa/?id=12 -- Retorna uma pessoa com id=12 -- se utilizado @QueryParam
 
 POST /api/pessoa/ -- Cria um novo registro para pessoa que deve ser enviada como data entity.
 
