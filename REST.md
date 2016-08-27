@@ -62,6 +62,6 @@ GET /api/pessoa/
 ```
 Referência: [Richardson Maturity Model](http://martinfowler.com/articles/richardsonMaturityModel.html)
 
-* **Documentação de API**
+### **Documentação de API**
 
 * [Swagger](http://swagger.io/)
