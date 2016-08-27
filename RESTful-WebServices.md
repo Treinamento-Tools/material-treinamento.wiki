@@ -6,7 +6,7 @@ As classes que definem os recursos REST podem ser POJOS ou EJB. E a especificaç
 
 É necessário que a implementação esteja empacotada em um artefato web (.war) diferente do SOAP webservice.
 
-* Basicamente:
+* Uso básico:
 
 ```java
 
@@ -29,25 +29,25 @@ public class PessoaEndpoint implements Serializable {
     }
 
     @Path("/")
-    @POST // quando chamado via o método GET
+    @POST // quando chamado via o método POST
     @Produces("application/json") // Define o tipo de retorno
-    @Consumes("application/json") // Define o tipo de retorno
+    @Consumes("application/json") // Define o tipo de parametro que virá do cliente
     public Response create(Pessoa pessoa) {
         return Response.ok(pessoaService.create(pessoa)).build();
     }
 
     @Path("/")
-    @PUT // quando chamado via o método GET
+    @PUT // quando chamado via o método PUT
     @Produces("application/json") // Define o tipo de retorno
-    @Consumes("application/json") // Define o tipo de retorno
+    @Consumes("application/json") // Define o tipo de parametro que virá do cliente
     public Response update(Pessoa pessoa) {
         return Response.ok(pessoaService.update(pessoa)).build();
     } 
 
     @Path("/")
-    @DELETE // quando chamado via o método GET
+    @DELETE // quando chamado via o método DELETE
     @Produces("application/json") // Define o tipo de retorno
-    @Consumes("application/json") // Define o tipo de retorno
+    @Consumes("application/json") // Define o tipo de parametro que virá do cliente
     public Response delete(Pessoa pessoa) {
         return Response.ok(pessoaService.delete(pessoa)).build();
     } 
@@ -60,7 +60,9 @@ GET /api/pessoa -- Retorna a lista de pessoas
 
 GET /api/pessoa/12 -- Retorna uma pessoa com id=12
 
-PUT /api/pessoa/ -- 
+POST /api/pessoa/ -- Cria um novo registro para pessoa que deve ser enviada como data entity.
+
+PUT /api/pessoa/ -- semelhante ao post, utilizado para atualizar o registro de pessoa.
 
 * **Configurando web.xml**
 
