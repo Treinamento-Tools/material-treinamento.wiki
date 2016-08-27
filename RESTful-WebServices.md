@@ -47,12 +47,12 @@ public class PessoaEndpoint implements Serializable {
         return Response.ok(pessoaService.update(pessoa)).build();
     } 
 
-    @Path("/")
+    @Path("/{id}")
     @DELETE // quando chamado via o método DELETE
     @Produces("application/json") // Define o tipo de retorno
     @Consumes("application/json") // Define o tipo de parametro que virá do cliente
-    public Response delete(Pessoa pessoa) {
-        return Response.ok(pessoaService.delete(pessoa)).build();
+    public Response delete(@PathParam("id") Long id) {
+        return Response.ok(pessoaService.delete(id)).build();
     } 
 }
 
@@ -61,13 +61,15 @@ O exemplo acima será acessado confome demostrado abaixo:
 
 GET /api/pessoa -- Retorna a lista de pessoas
 
-GET /api/pessoa/12 -- Retorna uma pessoa com id=12 -- se utilizado @PathParam
+GET /api/pessoa/12 -- Retorna uma pessoa com id eq 12 -- se utilizado @PathParam
 OU
-GET /api/pessoa/?id=12 -- Retorna uma pessoa com id=12 -- se utilizado @QueryParam
+GET /api/pessoa/?id=12 -- Retorna uma pessoa com id eq 12 -- se utilizado @QueryParam
 
 POST /api/pessoa/ -- Cria um novo registro para pessoa que deve ser enviada como data entity.
 
 PUT /api/pessoa/ -- semelhante ao post, utilizado para atualizar o registro de pessoa.
+
+DELETE /api/pessoa/12 -- Remove o registro de pessoa com id eq 12.
 
 Referência:
 [JAX-RS](https://docs.oracle.com/javaee/7/tutorial/jaxrs.htm#GIEPU)
