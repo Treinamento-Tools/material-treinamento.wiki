@@ -64,6 +64,7 @@ POST /api/pessoa/ -- Cria um novo registro para pessoa que deve ser enviada como
 
 PUT /api/pessoa/ -- semelhante ao post, utilizado para atualizar o registro de pessoa.
 
+
 * **Configurando web.xml**
 
 ```xml
