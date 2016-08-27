@@ -16,6 +16,7 @@
 * [[JPA |JPA]]
 * [[SOA | SOA]]
 * [[SOAP WebServices | SOAP-WebServices]]
+* [[REST | REST]]
 * [[RESTful WebServices | RESTful-WebServices]]
 
 
