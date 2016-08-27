@@ -64,6 +64,8 @@ POST /api/pessoa/ -- Cria um novo registro para pessoa que deve ser enviada como
 
 PUT /api/pessoa/ -- semelhante ao post, utilizado para atualizar o registro de pessoa.
 
+Referência:
+[JAX-RS](https://docs.oracle.com/javaee/7/tutorial/jaxrs.htm#GIEPU)
 
 * **Configurando web.xml**
 
