@@ -17,15 +17,13 @@ O mapeamento de objetos java em relação ao types do XML são fornecidos pela e
 package br.com.cartoes.hello;
 
 @Local
-@WebService(serviceName="HelloWS"
-            , portName="HelloWS"
-            , targetNamespace="http://cartoes.com.br/hello/")
+@WebService(targetNamespace="http://cartoes.com.br/hello/")
 public interface HelloWSLocal extends Serializable {
 
     @WebResult(name="HelloTo", targetNamespace="http://cartoes.com.br/hello/")
     @WebMethod
     public String sayHelloTo(
-        @WebParam(name="Name", targetNamespace="http://cartoes.com.br/hello/") String name);
+        @WebParam(name="Name", targetNamespace="http://cartoes.com.br/hello/model") String name);
 }
 
 ...
@@ -54,17 +52,17 @@ public class HelloWS implements HelloWSLocal {
 // Anotação de pacote deve ser usada no package-info.java
 // Todas as classes nesse mesmo pacote irão obedecar essa anotação.
 @javax.xml.bind.annotation.XmlSchema (
-      namespace = "http://cartoes.com.br/hello/"
+      namespace = "http://cartoes.com.br/hello/model"
     )
-package br.com.cartoes.hello;
+package br.com.cartoes.hello.model;
 
 ...
 
-package br.com.cartoes.hello;
+package br.com.cartoes.hello.model;
 
 
 /**
-    <ns0:Hello xmlns:ns0="http://cartoes.com.br/hello/">
+    <ns0:Hello xmlns:ns0="http://cartoes.com.br/hello/model">
         <ns0:Message></ns0:Message>
     </ns0:Hello>
 */
