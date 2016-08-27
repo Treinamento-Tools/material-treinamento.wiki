@@ -20,11 +20,12 @@ public class PessoaEndpoint implements Serializable {
     public Response search() {
         return Response.ok(pessoaService.searchAll()).build();
     }
-
-    @Path("/{id}")
+    
+    @Path("/{id}") 
     @GET // quando chamado via o método GET
     @Produces("application/json") // Define o tipo de retorno
-    public Response find(@PathParam("id") Long id) {
+    public Response find(@PathParam("id") Long id) { // Uma alternativa seria utilizar @QueryParam("id")
+                                                     // nesse caso, não é necessário o valor {id} no @Path
         return Response.ok(pessoaService.findById(id)).build();
     }
 
@@ -58,7 +59,9 @@ O exemplo acima será acessado confome demostrado abaixo:
 
 GET /api/pessoa -- Retorna a lista de pessoas
 
-GET /api/pessoa/12 -- Retorna uma pessoa com id=12
+GET /api/pessoa/12 -- Retorna uma pessoa com id=12 -- se utilizado @PathParam
+GET /api/pessoa/?id=12 -- Retorna uma pessoa com id=12 -- se utilizado @PathParam
+
 
 POST /api/pessoa/ -- Cria um novo registro para pessoa que deve ser enviada como data entity.
 
