@@ -19,4 +19,10 @@ Resumidamente, uma arquitetura de serviços REST deve seguir os seguintes princ�
 
 ![](http://martinfowler.com/articles/images/richardsonMaturityModel/overview.png)
 
+* **Level 0**
 
+Nível mais imaturo de um sistema baseado em serviços RESTful. Os recursos são utilizados como RPC (Remote Procedure Call) sem uma utilização apropriada dos mecanismos da web. 
+
+* **Level 1**
+
+Referência: [Richardson Maturity Model](http://martinfowler.com/articles/richardsonMaturityModel.html)
