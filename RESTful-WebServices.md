@@ -24,8 +24,10 @@ public class PessoaEndpoint implements Serializable {
     @Path("/{id}") 
     @GET // quando chamado via o método GET
     @Produces("application/json") // Define o tipo de retorno
-    public Response find(@PathParam("id") Long id) { // Uma alternativa seria utilizar @QueryParam("id")
-                                                     // nesse caso, não é necessário o valor {id} no @Path
+    public Response find(@PathParam("id") Long id) { // Uma alternativa seria 
+                                                     // utilizar @QueryParam("id")
+                                                     // nesse caso, não é necessário 
+                                                     // o valor {id} no @Path
         return Response.ok(pessoaService.findById(id)).build();
     }
 
