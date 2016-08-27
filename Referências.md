@@ -7,3 +7,5 @@
 * Apostila Java e Orientação à Objetos da Caelum
 
     [Java e Orientação à Objetos da Caelum](https://www.caelum.com.br/apostila-java-orientacao-objetos/)
+
+* Enterprise JavaBeans 3.0 - 5th Edition, Richard Monson-Haefel, Bill Burke
