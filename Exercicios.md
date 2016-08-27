@@ -40,7 +40,6 @@ Após submeter o exercício acesse "Submissions" > "View Results" - Copie a URL 
 * [Primality Test](https://www.hackerrank.com/challenges/java-primality-test) ([[ view | Exercício-Java-Primality-Test]])
 * [Instance Of](https://www.hackerrank.com/challenges/java-instanceof-keyword) ([[ view | Exercício-Java-Instance-Of]])
 * [Java Stack](https://www.hackerrank.com/challenges/java-stack) ([[ view | Exercício-Java-Stack]])
-* [Java Array](https://www.hackerrank.com/challenges/java-1d-array) ([[ view | Exercício-Java-Array]])
 
 ***
 
