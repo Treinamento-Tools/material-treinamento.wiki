@@ -285,8 +285,6 @@ define(["meuModuloAngular","angular-routes"],function (angular,angular-routes) {
 });
 ```
 
-### ADMCART:
-
 ### Referências
 Exemplos retirados de: 
 http://tableless.com.br/introducao-ao-amd-com-requirejs/
