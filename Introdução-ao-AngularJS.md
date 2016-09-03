@@ -392,7 +392,7 @@ Uso da Expressão:
   <option>--Selecione--</option>
 </select> 
 
-<div ng-switch on="selecao">
+<div ng-switch="selecao">
   <div ng-switch-when="home">Home</div>
   <div ng-switch-when="contato">Contato</div>
   <div ng-switch-default>default</div>
