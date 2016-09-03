@@ -29,20 +29,20 @@ treinamento.printAll(System.out);
 * [[SOAP WebServices | SOAP-WebServices]]
 * [[RESTful WebServices | RESTful-WebServices]]
 
+
 **WEB**
 
 * [[HTML5, CSS3 e o Bootstrap|HTML-5,-CSS3-&-Twitter-Bootstrap]]
 
 **AngularJS**
-
-* [[Introdução|angular_intro]]
-* [[Controllers|angular_controllers]]
-* [[Módulos|angular_modules]]
-* [[Roteamento|angular_routing]]
-* [[Factory/Service|angular_factory_service]]
-* [[Acessando serviços REST/JSON|angular_rest]]
-* [[Diretivas|angular_directives]]
-* [[RequireJS|requirejs_intro]]
+* [[Introdução|Introdução-ao-AngularJS#framework-javascript-que-trabalha-os-seguintes-padr%C3%B5es]]
+* [[Controllers|Introdução-ao-AngularJS#definindo-um-controller]]
+* [[Módulos|Introdução-ao-AngularJS#como-definir-uma-aplica%C3%A7%C3%A3o]]
+* [Roteamento](https://github.com/Treinamento-Tools/material-treinamento/wiki/Promises,-providers-e-rotas#ngroute-rotas)
+* [Factory/Service](https://github.com/Treinamento-Tools/material-treinamento/wiki/Promises,-providers-e-rotas#providers)
+* [Acessando serviços REST/JSON](https://github.com/Treinamento-Tools/material-treinamento/wiki/Diretivas-Personalizadas-e-REST)
+* [Diretivas](https://github.com/Treinamento-Tools/material-treinamento/wiki/Diretivas-Personalizadas-e-REST)
+* [[Modularização Javascript|Encapsulamento-e-módulos-em-JavaScript---Angular-JS]]
 
 ```java
 // Iniciando thread
