@@ -285,6 +285,9 @@ define(["meuModuloAngular","angular-routes"],function (angular,angular-routes) {
 });
 ```
 
+Trabalho final: https://github.com/Treinamento-Tools/projeto-web
+
+
 ### Referências
 Exemplos retirados de: 
 http://tableless.com.br/introducao-ao-amd-com-requirejs/
