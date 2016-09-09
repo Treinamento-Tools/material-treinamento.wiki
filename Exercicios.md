@@ -12,28 +12,23 @@ Após submeter o exercício acesse "Submissions" > "View Results" - Copie a URL 
 * [Interfaces](https://www.hackerrank.com/challenges/java-interface) ([[ view | Exercício-Interfaces]])
 * [Try-catch](https://www.hackerrank.com/challenges/java-exception-handling-try-catch) ([[ view | Exercício-Try-catch]])
 
-**Extras**
-
 * [Varargs](https://www.hackerrank.com/challenges/simple-addition-varargs) ([Saiba mais] (http://docs.oracle.com/javase/1.5.0/docs/guide/language/varargs.html)) ([[ view | Exercício-Varargs]])
 * [Java Factory Pattern](https://www.hackerrank.com/challenges/java-factory) ([Saiba mais] (http://howtodoinjava.com/design-patterns/creational/implementing-factory-design-pattern-in-java/)) ([[ view | Exercício-Factory-Pattern]])
-
-**Hard Extra**
 
 * [Annotations e Reflection] (https://www.hackerrank.com/challenges/java-annotations) ([[ view | Exercício-Annotations-e-Reflection]])
 
 > Leia sobre [Annotations](https://docs.oracle.com/javase/tutorial/java/annotations/basics.html)
 > e sobre [Reflection](https://docs.oracle.com/javase/tutorial/reflect/member/index.html)
 
-***
+
 
 * [[Exercício prático de Html/Css/Bootstrap | Exercício-prático-de-html-css-Bootstrap]]
 
-***
+
 
 * [Primality Test](https://www.hackerrank.com/challenges/java-primality-test) ([[ view | Exercício-Java-Primality-Test]])
 * [Instance Of](https://www.hackerrank.com/challenges/java-instanceof-keyword) ([[ view | Exercício-Java-Instance-Of]])
 * [Java Stack](https://www.hackerrank.com/challenges/java-stack) ([[ view | Exercício-Java-Stack]])
 
-***
 
 * [Prime Checker](https://www.hackerrank.com/challenges/prime-checker) ([[ view | Exercício-Java-Prime-Checker ]])
