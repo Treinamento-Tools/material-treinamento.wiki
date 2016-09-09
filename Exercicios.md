@@ -4,9 +4,6 @@ Acesse o [HackerRank](https://www.hackerrank.com/domains/java).
 
 Após submeter o exercício acesse "Submissions" > "View Results" - Copie a URL do browser e envie o link para o instrutor.
 
-
-**Aula I:**
-
 * [Java Stdin e Stout](https://www.hackerrank.com/challenges/java-stdin-and-stdout-1) ([[ view | Exercício-Java-Stdin-e-Stout]])
 * [Int to String](https://www.hackerrank.com/challenges/java-int-to-string) ([[ view | Exercício-Int-to-String]])
 * [Generics](https://www.hackerrank.com/challenges/java-generics) ([[ view | Exercício-Generics]])
@@ -29,20 +26,14 @@ Após submeter o exercício acesse "Submissions" > "View Results" - Copie a URL 
 
 ***
 
-**Aula II:**
-
 * [[Exercício prático de Html/Css/Bootstrap | Exercício-prático-de-html-css-Bootstrap]]
 
 ***
-
-**Aula III:**
 
 * [Primality Test](https://www.hackerrank.com/challenges/java-primality-test) ([[ view | Exercício-Java-Primality-Test]])
 * [Instance Of](https://www.hackerrank.com/challenges/java-instanceof-keyword) ([[ view | Exercício-Java-Instance-Of]])
 * [Java Stack](https://www.hackerrank.com/challenges/java-stack) ([[ view | Exercício-Java-Stack]])
 
 ***
-
-**Aula V:**
 
 * [Prime Checker](https://www.hackerrank.com/challenges/prime-checker) ([[ view | Exercício-Java-Prime-Checker ]])
